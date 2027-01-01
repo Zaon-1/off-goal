@@ -3,7 +3,7 @@
    Обновляется скриптом scripts/fetch_news.py вместе с data/news.json. */
 window.OFFGOAL_NEWS = {
   "version": 1,
-  "generated_at": "2027-01-01T22:37:07Z",
+  "generated_at": "2027-01-01T23:28:27Z",
   "mode": "auto",
   "count": 50,
   "sources": [
@@ -43,7 +43,7 @@ window.OFFGOAL_NEWS = {
       "id": "bbcsport",
       "name": "BBC Sport",
       "ok": true,
-      "fetched": 69,
+      "fetched": 68,
       "used": 5,
       "error": null
     },
@@ -98,6 +98,370 @@ window.OFFGOAL_NEWS = {
   ],
   "items": [
     {
+      "id": "marca-6cf21225",
+      "source": {
+        "id": "marca",
+        "name": "Marca",
+        "country": "Испания",
+        "lang": "es",
+        "homepage": "https://www.marca.com/futbol.html"
+      },
+      "category": "laliga",
+      "category_label": "Ла Лига",
+      "title_ru": "Marca показала первые полосы футбольной прессы на 2 января",
+      "summary_ru": "Испанское издание представило первые полосы газет за субботу, 2 января 2027 года. В анонсе не уточняется, какие темы вынесены на обложки.",
+      "title_original": "Las portadas del día",
+      "summary_original": "Así vienen las primeras páginas de este sábado 2 de enero de 2027.",
+      "context": {
+        "what": "Marca опубликовала подборку первых полос за 2 января 2027 года.",
+        "why": "Подборка показывает, какие темы привлекли внимание испанской спортивной прессы.",
+        "next": "Следим за публикацией деталей и содержанием обложек."
+      },
+      "is_rumor": false,
+      "url": "https://www.marca.com/futbol/album/2027/01/02/portadas-dia.html",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2027/01/02/6b38350351174.jpeg",
+      "published_at": "2027-01-01T23:21:46Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "championat-94a5530e",
+      "source": {
+        "id": "championat",
+        "name": "Чемпионат",
+        "country": "Россия",
+        "lang": "ru",
+        "homepage": "https://www.championat.com/football/"
+      },
+      "category": "transfers",
+      "category_label": "Трансферы",
+      "title_ru": "Перес считает Олисе одной из главных целей «Реала»",
+      "summary_ru": "Флорентино Перес очарован вингером «Баварии» Майклом Олисе и считает его одной из главных трансферных целей «Реала». Об этом сообщил журналист Маттео Моретто в эфире DAZN.",
+      "title_original": "Перес очарован Олисе. «Реал» хочет вингера «Баварии» — Моретто",
+      "summary_original": "Президент «Реала» Флорентино Перес очарован вингером «Баварии» Майклом Олисе и считает его одной из главных трансферных целей, сообщает журналист Маттео Моретто в эфире DAZN.",
+      "context": {
+        "what": "По информации Моретто, «Реал» заинтересован в Майкле Олисе.",
+        "why": "Олисе выступает за «Баварию», поэтому возможный интерес мадридского клуба связан с перспективой трансфера.",
+        "next": "Следим за официальными заявлениями клубов и дальнейшими сообщениями о возможном переходе."
+      },
+      "is_rumor": true,
+      "url": "https://www.championat.com/football/news-6762376-peres-ocharovan-olise-real-hochet-vingera-bavarii-moretto.html",
+      "image": "https://img.championat.com/news/big/o/p/peres-ocharovan-olise-real-hochet-vingera-bavarii-moretto_1798845616479741194.jpg",
+      "published_at": "2027-01-01T23:20:18Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "espn-a54e576c",
+      "source": {
+        "id": "espn",
+        "name": "ESPN FC",
+        "country": "США",
+        "lang": "en",
+        "homepage": "https://www.espn.com/soccer/"
+      },
+      "category": "epl",
+      "category_label": "АПЛ",
+      "title_ru": "Кэлверт-Льюин рассказал об угрозах его семье после ухода из «Эвертона»",
+      "summary_ru": "Доминик Кэлверт-Льюин сообщил, что после его ухода из «Эвертона» его семья получала угрозы убийством. Нападающий посвятил семье гол в матче против бывшего клуба, который «Лидс» выиграл со счётом 3:1.",
+      "title_original": "Dominic Calvert-Lewin: 'My family received death threats' after I left Everton",
+      "summary_original": "Dominic Calvert-Lewin dedicated his goal against former club Everton in Leeds' 3-1 victory on Friday to his family, after revealing that they had received death threats following his departure from the Toffees.",
+      "context": {
+        "what": "Кэлверт-Льюин рассказал об угрозах его семье и посвятил ей гол в игре с «Эвертоном».",
+        "why": "Нападающий забил бывшему клубу после ухода из него.",
+        "next": "Следим за дальнейшими заявлениями Кэлверта-Льюина и клубов."
+      },
+      "is_rumor": false,
+      "url": "https://www.espn.com/soccer/story/_/id/50941138/dominic-calvert-lewin-my-family-received-death-threats",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766349_594x334_16-9.jpg",
+      "published_at": "2027-01-01T23:19:11Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "bbcsport-541c40b5",
+      "source": {
+        "id": "bbcsport",
+        "name": "BBC Sport",
+        "country": "Великобритания",
+        "lang": "en",
+        "homepage": "https://www.bbc.com/sport/football"
+      },
+      "category": "epl",
+      "category_label": "АПЛ",
+      "title_ru": "Артета назвал Райса «термостатом» в игре «Арсенала»",
+      "summary_ru": "Главный тренер «Арсенала» Микель Артета назвал полузащитника Деклана Райса «термостатом» команды. Так он подчеркнул роль игрока в игре лондонского клуба.",
+      "title_original": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+      "summary_original": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+      "context": {
+        "what": "Артета сравнил Райса с «термостатом» «Арсенала».",
+        "why": "Слова тренера подчёркивают важность полузащитника для команды.",
+        "next": "Следим за дальнейшими оценками роли Райса в «Арсенале»."
+      },
+      "is_rumor": false,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg",
+      "published_at": "2027-01-01T23:17:56Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "championat-77540d27",
+      "source": {
+        "id": "championat",
+        "name": "Чемпионат",
+        "country": "Россия",
+        "lang": "ru",
+        "homepage": "https://www.championat.com/football/"
+      },
+      "category": "transfers",
+      "category_label": "Трансферы",
+      "title_ru": "Сабунджуоглу сообщил о желании Осимхена покинуть «Галатасарай»",
+      "summary_ru": "По сообщению Сабунджуоглу, нападающий «Галатасарая» Виктор Осимхен хочет уйти из клуба. Он выступает за одну команду с российским полузащитником Алексеем Батраковым.",
+      "title_original": "Звёздный одноклубник Батракова захотел покинуть «Галатасарай» — Сабунджуоглу",
+      "summary_original": "Нападающий стамбульского «Галатасарая» Виктор Осимхен, одноклубник российского полузащитника Алексея Батракова, хочет покинуть команду.",
+      "context": {
+        "what": "Сабунджуоглу сообщил, что Осимхен хочет покинуть «Галатасарай».",
+        "why": "Осимхен — нападающий стамбульского клуба и одноклубник Алексея Батракова.",
+        "next": "Следим за официальными заявлениями клуба и игрока."
+      },
+      "is_rumor": true,
+      "url": "https://www.championat.com/football/news-6762374-zvyozdnyj-odnoklubnik-batrakova-zahotel-pokinut-galatasaraj-sabundzhuoglu.html",
+      "image": "https://img.championat.com/news/big/z/k/zvyozdnyj-odnoklubnik-batrakova-zahotel-pokinut-galatasaraj-sabundzhuoglu_17988449711634244279.jpg",
+      "published_at": "2027-01-01T23:09:34Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "bbcsport-6937bb41",
+      "source": {
+        "id": "bbcsport",
+        "name": "BBC Sport",
+        "country": "Великобритания",
+        "lang": "en",
+        "homepage": "https://www.bbc.com/sport/football"
+      },
+      "category": "epl",
+      "category_label": "АПЛ",
+      "title_ru": "Калверт-Льюин рассказал об угрозах убийством его семье",
+      "summary_ru": "Нападающий «Лидса» сообщил, что его семья получала угрозы после его ухода из «Эвертона» в 2025 году.",
+      "title_original": "My family received death threats - Calvert-Lewin",
+      "summary_original": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+      "context": {
+        "what": "Калверт-Льюин рассказал об угрозах в адрес близких после ухода из «Эвертона».",
+        "why": "История показывает, что реакция на уход игрока может затрагивать его семью.",
+        "next": "Следим за дальнейшими заявлениями Калверт-Льюина."
+      },
+      "is_rumor": false,
+      "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg",
+      "published_at": "2027-01-01T23:00:55Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "bbcsport-f7c35dfd",
+      "source": {
+        "id": "bbcsport",
+        "name": "BBC Sport",
+        "country": "Великобритания",
+        "lang": "en",
+        "homepage": "https://www.bbc.com/sport/football"
+      },
+      "category": "epl",
+      "category_label": "АПЛ",
+      "title_ru": "Мойес считает, что «Эвертон» способен сохранить место в АПЛ",
+      "summary_ru": "Дэвид Мойес считает, что у «Эвертона» есть шанс остаться в Премьер-лиге. Тренер заявил, что и он сам, и клуб прежде преодолевали более сложные ситуации.",
+      "title_original": "Everton have been in more difficult positions before - Moyes",
+      "summary_original": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past.",
+      "context": {
+        "what": "Мойес выразил уверенность, что «Эвертон» может сохранить место в Премьер-лиге.",
+        "why": "Команда борется за выживание в высшем дивизионе.",
+        "next": "Следим за выступлениями «Эвертона» и дальнейшими заявлениями Мойеса."
+      },
+      "is_rumor": false,
+      "url": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4841/live/3f9ef790-0636-11f2-857b-116d6e26972c.jpg",
+      "published_at": "2027-01-01T22:55:23Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "championat-4d306756",
+      "source": {
+        "id": "championat",
+        "name": "Чемпионат",
+        "country": "Россия",
+        "lang": "ru",
+        "homepage": "https://www.championat.com/football/"
+      },
+      "category": "world",
+      "category_label": "Мир",
+      "title_ru": "«Аль-Наср» впервые почти за три года остался без гола",
+      "summary_ru": "В матче 17-го тура чемпионата Саудовской Аравии «Аль-Наср» дома проиграл «Аль-Хилялю» со счётом 0:1. Команда Криштиану Роналду впервые почти за три года завершила матч национального первенства без забитых мячей.",
+      "title_original": "Прервалась рекордная серия «Аль-Насра» Роналду в мировом футболе, длившаяся более трёх лет",
+      "summary_original": "В центральном матче 17-го тура чемпионата Саудовской Аравии «Аль-Наср» на своём поле проиграл «Аль-Хилялю» со счётом 0:1 и, тем самым, прервалась историческая серия команды звёздного форварда Криштиану Роналду: впервые почти за три года «Аль-Наср» завершил матч национального первенства без забитых мячей.",
+      "context": {
+        "what": "«Аль-Наср» уступил «Аль-Хилялю» и прервал серию матчей чемпионата с забитыми голами.",
+        "why": "Команда впервые почти за три года не смогла отличиться в матче национального первенства.",
+        "next": "Следим за результатами следующих матчей «Аль-Насра»."
+      },
+      "is_rumor": false,
+      "url": "https://www.championat.com/football/news-6762368-prervalas-rekordnaya-seriya-al-nasra-ronaldu-v-mirovom-futbole-dlivshayasya-bolee-tryoh-let.html",
+      "image": "https://img.championat.com/news/big/v/e/prervalas-rekordnaya-seriya-al-nasra-ronaldu-v-mirovom-futbole-dlivshayasya-bolee-tryoh-le_1798843867934685679.jpg",
+      "published_at": "2027-01-01T22:51:09Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "bbcsport-bd308748",
+      "source": {
+        "id": "bbcsport",
+        "name": "BBC Sport",
+        "country": "Великобритания",
+        "lang": "en",
+        "homepage": "https://www.bbc.com/sport/football"
+      },
+      "category": "epl",
+      "category_label": "АПЛ",
+      "title_ru": "Фарке доволен игрой Кэлверта-Льюина в матче с «Эвертоном»",
+      "summary_ru": "Главный тренер «Лидса» Даниэль Фарке похвалил Доминика Кэлверта-Льюина. Нападающий забил гол и отдал результативную передачу в победном матче против своего бывшего клуба «Эвертона».",
+      "title_original": "I'm happy to have Calvert-Lewin - Farke",
+      "summary_original": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+      "context": {
+        "what": "Кэлверт-Льюин отметился голом и ассистом в победе «Лидса» над «Эвертоном».",
+        "why": "Нападающий сыграл ключевую роль в матче против клуба, за который выступал раньше.",
+        "next": "Следим за дальнейшими выступлениями Кэлверта-Льюина за «Лидс»."
+      },
+      "is_rumor": false,
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bbc/live/1a5702d0-0635-11f2-83aa-1be806eb3ef7.jpg",
+      "published_at": "2027-01-01T22:46:49Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "bbcsport-ca7cba7b",
+      "source": {
+        "id": "bbcsport",
+        "name": "BBC Sport",
+        "country": "Великобритания",
+        "lang": "en",
+        "homepage": "https://www.bbc.com/sport/football"
+      },
+      "category": "epl",
+      "category_label": "АПЛ",
+      "title_ru": "«Лидс» обыграл «Эвертон» и поднялся в топ-4 АПЛ",
+      "summary_ru": "Доминик Калверт-Льюин забил в ворота бывшего клуба, а «Лидс» уверенно победил испытывающий трудности «Эвертон». Команда поднялась на четвёртое место в Премьер-лиге, давление на Дэвида Мойеса усилилось.",
+      "title_original": "Leeds beat struggling Everton to jump into top four",
+      "summary_original": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
+      "context": {
+        "what": "«Лидс» победил «Эвертон» и вышел на четвёртое место в АПЛ.",
+        "why": "Результат укрепил позиции «Лидса» в верхней части таблицы и усилил давление на Мойеса.",
+        "next": "Следим за дальнейшими результатами команд и реакцией на положение «Эвертона»."
+      },
+      "is_rumor": false,
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg",
+      "published_at": "2027-01-01T22:39:12Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "espn-6fd60f00",
+      "source": {
+        "id": "espn",
+        "name": "ESPN FC",
+        "country": "США",
+        "lang": "en",
+        "homepage": "https://www.espn.com/soccer/"
+      },
+      "category": "transfers",
+      "category_label": "Трансферы",
+      "title_ru": "Манчестер Юнайтед отозвал Чидо Оби из аренды в «Виллем II»",
+      "summary_ru": "Нападающий провёл за нидерландский клуб семь матчей. Решение последовало на фоне критики со стороны тренера.",
+      "title_original": "Man United recall Chido Obi from Willem II loan after 7 games, boss criticism",
+      "summary_original": "Manchester United have recalled teenage striker Chido Obi from his loan spell at Willem II.",
+      "context": {
+        "what": "«Манчестер Юнайтед» завершил аренду Чидо Оби в «Виллем II».",
+        "why": "Отзыв прерывает игровую практику форварда в нидерландском клубе.",
+        "next": "Следим за заявлениями клуба о дальнейших планах на игрока."
+      },
+      "is_rumor": false,
+      "url": "https://www.espn.com/soccer/story/_/id/50940766/man-united-chido-obi-willem-loan",
+      "image": "https://a.espncdn.com/photo/2026/1202/r1754401_1296x729_16-9.jpg",
+      "published_at": "2027-01-01T22:39:04Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "mundodeportivo-568f271b",
+      "source": {
+        "id": "mundodeportivo",
+        "name": "Mundo Deportivo",
+        "country": "Испания",
+        "lang": "es",
+        "homepage": "https://www.mundodeportivo.com/futbol"
+      },
+      "category": "transfers",
+      "category_label": "Трансферы",
+      "title_ru": "Алексис Гарсия покинет «Сант-Андреу» после выплаты отступных «Эльденсе»",
+      "summary_ru": "«Сант-Андреу» сообщил, что «Эльденсе» выплатит отступные за нападающего Алексиса Гарсию. Футболист и его представитель отказались от предложения продлить контракт, которое президент клуба Тайто Судзуки сделал во время визита в ноябре. Гарсия уйдёт из команды в зимнее трансферное окно.",
+      "title_original": "Alexis García se marcha del Sant Andreu en este mercado invernal",
+      "summary_original": "El Sant Andreu anunció que el Eldense abonará la cláusula de rescisión del atacante Alexis García , después de que el futbolista y su representante hayan rechazado la propuesta de renovación que les trasladó el presidente del club, Taito Suzuki , durante su visita del pasado mes de noviembre. De esta manera, el jugador dejará la disciplina cuatribarrada en este mercado de invierno para iniciar…",
+      "context": {
+        "what": "«Эльденсе» выплатит клаусулу за Алексиса Гарсию, и нападающий покинет «Сант-Андреу» зимой.",
+        "why": "Игрок отказался продлевать контракт с клубом.",
+        "next": "Следим за официальными сообщениями о завершении перехода."
+      },
+      "is_rumor": false,
+      "url": "https://www.mundodeportivo.com/futbol/futbol-catala/20270101/1004269001/alexis-garcia-marcha-sant-andreu-mercado-invernal.html",
+      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b3829e757dd7.r_d.722-587-0.png",
+      "published_at": "2027-01-01T22:35:58Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "championat-46f098ee",
+      "source": {
+        "id": "championat",
+        "name": "Чемпионат",
+        "country": "Россия",
+        "lang": "ru",
+        "homepage": "https://www.championat.com/football/"
+      },
+      "category": "epl",
+      "category_label": "АПЛ",
+      "title_ru": "ESPN назвал переход Фернандеса в «Манчестер Сити» худшим в АПЛ",
+      "summary_ru": "По версии ESPN, трансфер аргентинского полузащитника Энцо Фернандеса из «Челси» в «Манчестер Сити» стал худшим в первой половине сезона АПЛ.",
+      "title_original": "ESPN назвал трансфер Фернандеса в «Манчестер Сити» худшим в первой половине сезона АПЛ",
+      "summary_original": "Переход аргентинского полузащитника Энцо Фернандеса из «Челси» в «Манчестер Сити» признан худшим трансфером первой половины сезона АПЛ по версии ESPN.",
+      "context": {
+        "what": "ESPN оценил переход Фернандеса как худший трансфер первой половины сезона АПЛ.",
+        "why": "Оценка касается заметного перехода между клубами английской Премьер-лиги.",
+        "next": "Следим за дальнейшими оценками игры Фернандеса и официальными заявлениями клубов."
+      },
+      "is_rumor": false,
+      "url": "https://www.championat.com/football/news-6762362-espn-nazval-transfer-fernandesa-v-manchester-siti-hudshim-v-pervoj-polovine-sezona-apl.html",
+      "image": "https://img.championat.com/news/big/k/t/espn-nazval-transfer-fernandesa-v-manchester-siti-hudshim-v-pervoj-polovine-sezona-apl_17988429261188473211.jpg",
+      "published_at": "2027-01-01T22:35:30Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
       "id": "skysports-18bc2223",
       "source": {
         "id": "skysports",
@@ -121,6 +485,34 @@ window.OFFGOAL_NEWS = {
       "url": "https://www.skysports.com/football/news/11095/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
       "image": "https://e1.365dm.com/26/10/1920x1080/skysports-premier-league-arsenal_7380052.jpg?20261018171440",
       "published_at": "2027-01-01T22:30:00Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "espn-caaee2f6",
+      "source": {
+        "id": "espn",
+        "name": "ESPN FC",
+        "country": "США",
+        "lang": "en",
+        "homepage": "https://www.espn.com/soccer/"
+      },
+      "category": "transfers",
+      "category_label": "Трансферы",
+      "title_ru": "«Манчестер Юнайтед» следит за ситуацией Майлза Льюиса-Скелли",
+      "summary_ru": "По данным ESPN FC, «Манчестер Юнайтед» наблюдает за ситуацией Майлза Льюиса-Скелли в «Арсенале». Сообщается, что интерес к игроку проявляют и другие клубы.",
+      "title_original": "Transfer rumors, news: Man United among clubs eyeing Myles Lewis-Skelly",
+      "summary_original": "Manchester United are reportedly monitoring Myles Lewis-Skelly's situation at Arsenal. Transfer Talk has the latest.",
+      "context": {
+        "what": "«Манчестер Юнайтед» следит за ситуацией Льюиса-Скелли в «Арсенале».",
+        "why": "Игрок привлёк внимание нескольких клубов, однако о переговорах или предложениях не сообщается.",
+        "next": "Следим за официальными заявлениями и дальнейшими сообщениями о возможном интересе."
+      },
+      "is_rumor": true,
+      "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766334_1296x729_16-9.jpg",
+      "published_at": "2027-01-01T22:27:35Z",
       "translated": true,
       "enriched": true,
       "manual": false
@@ -177,6 +569,34 @@ window.OFFGOAL_NEWS = {
       "url": "https://www.marca.com/futbol/real-madrid/2027/01/01/rodrygo-vuelve-madrid-suyo.html",
       "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2027/01/01/6b37fdb316b2d.jpeg",
       "published_at": "2027-01-01T22:20:32Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "skysports-ff0a4b51",
+      "source": {
+        "id": "skysports",
+        "name": "Sky Sports",
+        "country": "Великобритания",
+        "lang": "en",
+        "homepage": "https://www.skysports.com/football"
+      },
+      "category": "epl",
+      "category_label": "АПЛ",
+      "title_ru": "Калверт-Льюин рассказал о значении гола в ворота «Эвертона»",
+      "summary_ru": "Нападающий «Лидса» Доминик Калверт-Льюин заявил, что его гол бывшему клубу значил для него «больше, чем футбол». Он рассказал об эмоциональных последствиях угроз убийством, которые получил после ухода из «Эвертона».",
+      "title_original": "Calvert-Lewin: Scoring against Everton was about more than football",
+      "summary_original": "Leeds striker Dominic Calvert-Lewin said his goal against former club Everton was about \"more than football\" after revealing the emotional toll of receiving death threats in the wake of his Toffees' exit.",
+      "context": {
+        "what": "Калверт-Льюин объяснил личное значение гола бывшему клубу и рассказал об угрозах после ухода.",
+        "why": "История показывает, что эпизод был связан не только с футбольным соперничеством, но и с переживаниями игрока.",
+        "next": "Следим за дальнейшими заявлениями Калверт-Льюина и клубов."
+      },
+      "is_rumor": false,
+      "url": "https://www.skysports.com/football/news/11095/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
+      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-calvert-lewin-everton_7445988.jpg?20270101223511",
+      "published_at": "2027-01-01T22:17:00Z",
       "translated": true,
       "enriched": true,
       "manual": false
@@ -378,34 +798,6 @@ window.OFFGOAL_NEWS = {
       "manual": false
     },
     {
-      "id": "championat-4ab50704",
-      "source": {
-        "id": "championat",
-        "name": "Чемпионат",
-        "country": "Россия",
-        "lang": "ru",
-        "homepage": "https://www.championat.com/football/"
-      },
-      "category": "epl",
-      "category_label": "АПЛ",
-      "title_ru": "«Лидс» обыграл «Эвертон» в матче 19-го тура АПЛ",
-      "summary_ru": "В ночь с 1 на 2 января «Лидс Юнайтед» победил «Эвертон» в матче 19-го тура английской Премьер-лиги. Хозяева забили три гола в первом тайме.",
-      "title_original": "«Лидс Юнайтед» обыграл «Эвертон» в матче 19-го тура АПЛ, забив три гола в первом тайме",
-      "summary_original": "В ночь с 1 на 2 января состоялся матч 19-го тура английской Премьер-лиги, в котором встречались «Лидс Юнайтед» и «Эвертон».",
-      "context": {
-        "what": "«Лидс Юнайтед» обыграл «Эвертон» в матче чемпионата Англии.",
-        "why": "Победа принесла «Лидсу» очки в 19-м туре АПЛ.",
-        "next": "Следим за дальнейшими результатами команд в чемпионате."
-      },
-      "is_rumor": false,
-      "url": "https://www.championat.com/football/news-6762360-lids-yunajted-everton-rezultat-matcha-1-yanvarya-2027-schet-3-1-19-j-tur-anglijskoj-premer-ligi-2026-2027.html",
-      "image": "https://img.championat.com/news/big/t/x/lids-yunajted-obygral-everton-v-matche-19-go-tura-apl-zabiv-tri-gola-v-pervom-tajme_17988410401940475268.jpg",
-      "published_at": "2027-01-01T21:56:42Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
       "id": "marca-f020d15b",
       "source": {
         "id": "marca",
@@ -485,62 +877,6 @@ window.OFFGOAL_NEWS = {
       "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268582/bicentenario-raphinha-quiere-estrenarse-cornella-prat.html",
       "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/31/6b3646970f07e.jpeg",
       "published_at": "2027-01-01T21:22:09Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "mundodeportivo-09012ea3",
-      "source": {
-        "id": "mundodeportivo",
-        "name": "Mundo Deportivo",
-        "country": "Испания",
-        "lang": "es",
-        "homepage": "https://www.mundodeportivo.com/futbol"
-      },
-      "category": "laliga",
-      "category_label": "Ла Лига",
-      "title_ru": "Mundo Deportivo вспомнил лучшие моменты игроков «Барселоны» в 2026 году",
-      "summary_ru": "Издание подвело итоги 2026 года для футболистов и болельщиков «Барселоны». Команда начинает 2027-й, отставая от «Реала» на восемь очков в Ла Лиге; выход в плей-офф Лиги чемпионов почти обеспечен, а в Кубке Испании каталонцы стремятся пройти дальше.",
-      "title_original": "El mejor momento del 2026 para los jugadores del Barça",
-      "summary_original": "El 2026 ya es historia y el Barça arranca un 2027 plagado de ilusiones. A ocho puntos del Real Madrid en Liga, con la clasificación a la fase eliminatoria de Champions casi en el bolsillo y buscando avanzar fases en Copa, el equipo azulgrana aspira a ganarlo todo este año, aunque deja atrás también 12 meses de buenos recuerdos para los futbolistas y para los aficionados.",
-      "context": {
-        "what": "Mundo Deportivo напомнило о ярких моментах «Барселоны» за 2026 год и обозначило цели команды на 2027-й.",
-        "why": "Каталонцы рассчитывают бороться за трофеи сразу в нескольких турнирах.",
-        "next": "Следим за выступлениями «Барселоны» в Ла Лиге, Лиге чемпионов и Кубке Испании."
-      },
-      "is_rumor": false,
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268958/mejor-momento-2026-jugadores-barca.html",
-      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/05/13/6a04d3b22118a.jpeg",
-      "published_at": "2027-01-01T21:15:00Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "championat-480a14d6",
-      "source": {
-        "id": "championat",
-        "name": "Чемпионат",
-        "country": "Россия",
-        "lang": "ru",
-        "homepage": "https://www.championat.com/football/"
-      },
-      "category": "epl",
-      "category_label": "АПЛ",
-      "title_ru": "Рио Нгумоа хочет выиграть трофей с «Ливерпулем» в 2027 году",
-      "summary_ru": "Полузащитник подвёл итоги прошедшего года и назвал главной целью на 2027-й победу в трофее с «Ливерпулем».",
-      "title_original": "Полузащитник Рио Нгумоа назвал главную цель на 2027 год в составе «Ливерпуля»",
-      "summary_original": "Полузащитник Рио Нгумоа подвёл итоги прошедшего года и рассказал о главной цели на 2027-й. Футболист хочет выиграть трофей с «Ливерпулем».",
-      "context": {
-        "what": "Рио Нгумоа рассказал о своей цели на 2027 год.",
-        "why": "Футболист рассчитывает завоевать трофей в составе «Ливерпуля».",
-        "next": "Следим за выступлениями Нгумоа и результатами «Ливерпуля»."
-      },
-      "is_rumor": false,
-      "url": "https://www.championat.com/football/news-6762352-poluzaschitnik-rio-ngumoa-nazval-glavnuyu-cel-na-2027-god-v-sostave-liverpulya.html",
-      "image": "https://img.championat.com/news/big/d/c/poluzaschitnik-rio-ngumoa-nazval-glavnuyu-cel-na-2027-god-v-sostave-liverpulya_1798837245190754962.jpg",
-      "published_at": "2027-01-01T21:00:49Z",
       "translated": true,
       "enriched": true,
       "manual": false
@@ -658,58 +994,6 @@ window.OFFGOAL_NEWS = {
       "manual": false
     },
     {
-      "id": "bbcsport-76065f8a",
-      "source": {
-        "id": "bbcsport",
-        "name": "BBC Sport",
-        "country": "Великобритания",
-        "lang": "en",
-        "homepage": "https://www.bbc.com/sport/football"
-      },
-      "category": "transfers",
-      "category_label": "Трансферы",
-      "title_ru": "Слухи: интерес «Манчестер Юнайтед» к Куансе опровергнут",
-      "summary_ru": "BBC Sport сообщает, что интерес «Манчестер Юнайтед» к Джареллу Куансе отвергнут. Также издание упоминает возможный уход Раяна Аит-Нури из «Манчестер Сити» и переход Харви Эллиотта в «Халл».",
-      "title_original": "Man Utd's Quansah interest dismissed - Saturday's gossip",
-      "summary_original": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
-      "context": {
-        "what": "В подборке слухов BBC Sport собраны сообщения о возможных трансферных перемещениях трёх футболистов.",
-        "why": "Эти сообщения касаются возможных изменений в составах нескольких английских клубов.",
-        "next": "Следим за официальными заявлениями клубов и игроков."
-      },
-      "is_rumor": true,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/608c/live/5814fcf0-061f-11f2-857b-116d6e26972c.png",
-      "published_at": "2027-01-01T20:17:58Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "marca-6ce530aa",
-      "source": {
-        "id": "marca",
-        "name": "Marca",
-        "country": "Испания",
-        "lang": "es",
-        "homepage": "https://www.marca.com/futbol.html"
-      },
-      "category": "laliga",
-      "category_label": "Ла Лига",
-      "title_ru": "Реал Сосьедад - Осасуна | Новогодняя резолюционная дуэль",
-      "summary_ru": "Команда Тшуриурдин хочет начать побеждать с чистого листа · Наваррцы одержат победу дома четыре месяца спустя",
-      "title_original": "Real Sociedad - Osasuna | Duelo de propósitos para año nuevo",
-      "summary_original": "El conjunto txuriurdin quiere arrancar ganando con una portería a cero · Los navarros, a vencer a domicilio cuatro meses después",
-      "context": null,
-      "is_rumor": false,
-      "url": "https://www.marca.com/futbol/2027/01/01/real-sociedad-osasuna-duelo-propositos-ano-nuevo.html",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2027/01/01/6b37ecd465721.jpeg",
-      "published_at": "2027-01-01T20:11:34Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
       "id": "espn-ef5a999a",
       "source": {
         "id": "espn",
@@ -762,58 +1046,6 @@ window.OFFGOAL_NEWS = {
       "manual": false
     },
     {
-      "id": "championat-8f5723f2",
-      "source": {
-        "id": "championat",
-        "name": "Чемпионат",
-        "country": "Россия",
-        "lang": "ru",
-        "homepage": "https://www.championat.com/football/"
-      },
-      "category": "epl",
-      "category_label": "АПЛ",
-      "title_ru": "Доумен рассказал о целях после подписания контракта с «Арсеналом»",
-      "summary_ru": "17-летний атакующий полузащитник Макс Доумен хочет закрепиться в основном составе «Арсенала» и продолжать выигрывать трофеи с командой.",
-      "title_original": "Макс Доумен рассказал о целях после подписания контракта с «Арсеналом»",
-      "summary_original": "17-летний атакующий полузащитник Макс Доумен намерен закрепиться в основном составе «Арсенала» и продолжить выигрывать трофеи вместе с командой.",
-      "context": {
-        "what": "Доумен рассказал о своих целях после подписания контракта с «Арсеналом».",
-        "why": "Игрок намерен закрепиться в основной команде лондонского клуба.",
-        "next": "Следим за тем, как Доумен будет получать возможности в основном составе."
-      },
-      "is_rumor": false,
-      "url": "https://www.championat.com/football/news-6762332-maks-doumen-rasskazal-o-celyah-posle-podpisaniya-kontrakta-s-arsenalom.html",
-      "image": "https://img.championat.com/news/big/x/e/maks-doumen-rasskazal-o-celyah-posle-podpisaniya-kontrakta-s-arsenalom_17988328751247742316.jpg",
-      "published_at": "2027-01-01T19:47:56Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "skysports-b1af7778",
-      "source": {
-        "id": "skysports",
-        "name": "Sky Sports",
-        "country": "Великобритания",
-        "lang": "en",
-        "homepage": "https://www.skysports.com/football"
-      },
-      "category": "epl",
-      "category_label": "АПЛ",
-      "title_ru": "Какой поворот! «Бернли» выходит из двух поражений и побеждает «Шефф Юнайтед»",
-      "summary_ru": "Основные моменты матча Sky Bet Championship между «Бернли» и «Шеффилд Юнайтед».",
-      "title_original": "What a turnaround! Burnley come from two down to beat Sheff Utd",
-      "summary_original": "Highlights of the Sky Bet Championship match between Burnley and Sheffield United.",
-      "context": null,
-      "is_rumor": false,
-      "url": "https://www.skysports.com/watch/video/13629207/burnley-4-2-sheffield-united-championship-highlights",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-football-burnley_7445887.jpg?20270101193559",
-      "published_at": "2027-01-01T19:27:00Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
       "id": "espn-7269b199",
       "source": {
         "id": "espn",
@@ -833,30 +1065,6 @@ window.OFFGOAL_NEWS = {
       "url": "https://www.espn.com/soccer/story/_/id/50939468/cristiano-ronaldo-al-nassr-al-hilal",
       "image": "https://a.espncdn.com/photo/2027/0101/r1766293_1296x729_16-9.jpg",
       "published_at": "2027-01-01T19:16:37Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "bbcsport-a1978810",
-      "source": {
-        "id": "bbcsport",
-        "name": "BBC Sport",
-        "country": "Великобритания",
-        "lang": "en",
-        "homepage": "https://www.bbc.com/sport/football"
-      },
-      "category": "epl",
-      "category_label": "АПЛ",
-      "title_ru": "24-летний бразильский нападающий Сейлс умер после травмы головы на тренировке",
-      "summary_ru": "Бразильский нападающий Артур Сейлс скончался в возрасте 24 лет после серьезной травмы головы во время тренировки в прошлом месяце.",
-      "title_original": "Brazilian striker Sales, 24, dies after suffering head injury in training",
-      "summary_original": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
-      "context": null,
-      "is_rumor": false,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
-      "published_at": "2027-01-01T19:08:26Z",
       "translated": true,
       "enriched": true,
       "manual": false
@@ -986,34 +1194,6 @@ window.OFFGOAL_NEWS = {
       "manual": false
     },
     {
-      "id": "championat-9d3d7498",
-      "source": {
-        "id": "championat",
-        "name": "Чемпионат",
-        "country": "Россия",
-        "lang": "ru",
-        "homepage": "https://www.championat.com/football/"
-      },
-      "category": "world",
-      "category_label": "Мир",
-      "title_ru": "«Аль-Хиляль» победил «Аль-Наср» в чемпионате Саудовской Аравии",
-      "summary_ru": "«Аль-Хиляль» обыграл «Аль-Наср» в матче 17-го тура саудовской Про-Лиги сезона-2026/2027.",
-      "title_original": "«Аль-Хиляль» обыграл «Аль-Наср» в матче 17-го тура чемпионата Саудовской Аравии",
-      "summary_original": "Завершился матч 17-го тура саудовской Про-Лиги сезона-2026/2027 между клубами «Аль-Наср» и «Аль-Хиляль».",
-      "context": {
-        "what": "«Аль-Хиляль» победил «Аль-Наср» в матче 17-го тура Про-Лиги.",
-        "why": "Встреча двух саудовских клубов прошла в рамках чемпионата страны.",
-        "next": "Следим за дальнейшими результатами команд в Про-Лиге."
-      },
-      "is_rumor": false,
-      "url": "https://www.championat.com/football/news-6762312-al-nasr-al-hilyal-rezultat-matcha-1-yanvarya-2027-schet-0-1-17-j-tur-pro-ligi-2026-2027.html",
-      "image": "https://img.championat.com/news/big/z/z/al-hilyal-obygral-al-nasr-v-matche-17-go-tura-chempionata-saudovskoj-aravii_1798828243211233368.jpg",
-      "published_at": "2027-01-01T18:30:44Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
       "id": "espn-2bb9dd1d",
       "source": {
         "id": "espn",
@@ -1057,150 +1237,6 @@ window.OFFGOAL_NEWS = {
       "url": "https://www.kicker.de/zum-vorbereitungsstart-fcn-stellt-vier-profis-frei-1285333/artikel#omrss",
       "image": null,
       "published_at": "2027-01-01T17:44:18Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "espn-7878f3d8",
-      "source": {
-        "id": "espn",
-        "name": "ESPN FC",
-        "country": "США",
-        "lang": "en",
-        "homepage": "https://www.espn.com/soccer/"
-      },
-      "category": "epl",
-      "category_label": "АПЛ",
-      "title_ru": "Аарон Рэмзи потерпел поражение в дебютном матче «Бристоль Сити» из-за опоздания «Вест Хэма»",
-      "summary_ru": "Аарон Рэмси в качестве тренера «Бристоль Сити» начал проигрыш, поскольку поздний удар Мохамаду Канте принес «Вест Хэму» тяжелую победу над «Эштон Гейт» в чемпионате Sky Bet Championship со счетом 2:1.",
-      "title_original": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
-      "summary_original": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kanté's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate.",
-      "context": null,
-      "is_rumor": false,
-      "url": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham",
-      "image": "https://a.espncdn.com/photo/2027/0101/r1766260_1296x729_16-9.jpg",
-      "published_at": "2027-01-01T17:23:24Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "espn-a9977365",
-      "source": {
-        "id": "espn",
-        "name": "ESPN FC",
-        "country": "США",
-        "lang": "en",
-        "homepage": "https://www.espn.com/soccer/"
-      },
-      "category": "world",
-      "category_label": "Мир",
-      "title_ru": "Болтон испортил 1000-й матч Фила Паркинсона победой над Рексхэмом со счетом 2:1",
-      "summary_ru": "1000-й матч Фила Паркинсона под руководством тренера закончился разочаровывающим поражением от одного из его бывших клубов, когда «Рексхэм» проиграл «Болтону» со счетом 2–1.",
-      "title_original": "Bolton spoil Phil Parkinson's 1000th match with 2-1 win at Wrexham",
-      "summary_original": "Phil Parkinson's 1,000th match in management ended in a frustrating defeat to one of his former clubs as Wrexham went down 2-1 to Bolton.",
-      "context": null,
-      "is_rumor": false,
-      "url": "https://www.espn.com/soccer/report/_/gameId/401880564",
-      "image": "https://a.espncdn.com/photo/2027/0101/r1766255_1296x729_16-9.jpg",
-      "published_at": "2027-01-01T17:16:24Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "espn-2c63c636",
-      "source": {
-        "id": "espn",
-        "name": "ESPN FC",
-        "country": "США",
-        "lang": "en",
-        "homepage": "https://www.espn.com/soccer/"
-      },
-      "category": "world",
-      "category_label": "Мир",
-      "title_ru": "30 желаний футбола в 2027 году: прозрачность, справедливость «Манчестер Сити», «Единая нормальность»",
-      "summary_ru": "Чтобы отпраздновать Новый год, Габ Маркотти делится своими 30 пожеланиями мировому футболу, которые он хотел бы воплотить в жизнь в 2027 году.",
-      "title_original": "30 wishes for soccer in 2027: Transparency, Man City justice, United normality",
-      "summary_original": "To celebrate the new year, Gab Marcotti shares his 30 wishes for world soccer that he'd like to become reality in 2027.",
-      "context": null,
-      "is_rumor": false,
-      "url": "https://www.espn.com/soccer/story/_/id/50938153/30-soccer-wishes-2027-new-year",
-      "image": "https://a.espncdn.com/photo/2027/0101/r1766226_1296x729_16-9.jpg",
-      "published_at": "2027-01-01T17:09:27Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "bbcsport-723d0c38",
-      "source": {
-        "id": "bbcsport",
-        "name": "BBC Sport",
-        "country": "Великобритания",
-        "lang": "en",
-        "homepage": "https://www.bbc.com/sport/football"
-      },
-      "category": "transfers",
-      "category_label": "Трансферы",
-      "title_ru": "Присматриваться к шестерке сильнейших и одновременно столкнуться с вылетом – парадокс премьер-лиги",
-      "summary_ru": "Новый год, новые надежды и мечты, но та же хаотичная шотландская премьер-лига.",
-      "title_original": "Eyeing top six & facing relegation at same time - the Premiership paradox",
-      "summary_original": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
-      "context": null,
-      "is_rumor": false,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/341d/live/b9138740-0603-11f2-9482-1fe8b740ebf2.jpg",
-      "published_at": "2027-01-01T16:52:59Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "bbcsport-39933da1",
-      "source": {
-        "id": "bbcsport",
-        "name": "BBC Sport",
-        "country": "Великобритания",
-        "lang": "en",
-        "homepage": "https://www.bbc.com/sport/football"
-      },
-      "category": "epl",
-      "category_label": "АПЛ",
-      "title_ru": "Сейчас не время для переговоров по контракту Шоу и Магуайра – Почеттино",
-      "summary_ru": "Главный тренер «Манчестер Юнайтед» Маурисио Почеттино хвалит Гарри Магуайра и Люка Шоу, но говорит, что переговоры по контракту не являются приоритетом на данный момент.",
-      "title_original": "Now not the time for Shaw and Maguire contract talks - Pochettino",
-      "summary_original": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-      "context": null,
-      "is_rumor": false,
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
-      "published_at": "2027-01-01T15:44:39Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "bbcsport-d6d808d2",
-      "source": {
-        "id": "bbcsport",
-        "name": "BBC Sport",
-        "country": "Великобритания",
-        "lang": "en",
-        "homepage": "https://www.bbc.com/sport/football"
-      },
-      "category": "epl",
-      "category_label": "АПЛ",
-      "title_ru": "Чарльтон подписал бывшего нападающего Брайтона Марча",
-      "summary_ru": "«Чарльтон Атлетик» подписал краткосрочное соглашение с бывшим нападающим «Брайтона» Солли Марчем.",
-      "title_original": "Charlton sign former Brighton winger March",
-      "summary_original": "Charlton Athletic sign former Brighton winger Solly March on a short-term deal.",
-      "context": null,
-      "is_rumor": false,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5cd/live/423a66c0-05e5-11f2-a858-81abf425c28e.jpg",
-      "published_at": "2027-01-01T13:16:30Z",
       "translated": true,
       "enriched": true,
       "manual": false
