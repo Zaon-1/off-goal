@@ -21,7 +21,7 @@ def article_response() -> dict:
             "Клуб подтвердил переговоры о переходе игрока и назвал позицию, которую планирует усилить.",
             "Официальное решение пока не принято, поэтому условия сделки нельзя считать согласованными.",
             "Для тактического разбора важно отличать подтверждённые слова клуба от интерпретации источников.",
-        ] * 5
+        ] * 12
     )
     return {
         "slug": "evidence-backed-match-report",
@@ -29,7 +29,7 @@ def article_response() -> dict:
         "excerpt": "Клуб подтвердил переговоры, но окончательное решение ещё не принято. Разбираем подтверждённые детали и то, что пока остаётся неизвестным.",
         "type": "Разбор",
         "rubricKey": "rpl",
-        "short": ["Переговоры подтверждены клубом.", "Условия сделки пока не объявлены.", "Оценки источников отделены от фактов."],
+        "short": ["Переговоры подтверждены клубом.", "Условия сделки пока не объявлены.", "Оценки источников отделены от фактов.", "Следующий шаг — дождаться официального решения."],
         "body": [
             {"p": paragraph},
             {"h2": "Что подтверждено"},
@@ -198,6 +198,20 @@ class AgentSourceTests(unittest.TestCase):
         self.assertIn("Проверка соединения", prompt)
         self.assertNotIn("secret-test-key", "\n".join(messages))
         self.assertTrue(any("configured (not displayed)" in line for line in messages))
+
+    def test_codex_payload_omits_unsupported_temperature_and_json_mode(self):
+        response = {"choices": [{"message": {"content": '{"ok":true}'}}]}
+        with patch.object(ai_agent, "post_json", return_value=response) as post:
+            parsed, model = ai_agent.call_llm_article("system", "user", (
+                "secret-test-key", "https://api.guardrelay.ai/v1", "gpt-6-luna"
+            ))
+        payload = post.call_args.args[1]
+        self.assertEqual(model, "gpt-6-luna")
+        self.assertEqual(parsed, {"ok": True})
+        self.assertEqual(payload["max_completion_tokens"], ai_agent._llm_max_tokens())
+        self.assertNotIn("temperature", payload)
+        self.assertNotIn("response_format", payload)
+        self.assertNotIn("reasoning", payload)
 
     def test_writer_model_can_override_feed_model(self):
         with patch.object(ai_agent, "llm_config", return_value=("key", "https://provider.example/v1", "feed-model")), \

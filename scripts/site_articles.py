@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from site_common import (
-    ICON_CHECK, ICON_INFO, abs_link, article_word_count_for_meta, breadcrumb_ld,
+    abs_link, article_word_count_for_meta, breadcrumb_ld,
     breadcrumbs_html, esc, external_attrs, format_date_long, format_date_short,
     is_external, publisher_ld, render_cover, resolve_href, rubric_tag_class,
     share_row, site_footer, site_header, site_url_join, slugify, status_meta,
@@ -194,38 +194,6 @@ def comments_section(target: str, site: dict) -> str:
     )
 
 
-def trust_box(article: dict, site: dict, prefix: str) -> str:
-    status = article.get("status")
-    contact = ((site.get("emails") or {}).get("corrections") or "corrections@offgoal.example")
-    if status == "demo":
-        title = "Как мы готовили материал"
-        body = (
-            "<p>Это демонстрационный материал: события, цифры, авторы и цитаты вымышлены "
-            "для презентации прототипа. В рабочей версии здесь будут ссылки на первоисточники, "
-            "время проверки и имя редактора.</p>"
-        )
-        icon = ICON_INFO
-    else:
-        title = "Как мы готовили материал"
-        parts = []
-        if article.get("editor"):
-            parts.append("<p>Редактор выпуска: <strong>%s</strong>.</p>" % esc(article["editor"]))
-        parts.append(
-            '<p>Нашли неточность? Напишите на <a href="mailto:%s">%s</a> — исправим и '
-            'зафиксируем правку.</p>' % (esc(contact), esc(contact))
-        )
-        body = "".join(parts)
-        icon = ICON_CHECK
-    return (
-        '<div class="trust-box">'
-        '<div class="trust-box__head">%s %s</div>%s'
-        '<p><a href="%sabout.html#ai">Редакционная политика →</a> · '
-        '<a href="%sabout.html#sources">Источники и авторские права →</a></p>'
-        '</div>'
-        % (icon, esc(title), body, esc(prefix), esc(prefix))
-    )
-
-
 def choose_related(article: dict, all_articles: list, limit: int = 3) -> list:
     slug = article.get("slug")
     rubric = article.get("rubricKey")
@@ -396,7 +364,6 @@ def render_article_page(root: Path, site: dict, article: dict, all_articles: lis
         '          <div class="article-body" id="article-body">\n' + body_html + '\n          </div>\n'
         + context_html + '\n'
         + sources_html + '\n'
-        + trust_box(article, site, prefix) + '\n'
         + comments_section("article:" + slug, site) + '\n'
         '        </div>\n'
         '      </div>\n'

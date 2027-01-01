@@ -11,17 +11,17 @@
   <meta property="og:site_name" content="OFF GOAL">
   <meta property="og:title" content="Как мы работаем — OFF GOAL">
   <meta property="og:description" content="Правила «OFF GOAL»: проверка фактов, маркировка форматов и ИИ, открытые исправления, обсуждения и приватность.">
-  <link rel="canonical" href="https://offgoal.example/about.html">
-  <meta property="og:url" content="https://offgoal.example/about.html">
-  <meta property="og:image" content="https://offgoal.example/assets/og/default.png">
+  <link rel="canonical" href="https://zaon-1.github.io/off-goal/about.html">
+  <meta property="og:url" content="https://zaon-1.github.io/off-goal/about.html">
+  <meta property="og:image" content="https://zaon-1.github.io/off-goal/assets/og/default.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="OFF GOAL — футбол без воды">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Как мы работаем — OFF GOAL">
   <meta name="twitter:description" content="Правила «OFF GOAL»: проверка фактов, маркировка форматов и ИИ, открытые исправления, обсуждения и приватность.">
-  <meta name="twitter:image" content="https://offgoal.example/assets/og/default.png">
-  <link rel="alternate" type="application/rss+xml" title="OFF GOAL — RSS" href="https://offgoal.example/rss.xml">
+  <meta name="twitter:image" content="https://zaon-1.github.io/off-goal/assets/og/default.png">
+  <link rel="alternate" type="application/rss+xml" title="OFF GOAL — RSS" href="https://zaon-1.github.io/off-goal/rss.xml">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
   <script>document.documentElement.classList.add('js');</script>
@@ -34,7 +34,6 @@
     <div class="container topbar__inner">
       <div class="topbar__group">
         <span class="topbar__date" id="today">Сегодня</span>
-        <span class="topbar__demo">Демо-прототип</span>
       </div>
       <div class="topbar__group">
         <span>Футбол · РПЛ · Топ-лиги</span>
@@ -292,7 +291,6 @@
           <p><strong>Атрибуция.</strong> На каждой карточке и странице новости указаны название источника и ссылка на оригинальную публикацию. Авторские права на исходные материалы принадлежат их издателям.</p>
           <p><strong>Инсайды и слухи.</strong> Сообщения инсайдеров и трансферные слухи помечаются меткой «Инсайд · не подтверждено», пока сделку не подтвердят клуб или лига.</p>
           <p><strong>Перевод и контекст.</strong> Переводы и пояснения могут содержать неточности; это краткий пересказ, не полный оригинал. Дополнительные факты включаются только при наличии источника, а при противоречиях материал должен быть остановлен до выяснения. Заметили ошибку — сообщите редакции.</p>
-          <p><strong>Если вы издатель.</strong> Не хотите, чтобы ваши материалы попадали в ленту? Напишите на <strong>hello@offgoal.example</strong> — отключим источник.</p>
         </div>
         <div class="contact-grid sources-grid">
           <div class="contact-card">
@@ -377,9 +375,8 @@
         <div class="privacy-note">
           <p><strong>«Мой спорт» хранится только у вас.</strong> Выбранные клубы записываются в <code>localStorage</code> браузера под ключом <code>offgoal-my-clubs</code> и никуда не отправляются. Сбросить выбор можно кнопкой «Сбросить клубы» или очисткой данных сайта в настройках браузера.</p>
           <p><strong>Лента новостей — без трекеров.</strong> Блок «Прямо сейчас» читает статический файл <code>data/news.json</code> с этого же сайта. Мы не встраиваем сторонние счётчики и рекламные пиксели; карточка ведёт на собственную страницу новости, а ссылка на первоисточник остаётся вторичной.</p>
-          <p><strong>Обсуждения.</strong> В локальном MVP имя и текст комментария сохраняются в SQLite-базе на тестовом сервере. IP-адрес используется только в виде хеша для защиты от спама. Первый комментарий автора и сообщения со ссылками могут попасть на проверку; на нарушения можно пожаловаться прямо из обсуждения. Публичный сервер, вход через Telegram/VK/e-mail и обработка запросов на удаление ещё не настроены; адреса почты на этой странице демонстрационные.</p>
-          <p><strong>Без cookie-согласий и трекеров.</strong> В прототипе нет cookie-баннеров, рекламных пикселей и сторонних систем аналитики. Мы не собираем персональные данные и не строим профили.</p>
-          <p><strong>E-mail-форма — демонстрационная.</strong> Адрес из формы дайджеста не отправляется на сервер и не сохраняется. В рабочей версии подключим сервис рассылки с подтверждением подписки (double opt-in) и отпиской в один клик.</p>
+          <p><strong>Обсуждения.</strong> Публичный сервер обсуждений пока не подключён. Не отправляйте личные данные в комментариях на сторонних площадках.</p>
+          <p><strong>Без cookie-согласий и трекеров.</strong> На сайте нет рекламных пикселей и сторонних систем аналитики.</p>
         </div>
       </div>
     </section>
@@ -392,19 +389,9 @@
             <span class="section__eyebrow">Связь</span>
             <h2 class="section__title" id="contacts-title">Контакты и исправления</h2>
           </div>
-          <p class="section__desc">Нашли ошибку или хотите предложить тему? Напишите нам. Почта пока демонстрационная, Telegram-канал — настоящий.</p>
+          <p class="section__desc">Новости канала, новые материалы и связь с редакцией — в Telegram.</p>
         </div>
         <div class="contact-grid">
-          <div class="contact-card">
-            <span class="contact-card__label">Редакция</span>
-            <strong>hello@offgoal.example</strong>
-            <p class="contact-card__note">Темы, новости и обратная связь. Демо-адрес.</p>
-          </div>
-          <div class="contact-card">
-            <span class="contact-card__label">Исправления</span>
-            <strong>corrections@offgoal.example</strong>
-            <p class="contact-card__note">Сообщите о неточности со ссылкой на материал — проверим и исправим открыто.</p>
-          </div>
           <div class="contact-card">
             <span class="contact-card__label">Telegram</span>
             <a href="https://t.me/l_Off_goal" target="_blank" rel="noopener">t.me/l_Off_goal</a>
@@ -472,7 +459,6 @@
         </div>
       </div>
       <div class="footer__bottom">
-        <p class="footer__disclaimer">«OFF GOAL» — прототип футбольного медиа. Новости сопровождаются ссылками на источники; правила подготовки и публикации материалов описаны в редакционной политике. Матч-центр и e-mail-подписка пока не подключены.</p>
         <span class="footer__copy">© <span data-year>2026</span> OFF GOAL</span>
       </div>
     </div>

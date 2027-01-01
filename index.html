@@ -47,7 +47,6 @@
     <div class="container topbar__inner">
       <div class="topbar__group">
         <span class="topbar__date" id="today">Сегодня</span>
-        <span class="topbar__demo">Демо-прототип</span>
       </div>
       <div class="topbar__group">
         <span>Футбол · РПЛ · Топ-лиги</span>
@@ -283,23 +282,23 @@
         <div>
           <span class="section__eyebrow">Дайджест</span>
           <h2 class="subscribe__title" id="subscribe-title">Главное за 5 минут — <span>без воды</span></h2>
-          <p class="subscribe__desc">Telegram-канал OFF GOAL уже доступен. E-mail-форма пока демонстрационная: адрес не отправляется и не сохраняется.</p>
+          <p class="subscribe__desc">Главные футбольные истории и новости — в Telegram-канале OFF GOAL.</p>
         </div>
         <div class="subscribe__actions">
           <a class="btn btn--primary subscribe__telegram" href="https://t.me/l_Off_goal" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.4 3.7c.3-.1.6.2.5.5l-3 14.2c-.1.4-.5.5-.8.3l-4.4-3.2-2.3 2.2c-.3.3-.8.1-.8-.3v-3.2l8.2-6.1c.4-.3-.1-.5-.5-.2l-9.7 5.1-3.4-1.1c-.5-.2-.5-.9.1-1.1L21.4 3.7Z"/></svg>
             Подписаться в Telegram
           </a>
-          <div class="subscribe__or">или на почту</div>
-          <form class="digest-form" data-digest-form novalidate>
-            <label class="sr-only" for="digest-email">E-mail для дайджеста</label>
-            <div class="digest-form__row">
-              <input id="digest-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
-              <button class="btn btn--primary" type="submit">Подписаться</button>
-            </div>
-            <p class="form-message" role="status" aria-live="polite"></p>
-            <p class="digest-form__note">Демо-режим: подписка пока не подключена, данные формы не отправляются и не сохраняются.</p>
-          </form>
+          <template id="future-email-digest-form">
+            <form class="digest-form" data-digest-form novalidate>
+              <label class="sr-only" for="digest-email">E-mail для дайджеста</label>
+              <div class="digest-form__row">
+                <input id="digest-email" name="email" type="email" autocomplete="email" required>
+                <button class="btn btn--primary" type="submit">Подписаться</button>
+              </div>
+              <p class="form-message" role="status" aria-live="polite"></p>
+            </form>
+          </template>
         </div>
       </div>
     </section>

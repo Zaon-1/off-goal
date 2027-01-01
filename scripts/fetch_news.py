@@ -940,11 +940,11 @@ LLM_SYSTEM_PROMPT = (
     "кратко пересказываешь сообщения зарубежных и российских изданий для русскоязычной "
     "ленты новостей. Стиль: коротко, по делу, без кликбейта и без воды. Не копируй полный "
     "текст и не выдумывай факты, цифры, цитаты, даты и имена, которых нет в исходнике. "
-    "Названия клубов, лиг и игроков — в принятом в русских спортивных СМИ написании.\n\n"
+     "Пиши уверенно и прямо, но не усиливай факт сверх источника. Названия клубов, лиг и игроков — в принятом в русских спортивных СМИ написании.\n\n"
     "Верни ТОЛЬКО JSON-объект (без markdown и пояснений) такой структуры:\n"
     "{\n"
     '  "title_ru": "заголовок на русском, 6–14 слов, без CAPS и восклицательных знаков",\n'
-    '  "summary_ru": "суть в 1–2 предложениях, до 220 знаков",\n'
+     '  "summary_ru": "суть в 2–4 фактических предложениях, до 480 знаков; не повторяй заголовок",\n'
     '  "context": {\n'
     '    "what": "что случилось, 1 предложение",\n'
     '    "why": "почему это важно, 1 предложение",\n'
@@ -974,7 +974,7 @@ def normalize_enrichment(raw, computed_category: str):
     title_ru = clean_text(raw.get("title_ru") or "", 200)
     if not title_ru:
         return None
-    summary_ru = clean_text(raw.get("summary_ru") or "", 320)
+    summary_ru = clean_text(raw.get("summary_ru") or "", 520)
     context = None
     ctx = raw.get("context")
     if isinstance(ctx, dict):
@@ -1201,7 +1201,7 @@ def normalize_manual_item(raw: dict, sources_by_id: dict, now: dt.datetime, max_
     category = str(raw.get("category") or source.get("default_category") or "world").lower()
     if category not in ALLOWED_CATEGORIES:
         category = "world"
-    summary_ru = clean_text(raw.get("summary_ru") or "", 400)
+    summary_ru = clean_text(raw.get("summary_ru") or "", 520)
     context = None
     ctx = raw.get("context")
     if isinstance(ctx, dict):

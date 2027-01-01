@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from site_common import (
-    CATEGORY_LABELS, ICON_INFO, NEWS_COVER_VARIANT, abs_link, breadcrumb_ld,
+    CATEGORY_LABELS, NEWS_COVER_VARIANT, abs_link, breadcrumb_ld,
     breadcrumbs_html, category_label, esc, external_attrs, format_date_long,
     format_date_short, page_head_html, publisher_ld, render_cover, share_row,
     site_footer, site_header, site_url_join, slugify, truncate,
@@ -206,27 +206,6 @@ def news_ld(site: dict, item: dict, canonical: str, image_abs: str, generated_at
     }
 
 
-def trust_box_news(item: dict, site: dict, prefix: str) -> str:
-    notes = []
-    if item.get("manual"):
-        notes.append("Материал добавлен в редакционную ленту вручную.")
-    if item.get("translated") is False:
-        notes.append("Заголовок и анонс приведены на языке первоисточника.")
-    if item.get("is_rumor"):
-        notes.append("Это неподтверждённая информация: ждём официального подтверждения клуба, лиги или авторитетного источника.")
-    notes.append("Это краткий пересказ публикации, а не её полный текст. Первоисточник доступен по ссылке выше.")
-    contact = ((site.get("emails") or {}).get("corrections") or "corrections@offgoal.example")
-    return (
-        '<div class="trust-box">'
-        '<div class="trust-box__head">' + ICON_INFO + ' Как мы готовили материал</div>'
-        '<p>' + " ".join(esc(note) for note in notes) + '</p>'
-        '<p><a href="' + esc(prefix) + 'about.html#ai">Редакционная политика →</a> · '
-        '<a href="' + esc(prefix) + 'about.html#sources">Источники и авторские права →</a> · '
-        '<a href="mailto:' + esc(contact) + '">Сообщить об ошибке</a></p>'
-        '</div>'
-    )
-
-
 def render_news_page(root: Path, site: dict, item: dict, all_news: list, generated_at: str) -> str:
     prefix = "../../"
     slug = item["slug"]
@@ -394,7 +373,6 @@ def render_news_page(root: Path, site: dict, item: dict, all_news: list, generat
         '          <p class="news-translation-note"><strong>Пометка:</strong> ' + esc(origin_note(item)) + '. '
         'Материал представляет собой краткий пересказ с контекстом, а не полный текст первоисточника.</p>\n'
         + sources_html + '\n'
-        + trust_box_news(item, site, prefix) + '\n'
         + comments_section("news:" + slug, site) + '\n'
         '        </div>\n'
         '      </div>\n'

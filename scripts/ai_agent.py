@@ -998,18 +998,18 @@ def normalize_article(raw: dict, source: dict) -> tuple:
             text = clean_text(item, 180)
             if text and text not in short:
                 short.append(text)
-    if len(short) < 2:
-        raise AgentError("LLM вернул меньше двух тезисов «Коротко» — черновик не сохранён.")
-    short = short[:5]
-
-    body = normalize_body_blocks(raw.get("body"))
-    paragraphs = [block["p"] for block in body if block.get("p")]
-    headings = [block for block in body if block.get("h2") or block.get("h3")]
     suggested_assessment = raw.get("source_assessment")
     suggested_recommendation = (
         str(suggested_assessment.get("recommendation") or "").strip().lower()
         if isinstance(suggested_assessment, dict) else ""
     )
+    if len(short) < 4 and suggested_recommendation != "short":
+        raise AgentError("Полной статье нужны 4–5 тезисов «Коротко за 30 секунд»; заметка short может содержать меньше.")
+    short = short[:5]
+
+    body = normalize_body_blocks(raw.get("body"))
+    paragraphs = [block["p"] for block in body if block.get("p")]
+    headings = [block for block in body if block.get("h2") or block.get("h3")]
     total_chars = 0
     for block in body:
         for key in ("h2", "h3", "p", "quote"):
@@ -1127,10 +1127,10 @@ def normalize_article(raw: dict, source: dict) -> tuple:
         + [str(item) for block in body for item in (block.get("list") or [])]
     )
     word_count = len(re.findall(r"[A-Za-zА-Яа-яЁё0-9]+(?:[-’'][A-Za-zА-Яа-яЁё0-9]+)*", body_text_for_count))
-    if recommendation == "ready" and word_count < 500:
+    if recommendation == "ready" and word_count < 900:
         raise AgentError(
             "Модель пометила материал как готовую статью, но в тексте только %d слов. "
-            "Полная статья должна содержать 500–1200 слов либо получить рекомендацию short/hold. "
+            "Полная статья должна содержать не менее 900 слов либо получить рекомендацию short/hold. "
             "Черновик не сохранён." % word_count
         )
 
@@ -1878,8 +1878,8 @@ def evaluate_auto_publish_gate(draft: dict) -> dict:
         for item in verified_claims
     ):
         reasons.append("Есть claims без независимого подтверждения из разрешённого источника.")
-    if recommendation == "ready" and word_count < 500:
-        reasons.append("Полная статья короче 500 слов (%d)." % word_count)
+    if recommendation == "ready" and word_count < 900:
+        reasons.append("Полная статья короче 900 слов (%d)." % word_count)
     if recommendation == "short" and word_count < 150:
         reasons.append("Короткая заметка короче 150 слов (%d)." % word_count)
     if len(evidence) < minimum_evidence:

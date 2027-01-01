@@ -210,15 +210,16 @@ def main(argv=None) -> int:
         return 2
     site = dict(site_raw)
     site["url"] = resolve_site_url(args, site_raw)
-    home_path = ROOT / "index.html"
-    try:
-        home_html = home_path.read_text(encoding="utf-8")
-    except OSError as exc:
-        log("Ошибка: не удалось прочитать главную страницу: %s" % exc)
-        return 2
-    updated_home = rewrite_home_site_urls(home_html, site["url"])
-    if updated_home != home_html:
-        write_text(home_path, updated_home)
+    for static_page in ("index.html", "about.html", "live.html"):
+        page_path = ROOT / static_page
+        try:
+            page_html = page_path.read_text(encoding="utf-8")
+        except OSError as exc:
+            log("Ошибка: не удалось прочитать %s: %s" % (static_page, exc))
+            return 2
+        updated_page = rewrite_home_site_urls(page_html, site["url"])
+        if updated_page != page_html:
+            write_text(page_path, updated_page)
 
     articles_payload = load_json(ARTICLES_PATH, None)
     if not isinstance(articles_payload, dict):

@@ -9,8 +9,8 @@
   "telegram": "https://t.me/l_Off_goal",
   "telegramHandle": "@l_Off_goal",
   "emails": {
-    "hello": "hello@offgoal.example",
-    "corrections": "corrections@offgoal.example"
+    "hello": "",
+    "corrections": ""
   },
   "comments": {
     "apiBase": "",
