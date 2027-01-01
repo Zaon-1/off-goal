@@ -3,7 +3,7 @@
    Обновляется скриптом scripts/fetch_news.py вместе с data/news.json. */
 window.OFFGOAL_NEWS = {
   "version": 1,
-  "generated_at": "2027-01-01T20:56:32Z",
+  "generated_at": "2027-01-01T21:16:26Z",
   "mode": "auto",
   "count": 50,
   "sources": [
@@ -97,6 +97,118 @@ window.OFFGOAL_NEWS = {
     }
   ],
   "items": [
+    {
+      "id": "championat-480a14d6",
+      "source": {
+        "id": "championat",
+        "name": "Чемпионат",
+        "country": "Россия",
+        "lang": "ru",
+        "homepage": "https://www.championat.com/football/"
+      },
+      "category": "epl",
+      "category_label": "АПЛ",
+      "title_ru": "Рио Нгумоа хочет выиграть трофей с «Ливерпулем» в 2027 году",
+      "summary_ru": "Полузащитник подвёл итоги прошедшего года и назвал главной целью на 2027-й победу в трофее с «Ливерпулем».",
+      "title_original": "Полузащитник Рио Нгумоа назвал главную цель на 2027 год в составе «Ливерпуля»",
+      "summary_original": "Полузащитник Рио Нгумоа подвёл итоги прошедшего года и рассказал о главной цели на 2027-й. Футболист хочет выиграть трофей с «Ливерпулем».",
+      "context": {
+        "what": "Рио Нгумоа рассказал о своей цели на 2027 год.",
+        "why": "Футболист рассчитывает завоевать трофей в составе «Ливерпуля».",
+        "next": "Следим за выступлениями Нгумоа и результатами «Ливерпуля»."
+      },
+      "is_rumor": false,
+      "url": "https://www.championat.com/football/news-6762352-poluzaschitnik-rio-ngumoa-nazval-glavnuyu-cel-na-2027-god-v-sostave-liverpulya.html",
+      "image": "https://img.championat.com/news/big/d/c/poluzaschitnik-rio-ngumoa-nazval-glavnuyu-cel-na-2027-god-v-sostave-liverpulya_1798837245190754962.jpg",
+      "published_at": "2027-01-01T21:00:49Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "sportsru-1c9229a8",
+      "source": {
+        "id": "sportsru",
+        "name": "Sports.ru",
+        "country": "Россия",
+        "lang": "ru",
+        "homepage": "https://www.sports.ru/football/"
+      },
+      "category": "epl",
+      "category_label": "АПЛ",
+      "title_ru": "ESPN назвал переход Энцо Фернандеса в «Сити» худшим трансфером АПЛ",
+      "summary_ru": "По версии ESPN, переход Энцо Фернандеса из «Челси» в «Манчестер Сити» за 145 млн евро стал худшим трансфером первой половины сезона АПЛ. В список также попали Барколя, Балеба, Сантос и Палестра.",
+      "title_original": "Энцо в «Сити» – худший трансфер 1-й половины сезона АПЛ по версии ESPN. Барколя («Ливерпуль»), Балеба и Сантос («МЮ») и Палестра («Челси») тоже в списке",
+      "summary_original": "ESPN назвал переход Энцо Фернандеса в « Манчестер Сити » худшим трансфером первой половины сезона АПЛ . Аргентинский полузащитник перешел к «горожанам» из «Челси» за 145 млн евро в летнее трансферное окно.",
+      "context": {
+        "what": "ESPN составил список худших трансферов первой половины сезона АПЛ и поставил на первое место переход Энцо Фернандеса в «Манчестер Сити».",
+        "why": "Оценка касается одного из самых дорогих переходов, указанных в исходном сообщении.",
+        "next": "Следим за дальнейшими оценками трансферов и официальными заявлениями клубов."
+      },
+      "is_rumor": false,
+      "url": "https://www.sports.ru/football/1117534812-enczo-v-siti-xudshij-transfer-1-j-poloviny-sezona-apl-po-versii-espn-b.html",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/481/2/share/d8a411_no_logo_no_text_300x300.jpg",
+      "published_at": "2027-01-01T20:55:00Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "mundodeportivo-eb366996",
+      "source": {
+        "id": "mundodeportivo",
+        "name": "Mundo Deportivo",
+        "country": "Испания",
+        "lang": "es",
+        "homepage": "https://www.mundodeportivo.com/futbol"
+      },
+      "category": "laliga",
+      "category_label": "Ла Лига",
+      "title_ru": "Эспаньол начал дерби с «Барселоной» историческим роликом",
+      "summary_ru": "За сутки до матча Эспаньол опубликовал в соцсетях видео об истории городских дерби. Встреча с «Барселоной» Ханс-Дитера Флика пройдёт на «Корнелья-Эль Прат».",
+      "title_original": "El Espanyol ya juega el derbi: \"Nuestras páginas están limpias\"",
+      "summary_original": "A 24 horas para que el balón eche a rodar en Cornellà-El Prat, el RCD Espanyol ya ha empezado a jugar el derbi de este sábado ante el todopoderoso FC Barcelona de Hansi Flick (21:00 h). Lo ha hecho difundiendo, a través de sus redes sociales, un vídeo en el que se repasa la historia de estos duelos ciudadanos.",
+      "context": {
+        "what": "Эспаньол выпустил ролик об истории дерби с «Барселоной».",
+        "why": "Это одно из главных противостояний двух клубов из Барселоны.",
+        "next": "Следим за ходом матча и реакцией команд."
+      },
+      "is_rumor": false,
+      "url": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20270101/1004268973/espanyol-juega-derbi-paginas-limpias.html",
+      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b381251c2243.r_d.1647-545-0.jpeg",
+      "published_at": "2027-01-01T20:53:50Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "mundodeportivo-0983cd01",
+      "source": {
+        "id": "mundodeportivo",
+        "name": "Mundo Deportivo",
+        "country": "Испания",
+        "lang": "es",
+        "homepage": "https://www.mundodeportivo.com/futbol"
+      },
+      "category": "laliga",
+      "category_label": "Ла Лига",
+      "title_ru": "Ло Чельсо увеличил нагрузку на первой тренировке «Бетиса» в году",
+      "summary_ru": "«Бетис» провёл первую тренировку года, продолжив подготовку к матчу с «Алавесом». Ло Чельсо увеличил рабочую нагрузку.",
+      "title_original": "Lo Celso aumenta las cargas de trabajo en el primer entrenamiento del año del Betis",
+      "summary_original": "La primera plantilla del Real Betis se ha ejercitado en la tarde de este 1 de enero en la Ciudad Deportiva Luis del Sol para seguir preparando el choque del próximo lunes ante el Deportivo Alavés (21.00 horas) en La Cartuja.",
+      "context": {
+        "what": "Команда тренировалась 1 января в спортивном центре Луис-дель-Соль, а Ло Чельсо увеличил нагрузку.",
+        "why": "«Бетис» готовится к ближайшему матчу чемпионата против «Алавеса».",
+        "next": "Следим за подготовкой команды к матчу на стадионе «Ла Картуха»."
+      },
+      "is_rumor": false,
+      "url": "https://www.mundodeportivo.com/futbol/betis/20270101/1004268971/celso-aumenta-cargas-trabajo-primer-entrenamiento-ano-betis.html",
+      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/31/6b36480b64908.jpeg",
+      "published_at": "2027-01-01T20:40:04Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
     {
       "id": "dimarzio-da288281",
       "source": {
@@ -414,30 +526,6 @@ window.OFFGOAL_NEWS = {
       "manual": false
     },
     {
-      "id": "mundodeportivo-ea08e964",
-      "source": {
-        "id": "mundodeportivo",
-        "name": "Mundo Deportivo",
-        "country": "Испания",
-        "lang": "es",
-        "homepage": "https://www.mundodeportivo.com/futbol"
-      },
-      "category": "laliga",
-      "category_label": "Ла Лига",
-      "title_ru": "Луис Энрике: «Тот, кто жалуется, потому что не играет, — эгоист»",
-      "summary_ru": "Луис Энрике Мартинес в очередной раз оставил несколько интересных размышлений о футболе и работе тренера в беседе на подкасте Ozone On Air, где его сопровождал Хоакин Вальдес, психолог его тренерского штаба. Астуриец рассказал об управлении раздевалкой, роли запасных и важности таланта.",
-      "title_original": "Luis Enrique: \"El que se queja porque no juega es un egoísta\"",
-      "summary_original": "Luis Enrique Martínez volvió a dejar varias reflexiones interesantes sobre el fútbol y el trabajo de entrenador en una conversación en el podcast Ozone On Air, donde estuvo acompañado por Joaquín Valdés , psicólogo de su cuerpo técnico. El asturiano habló de la gestión del vestuario, el papel de los suplentes y la importancia del talento.",
-      "context": null,
-      "is_rumor": false,
-      "url": "https://www.mundodeportivo.com/futbol/internacional/20270101/1004268961/luis-enrique-queja-no-juega-egoista.html",
-      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/26/6b076a7ec9f91.jpeg",
-      "published_at": "2027-01-01T19:43:13Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
       "id": "skysports-b1af7778",
       "source": {
         "id": "skysports",
@@ -457,30 +545,6 @@ window.OFFGOAL_NEWS = {
       "url": "https://www.skysports.com/watch/video/13629207/burnley-4-2-sheffield-united-championship-highlights",
       "image": "https://e1.365dm.com/27/01/1920x1080/skysports-football-burnley_7445887.jpg?20270101193559",
       "published_at": "2027-01-01T19:27:00Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "mundodeportivo-7a812a95",
-      "source": {
-        "id": "mundodeportivo",
-        "name": "Mundo Deportivo",
-        "country": "Испания",
-        "lang": "es",
-        "homepage": "https://www.mundodeportivo.com/futbol"
-      },
-      "category": "laliga",
-      "category_label": "Ла Лига",
-      "title_ru": "Хулиан Альварес возвращается в состав «Атлетико» в начале 2027 года",
-      "summary_ru": "Мадридский «Атлетико» тренировался в эту пятницу, в первый день Нового года, в спортивном городе Махадаонда, и это была последняя тренировка перед посещением Райо Вальекано (суббота, 14:00), первого матча Ла Лиги в 2027 году.",
-      "title_original": "Julián Alvarez vuelve a la convocatoria del Atlético para iniciar 2027",
-      "summary_original": "El Atlético de Madrid entrenó este viernes, día de Año Nuevo, en la ciudad deportiva de Majadahonda, en lo que fue la última sesión antes de visitar al Rayo Vallecano (sábado, 14 horas), primer partido de 2027 de LaLiga.",
-      "context": null,
-      "is_rumor": false,
-      "url": "https://www.mundodeportivo.com/futbol/atletico-madrid/20270101/1004268957/julian-alvarez-vuelve-convocatoria-atletico-iniciar-2027.html",
-      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2027/01/01/6b37fffc1a857.jpeg",
-      "published_at": "2027-01-01T19:21:15Z",
       "translated": true,
       "enriched": true,
       "manual": false
@@ -958,34 +1022,6 @@ window.OFFGOAL_NEWS = {
       "manual": false
     },
     {
-      "id": "sportsru-38b8f70c",
-      "source": {
-        "id": "sportsru",
-        "name": "Sports.ru",
-        "country": "Россия",
-        "lang": "ru",
-        "homepage": "https://www.sports.ru/football/"
-      },
-      "category": "world",
-      "category_label": "Мир",
-      "title_ru": "Фабиан Руис рассказал о жертвах ради футбольной карьеры",
-      "summary_ru": "Полузащитник ПСЖ и сборной Испании отметил, что ради футбола пропускал отдых с друзьями и другие моменты, которые уже не вернуть.",
-      "title_original": "Фабиан Руис: «Все говорят, что футболисты много зарабатывают, но сколько всего в жизни мы упустили... Друзья уезжали на каникулы, а мне приходилось тренироваться. Никто не вернет мне это»",
-      "summary_original": "Полузащитник « ПСЖ » и сборной Испании Фабиан Руис рассказал о том, чего лишаются футболисты, посвящая себя профессии. – Как ты считаешь, что привело тебя к успеху и от чего тебе пришлось отказаться? – Я часто обсуждаю это с друзьями.",
-      "context": {
-        "what": "Фабиан Руис рассказал, от чего ему пришлось отказаться ради профессионального футбола.",
-        "why": "Его слова показывают, что за высокими заработками футболистов стоят и личные жертвы.",
-        "next": "Следим за дальнейшими комментариями игрока."
-      },
-      "is_rumor": false,
-      "url": "https://www.sports.ru/football/1117534504-fabian-ruis-vse-govoryat-chto-futbolisty-mnogo-zarabatyvayut-no-skolko.html",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/450/4/share/d6ffdc_no_logo_no_text_300x300.jpg",
-      "published_at": "2027-01-01T17:07:00Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
       "id": "skysports-446a568e",
       "source": {
         "id": "skysports",
@@ -1053,34 +1089,6 @@ window.OFFGOAL_NEWS = {
       "url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/341d/live/b9138740-0603-11f2-9482-1fe8b740ebf2.jpg",
       "published_at": "2027-01-01T16:52:59Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "championat-f9824f8e",
-      "source": {
-        "id": "championat",
-        "name": "Чемпионат",
-        "country": "Россия",
-        "lang": "ru",
-        "homepage": "https://www.championat.com/football/"
-      },
-      "category": "world",
-      "category_label": "Мир",
-      "title_ru": "Нападающий «Мамелоди Сандаунз» Артур Салес умер в 24 года",
-      "summary_ru": "Бразильский нападающий «Мамелоди Сандаунз» Артур Салес умер в возрасте 24 лет после травмы головы.",
-      "title_original": "Нападающий «Мамелоди Сандаунз» Артур Салес умер в возрасте 24 лет после травмы головы",
-      "summary_original": "Бразильский нападающий «Мамелоди Сандаунз» Артур Салес умер в возрасте 24 лет.",
-      "context": {
-        "what": "Артур Салес, выступавший за «Мамелоди Сандаунз», умер после травмы головы.",
-        "why": "Салесу было 24 года.",
-        "next": "Следим за официальными заявлениями клуба."
-      },
-      "is_rumor": false,
-      "url": "https://www.championat.com/football/news-6762290-napadayuschij-mamelodi-sandaunz-artur-sales-umer-v-vozraste-24-let-posle-travmy-golovy.html",
-      "image": "https://img.championat.com/news/big/f/p/napadayuschij-mamelodi-sandaunz-artur-sales-umer-v-vozraste-24-let-posle-travmy-golovy_1798821842964043096.jpg",
-      "published_at": "2027-01-01T16:44:03Z",
       "translated": true,
       "enriched": true,
       "manual": false
