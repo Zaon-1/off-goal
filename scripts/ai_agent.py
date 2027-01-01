@@ -22,7 +22,7 @@ LLM вместе с редакционным промптом scripts/prompts/of
   LLM_API_KEY   — ключ (обязателен для draft и revise)
   LLM_BASE_URL  — базовый URL, по умолчанию https://api.openai.com/v1
   LLM_MODEL     — модель, по умолчанию gpt-6-luna
-  LLM_REASONING_EFFORT — уровень reasoning (none/minimal/low/medium/high/xhigh)
+  LLM_REASONING_EFFORT — уровень reasoning (none/low/medium/high/xhigh)
   LLM_TIMEOUT   — таймаут запроса в секундах (по умолчанию 120)
   OFFGOAL_LLM=0 — полностью отключить обращения к LLM
 
@@ -741,8 +741,8 @@ def call_llm_article(system_prompt: str, user_content: str, cfg, temperature: fl
             "max_completion_tokens": _llm_max_tokens(),
         }
         reasoning_effort = os.environ.get("LLM_REASONING_EFFORT", "medium").strip().lower()
-        if reasoning_effort in {"none", "minimal", "low", "medium", "high", "xhigh"}:
-            payload["reasoning_effort"] = reasoning_effort
+        if reasoning_effort in {"none", "low", "medium", "high", "xhigh", "max"}:
+            payload["reasoning"] = {"effort": reasoning_effort}
         if use_response_format:
             payload["response_format"] = {"type": "json_object"}
         try:
