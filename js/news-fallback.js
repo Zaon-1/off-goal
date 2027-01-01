@@ -3,9 +3,9 @@
    Обновляется скриптом scripts/fetch_news.py вместе с data/news.json. */
 window.OFFGOAL_NEWS = {
   "version": 1,
-  "generated_at": "2027-01-01T20:18:45Z",
+  "generated_at": "2027-01-01T20:34:21Z",
   "mode": "auto",
-  "count": 50,
+  "count": 48,
   "sources": [
     {
       "id": "marca",
@@ -20,7 +20,7 @@ window.OFFGOAL_NEWS = {
       "name": "Mundo Deportivo",
       "ok": true,
       "fetched": 100,
-      "used": 4,
+      "used": 3,
       "error": null
     },
     {
@@ -52,7 +52,7 @@ window.OFFGOAL_NEWS = {
       "name": "Sky Sports",
       "ok": true,
       "fetched": 20,
-      "used": 5,
+      "used": 4,
       "error": null
     },
     {
@@ -98,6 +98,34 @@ window.OFFGOAL_NEWS = {
   ],
   "items": [
     {
+      "id": "bbcsport-76065f8a",
+      "source": {
+        "id": "bbcsport",
+        "name": "BBC Sport",
+        "country": "Великобритания",
+        "lang": "en",
+        "homepage": "https://www.bbc.com/sport/football"
+      },
+      "category": "transfers",
+      "category_label": "Трансферы",
+      "title_ru": "Слухи: интерес «Манчестер Юнайтед» к Куансе опровергнут",
+      "summary_ru": "BBC Sport сообщает, что интерес «Манчестер Юнайтед» к Джареллу Куансе отвергнут. Также издание упоминает возможный уход Раяна Аит-Нури из «Манчестер Сити» и переход Харви Эллиотта в «Халл».",
+      "title_original": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+      "summary_original": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
+      "context": {
+        "what": "В подборке слухов BBC Sport собраны сообщения о возможных трансферных перемещениях трёх футболистов.",
+        "why": "Эти сообщения касаются возможных изменений в составах нескольких английских клубов.",
+        "next": "Следим за официальными заявлениями клубов и игроков."
+      },
+      "is_rumor": true,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/608c/live/5814fcf0-061f-11f2-857b-116d6e26972c.png",
+      "published_at": "2027-01-01T20:17:58Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
       "id": "marca-6ce530aa",
       "source": {
         "id": "marca",
@@ -134,7 +162,7 @@ window.OFFGOAL_NEWS = {
       "category_label": "Ла Лига",
       "title_ru": "Ибай Арреги Гутьеррес, первый ребенок, родившийся в Наварре в 2027 году.",
       "summary_ru": "Сын тренера Иманола Арреги, нынешнего тренера Catgas Energía Santa Coloma, увидел свет сегодня в 00:15.",
-      "title_original": "Ibai Arregui Gutiérrez, primer niño nacido en Navarra en 2027",
+      "title_original": "Irai Arregui Gutiérrez, primer niño nacido en Navarra en 2027",
       "summary_original": "El hijo del entrenador de Imanol Arregi, técnico actual del Catgas Energía Santa Coloma, vio la luz a las 00:15 de hoy",
       "context": null,
       "is_rumor": false,
@@ -429,30 +457,6 @@ window.OFFGOAL_NEWS = {
       "url": "https://www.kicker.de/transfer-fix-union-holt-selke-zurueck-nach-deutschland-1285337/artikel#omrss",
       "image": null,
       "published_at": "2027-01-01T19:07:17Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "mundodeportivo-63b5df21",
-      "source": {
-        "id": "mundodeportivo",
-        "name": "Mundo Deportivo",
-        "country": "Испания",
-        "lang": "es",
-        "homepage": "https://www.mundodeportivo.com/futbol"
-      },
-      "category": "epl",
-      "category_label": "АПЛ",
-      "title_ru": "Лидс Юнайтед - Эвертон, онлайн | Премьер-лига",
-      "summary_ru": "Добрый день и добро пожаловать на прямую трансляцию футбольного матча Премьер-лиги между «Лидс Юнайтед» и «Эвертоном», соответствующую 19-му туру. Из Mundo Deportivo мы предлагаем вам поминутную трансляцию, предварительный просмотр, составы команд, лучшие игры и голы в матче, а также результат со всеми реакциями на…",
-      "title_original": "Leeds United - Everton, en directo | Premier League",
-      "summary_original": "Buenas tardes y bienvenidos a la narración, en directo, del partido de fútbol de la Premier League que enfrenta al Leeds United contra el Everton correspondiente a Jornada 19. Desde Mundo Deportivo, te ofrecemos toda la cobertura minuto a minuto, la previa, las alineaciones, las mejores jugadas y goles del encuentro y el resultado con todas las reacciones al post match.",
-      "context": null,
-      "is_rumor": false,
-      "url": "https://www.mundodeportivo.com/futbol/premier-league/20270101/1004268124/leeds-united-everton-directo-premier-league.html",
-      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/images/default.jpg",
-      "published_at": "2027-01-01T19:00:00Z",
       "translated": true,
       "enriched": true,
       "manual": false
@@ -890,30 +894,6 @@ window.OFFGOAL_NEWS = {
       "manual": false
     },
     {
-      "id": "skysports-a5a864e9",
-      "source": {
-        "id": "skysports",
-        "name": "Sky Sports",
-        "country": "Великобритания",
-        "lang": "en",
-        "homepage": "https://www.skysports.com/football"
-      },
-      "category": "epl",
-      "category_label": "АПЛ",
-      "title_ru": "«Вест Бромвич» обыграл «Сток» и поднялся на второе место",
-      "summary_ru": "Гол Каллума Стайлса на 57-й минуте принес \"Вест Бромвич Альбион\" победу со счетом 1:0 над \"Стоуком\" на \"Хоторнс\".",
-      "title_original": "West Brom edge Stoke to climb into second",
-      "summary_original": "Callum Styles' 57th-minute tap-in gave West Bromwich Albion a 1-0 win against Stoke at The Hawthorns.",
-      "context": null,
-      "is_rumor": false,
-      "url": "https://www.skysports.com/football/west-bromwich-albion-vs-stoke-city/report/560796",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-stoke-west-brom_7445693.jpg?20270101160233",
-      "published_at": "2027-01-01T17:00:00Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
       "id": "bbcsport-723d0c38",
       "source": {
         "id": "bbcsport",
@@ -1077,30 +1057,6 @@ window.OFFGOAL_NEWS = {
       "url": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5cd/live/423a66c0-05e5-11f2-a858-81abf425c28e.jpg",
       "published_at": "2027-01-01T13:16:30Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "bbcsport-20f45191",
-      "source": {
-        "id": "bbcsport",
-        "name": "BBC Sport",
-        "country": "Великобритания",
-        "lang": "en",
-        "homepage": "https://www.bbc.com/sport/football"
-      },
-      "category": "epl",
-      "category_label": "АПЛ",
-      "title_ru": "Мы обсудили следующие легенды - Мареска в чате Мойеса",
-      "summary_ru": "Менеджер «Манчестер Сити» Энцо Мареска рассказал, что он говорил с коллегой из «Эвертона» Дэвидом Мойесом о том, как сложно стать преемником легенды клуба, признав, что «очень сложно добиться большего», чем предшественник Пеп Гвардиола.",
-      "title_original": "We discussed following legends - Maresca on Moyes chat",
-      "summary_original": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
-      "context": null,
-      "is_rumor": false,
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg",
-      "published_at": "2027-01-01T12:50:54Z",
       "translated": true,
       "enriched": true,
       "manual": false

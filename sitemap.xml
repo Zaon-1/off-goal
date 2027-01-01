@@ -6,6 +6,7 @@
   <url><loc>https://offgoal.example/about.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://offgoal.example/live.html</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://offgoal.example/articles/kak-my-rabotaem/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://offgoal.example/news/bbcsport-76065f8a/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://offgoal.example/news/marca-6ce530aa/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://offgoal.example/news/marca-d0b1c576/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://offgoal.example/news/marca-5908b5b0/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -20,7 +21,6 @@
   <url><loc>https://offgoal.example/news/espn-7269b199/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://offgoal.example/news/bbcsport-a1978810/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://offgoal.example/news/kicker-5ae330b4/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://offgoal.example/news/mundodeportivo-63b5df21/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://offgoal.example/news/dimarzio-abe979e4/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://offgoal.example/news/espn-2a50cd48/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://offgoal.example/news/dimarzio-920a4098/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -39,7 +39,6 @@
   <url><loc>https://offgoal.example/news/espn-2c63c636/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://offgoal.example/news/sportsru-38b8f70c/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://offgoal.example/news/skysports-446a568e/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://offgoal.example/news/skysports-a5a864e9/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://offgoal.example/news/bbcsport-723d0c38/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://offgoal.example/news/championat-f9824f8e/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://offgoal.example/news/espn-fc1d4247/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -47,7 +46,6 @@
   <url><loc>https://offgoal.example/news/sportsru-81d6bcd4/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://offgoal.example/news/skysports-b5c2e57e/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://offgoal.example/news/bbcsport-d6d808d2/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://offgoal.example/news/bbcsport-20f45191/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://offgoal.example/news/relevo-9de43738/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://offgoal.example/news/relevo-f901bf2b/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://offgoal.example/news/relevo-9adddd77/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>

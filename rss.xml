@@ -6,8 +6,16 @@
   <description>Футбольное медиа без воды: новости РПЛ и топ-лиг с контекстом, собственные разборы, обсуждения и матч-центр.</description>
   <language>ru</language>
   <atom:link href="https://offgoal.example/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 01 Jan 2027 20:18:45 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 20:34:21 +0000</lastBuildDate>
   <image><url>https://offgoal.example/assets/og/default.png</url><title>OFF GOAL</title><link>https://offgoal.example/</link></image>
+  <item>
+    <title>Слухи: интерес «Манчестер Юнайтед» к Куансе опровергнут</title>
+    <link>https://offgoal.example/news/bbcsport-76065f8a/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/bbcsport-76065f8a/</guid>
+    <pubDate>Fri, 01 Jan 2027 20:17:58 +0000</pubDate>
+    <category>Трансферы</category>
+    <description>BBC Sport сообщает, что интерес «Манчестер Юнайтед» к Джареллу Куансе отвергнут. Также издание упоминает возможный уход Раяна Аит-Нури из «Манчестер Сити» и переход Харви Эллиотта в «Халл».</description>
+  </item>
   <item>
     <title>Реал Сосьедад - Осасуна | Новогодняя резолюционная дуэль</title>
     <link>https://offgoal.example/news/marca-6ce530aa/</link>
@@ -119,14 +127,6 @@
     <pubDate>Fri, 01 Jan 2027 19:07:17 +0000</pubDate>
     <category>Трансферы</category>
     <description>Возвращение Дэви Селке в Бундеслигу официально. Нападающий присоединяется к «Унион Берлин» и, как предполагается, снова возобновит неудачное наступление.</description>
-  </item>
-  <item>
-    <title>Лидс Юнайтед - Эвертон, онлайн | Премьер-лига</title>
-    <link>https://offgoal.example/news/mundodeportivo-63b5df21/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/mundodeportivo-63b5df21/</guid>
-    <pubDate>Fri, 01 Jan 2027 19:00:00 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>Добрый день и добро пожаловать на прямую трансляцию футбольного матча Премьер-лиги между «Лидс Юнайтед» и «Эвертоном», соответствующую 19-му туру. Из Mundo Deportivo мы предлагаем вам поминутную трансляцию, предварительный просмотр, составы команд, лучшие игры и голы в матче, а также результат со всеми реакциями на…</description>
   </item>
   <item>
     <title>Алексис Санчес покидает Монреаль: заметка</title>
@@ -273,14 +273,6 @@
     <description>Аарон Рэмси на посту тренера «Бристоль Сити» начал проигрыш, поскольку поздний удар Мохамаду Канте принес «Вест Хэму» тяжелую победу над «Эштон Гейт» в чемпионате Sky Bet Championship со счетом 2:1.</description>
   </item>
   <item>
-    <title>«Вест Бромвич» обыграл «Сток» и поднялся на второе место</title>
-    <link>https://offgoal.example/news/skysports-a5a864e9/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/skysports-a5a864e9/</guid>
-    <pubDate>Fri, 01 Jan 2027 17:00:00 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>Гол Каллума Стайлса на 57-й минуте принес "Вест Бромвич Альбион" победу со счетом 1:0 над "Стоуком" на "Хоторнс".</description>
-  </item>
-  <item>
     <title>Присматриваться к шестерке сильнейших и одновременно столкнуться с вылетом – парадокс премьер-лиги</title>
     <link>https://offgoal.example/news/bbcsport-723d0c38/</link>
     <guid isPermaLink="true">https://offgoal.example/news/bbcsport-723d0c38/</guid>
@@ -335,14 +327,6 @@
     <pubDate>Fri, 01 Jan 2027 13:16:30 +0000</pubDate>
     <category>АПЛ</category>
     <description>«Чарльтон Атлетик» подписал краткосрочное соглашение с бывшим нападающим «Брайтона» Солли Марчем.</description>
-  </item>
-  <item>
-    <title>Мы обсудили следующие легенды - Мареска в чате Мойеса</title>
-    <link>https://offgoal.example/news/bbcsport-20f45191/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/bbcsport-20f45191/</guid>
-    <pubDate>Fri, 01 Jan 2027 12:50:54 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>Менеджер «Манчестер Сити» Энцо Мареска рассказал, что он говорил с коллегой из «Эвертона» Дэвидом Мойесом о том, как сложно стать преемником легенды клуба, признав, что «очень сложно добиться большего», чем предшественник Пеп Гвардиола.</description>
   </item>
   <item>
     <title>Новый год, старые соседи: Примера и Сегунда возвращаются с десятью дерби</title>
