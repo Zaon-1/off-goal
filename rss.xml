@@ -6,8 +6,200 @@
   <description>Футбольное медиа без воды: новости РПЛ и топ-лиг с контекстом, собственные разборы, обсуждения и матч-центр.</description>
   <language>ru</language>
   <atom:link href="https://offgoal.example/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 01 Jan 2027 17:48:22 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 20:18:45 +0000</lastBuildDate>
   <image><url>https://offgoal.example/assets/og/default.png</url><title>OFF GOAL</title><link>https://offgoal.example/</link></image>
+  <item>
+    <title>Реал Сосьедад - Осасуна | Новогодняя резолюционная дуэль</title>
+    <link>https://offgoal.example/news/marca-6ce530aa/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/marca-6ce530aa/</guid>
+    <pubDate>Fri, 01 Jan 2027 20:11:34 +0000</pubDate>
+    <category>Ла Лига</category>
+    <description>Команда Тшуриурдин хочет начать побеждать с чистого листа · Наваррцы одержат победу дома четыре месяца спустя</description>
+  </item>
+  <item>
+    <title>Ибай Арреги Гутьеррес, первый ребенок, родившийся в Наварре в 2027 году.</title>
+    <link>https://offgoal.example/news/marca-d0b1c576/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/marca-d0b1c576/</guid>
+    <pubDate>Fri, 01 Jan 2027 20:09:57 +0000</pubDate>
+    <category>Ла Лига</category>
+    <description>Сын тренера Иманола Арреги, нынешнего тренера Catgas Energía Santa Coloma, увидел свет сегодня в 00:15.</description>
+  </item>
+  <item>
+    <title>По «приказу» AEMET Eldense приостанавливает обучение на открытых дверях</title>
+    <link>https://offgoal.example/news/marca-5908b5b0/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/marca-5908b5b0/</guid>
+    <pubDate>Fri, 01 Jan 2027 20:07:23 +0000</pubDate>
+    <category>Ла Лига</category>
+    <description>Это было в субботу, 2 января, на стадионе «Нуэво Пепико Амат», и все из-за тревоги.</description>
+  </item>
+  <item>
+    <title>Монреаль расторгает контракт с Алексисом Санчесом на фоне сообщений Университета Чили</title>
+    <link>https://offgoal.example/news/espn-ef5a999a/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/espn-ef5a999a/</guid>
+    <pubDate>Fri, 01 Jan 2027 20:01:01 +0000</pubDate>
+    <category>Мир</category>
+    <description>В пятницу футбольный клуб "Монреаль" заявил, что по обоюдному согласию расторгнул контракт с Алексисом Санчесом на фоне сообщений о том, что он подпишет контракт с Универсидадом Чили.</description>
+  </item>
+  <item>
+    <title>Марио Эрнандо: «Восемнадцать месяцев строим будущее футзала. Давайте продолжим!»</title>
+    <link>https://offgoal.example/news/marca-4e344760/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/marca-4e344760/</guid>
+    <pubDate>Fri, 01 Jan 2027 19:56:33 +0000</pubDate>
+    <category>Ла Лига</category>
+    <description>Благодаря Густаво Муньяне мы получаем доступ к балансу его управления, созданному генеральным директором RFEF.</description>
+  </item>
+  <item>
+    <title>Бетис, спокойный перед лицом шума о будущем Антония</title>
+    <link>https://offgoal.example/news/mundodeportivo-c26dc1ef/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/mundodeportivo-c26dc1ef/</guid>
+    <pubDate>Fri, 01 Jan 2027 19:51:42 +0000</pubDate>
+    <category>Ла Лига</category>
+    <description>В «Реале Бетисе» на данный момент нет доказательств предполагаемой заинтересованности саудовского «Аль-Иттихада» в приобретении услуг Антони на этом зимнем трансферном рынке, что в последние дни повторяют различные СМИ.</description>
+  </item>
+  <item>
+    <title>Макс Доумен рассказал о целях после подписания контракта с «Арсеналом»</title>
+    <link>https://offgoal.example/news/championat-8f5723f2/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/championat-8f5723f2/</guid>
+    <pubDate>Fri, 01 Jan 2027 19:47:56 +0000</pubDate>
+    <category>АПЛ</category>
+    <description>17-летний атакующий полузащитник Макс Доумен намерен закрепиться в основном составе «Арсенала» и продолжить выигрывать трофеи вместе с командой.</description>
+  </item>
+  <item>
+    <title>Луис Энрике: «Тот, кто жалуется, потому что не играет, — эгоист»</title>
+    <link>https://offgoal.example/news/mundodeportivo-ea08e964/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/mundodeportivo-ea08e964/</guid>
+    <pubDate>Fri, 01 Jan 2027 19:43:13 +0000</pubDate>
+    <category>Ла Лига</category>
+    <description>Луис Энрике Мартинес в очередной раз оставил несколько интересных размышлений о футболе и работе тренера в беседе на подкасте Ozone On Air, где его сопровождал Хоакин Вальдес, психолог его тренерского штаба. Астуриец рассказал об управлении раздевалкой, роли запасных и важности таланта.</description>
+  </item>
+  <item>
+    <title>Какой поворот! «Бернли» выходит из двух поражений и побеждает «Шефф Юнайтед»</title>
+    <link>https://offgoal.example/news/skysports-b1af7778/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/skysports-b1af7778/</guid>
+    <pubDate>Fri, 01 Jan 2027 19:27:00 +0000</pubDate>
+    <category>АПЛ</category>
+    <description>Основные моменты матча Sky Bet Championship между «Бернли» и «Шеффилд Юнайтед».</description>
+  </item>
+  <item>
+    <title>Хулиан Альварес возвращается в состав «Атлетико» в начале 2027 года</title>
+    <link>https://offgoal.example/news/mundodeportivo-7a812a95/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/mundodeportivo-7a812a95/</guid>
+    <pubDate>Fri, 01 Jan 2027 19:21:15 +0000</pubDate>
+    <category>Ла Лига</category>
+    <description>Мадридский «Атлетико» тренировался в эту пятницу, в первый день Нового года, в спортивном городе Махадаонда, и это была последняя тренировка перед посещением Райо Вальекано (суббота, 14:00), первого матча Ла Лиги в 2027 году.</description>
+  </item>
+  <item>
+    <title>Общий итог домашнего матча 2026 года с «Бернли» и новогодним ответным ударом</title>
+    <link>https://offgoal.example/news/skysports-887dffae/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/skysports-887dffae/</guid>
+    <pubDate>Fri, 01 Jan 2027 19:20:00 +0000</pubDate>
+    <category>АПЛ</category>
+    <description>«Бернли» начал новый год с впечатляющего возвращения с отставанием в два гола и победы над «Шеффилд Юнайтед» со счетом 4–2.</description>
+  </item>
+  <item>
+    <title>Криштиану Роналду был заменен, поскольку надежды Аль-Насра на титул были подорваны поражением Аль-Хилаля.</title>
+    <link>https://offgoal.example/news/espn-7269b199/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/espn-7269b199/</guid>
+    <pubDate>Fri, 01 Jan 2027 19:16:37 +0000</pubDate>
+    <category>Мир</category>
+    <description>Криштиану Роналду пережил разочаровывающее начало 2027 года, поскольку в пятницу его заменили в поражении «Аль-Насра» со счетом 1:0 от соперника за титул в профессиональной лиге Саудовской Аравии «Аль-Хилала».</description>
+  </item>
+  <item>
+    <title>24-летний бразильский нападающий Сейлс умер после травмы головы на тренировке</title>
+    <link>https://offgoal.example/news/bbcsport-a1978810/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/bbcsport-a1978810/</guid>
+    <pubDate>Fri, 01 Jan 2027 19:08:26 +0000</pubDate>
+    <category>АПЛ</category>
+    <description>Бразильский нападающий Артур Сейлс скончался в возрасте 24 лет после серьезной травмы головы во время тренировки в прошлом месяце.</description>
+  </item>
+  <item>
+    <title>Трансфер исправлен: Юнион возвращает Сельке в Германию</title>
+    <link>https://offgoal.example/news/kicker-5ae330b4/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/kicker-5ae330b4/</guid>
+    <pubDate>Fri, 01 Jan 2027 19:07:17 +0000</pubDate>
+    <category>Трансферы</category>
+    <description>Возвращение Дэви Селке в Бундеслигу официально. Нападающий присоединяется к «Унион Берлин» и, как предполагается, снова возобновит неудачное наступление.</description>
+  </item>
+  <item>
+    <title>Лидс Юнайтед - Эвертон, онлайн | Премьер-лига</title>
+    <link>https://offgoal.example/news/mundodeportivo-63b5df21/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/mundodeportivo-63b5df21/</guid>
+    <pubDate>Fri, 01 Jan 2027 19:00:00 +0000</pubDate>
+    <category>АПЛ</category>
+    <description>Добрый день и добро пожаловать на прямую трансляцию футбольного матча Премьер-лиги между «Лидс Юнайтед» и «Эвертоном», соответствующую 19-му туру. Из Mundo Deportivo мы предлагаем вам поминутную трансляцию, предварительный просмотр, составы команд, лучшие игры и голы в матче, а также результат со всеми реакциями на…</description>
+  </item>
+  <item>
+    <title>Алексис Санчес покидает Монреаль: заметка</title>
+    <link>https://offgoal.example/news/dimarzio-abe979e4/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/dimarzio-abe979e4/</guid>
+    <pubDate>Fri, 01 Jan 2027 18:40:00 +0000</pubDate>
+    <category>Серия А</category>
+    <description>Опыт Алексиса Санчеса в Монреале длится всего шесть месяцев.</description>
+  </item>
+  <item>
+    <title>Нападающий «Мамелоди Сандаунс» Артур Сейлс умер в возрасте 24 лет после травмы головы на тренировке</title>
+    <link>https://offgoal.example/news/espn-2a50cd48/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/espn-2a50cd48/</guid>
+    <pubDate>Fri, 01 Jan 2027 18:36:14 +0000</pubDate>
+    <category>Мир</category>
+    <description>В пятницу «Мамелоди Сандаунс» объявила, что бразильский нападающий Артур Сейлс скончался в возрасте 24 лет, через 13 дней после того, как получил травму головы в результате столкновения во время тренировки.</description>
+  </item>
+  <item>
+    <title>Парма, Занотти прибыл в город | ФОТО И ВИДЕО</title>
+    <link>https://offgoal.example/news/dimarzio-920a4098/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/dimarzio-920a4098/</guid>
+    <pubDate>Fri, 01 Jan 2027 18:35:00 +0000</pubDate>
+    <category>Серия А</category>
+    <description>Новогодний фурор на трансферном рынке Серии А пришел из Пармы. Джаллоблу, как мы и предполагали, определило возвращение в Италию Маттиа Занотти, выросшего в молодежном секторе «Интера».</description>
+  </item>
+  <item>
+    <title>«Аль-Хиляль» обыграл «Аль-Наср» в матче 17-го тура чемпионата Саудовской Аравии</title>
+    <link>https://offgoal.example/news/championat-9d3d7498/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/championat-9d3d7498/</guid>
+    <pubDate>Fri, 01 Jan 2027 18:30:44 +0000</pubDate>
+    <category>Мир</category>
+    <description>Завершился матч 17-го тура саудовской Про-Лиги сезона-2026/2027 между клубами «Аль-Наср» и «Аль-Хиляль».</description>
+  </item>
+  <item>
+    <title>«Аль-Наср» проиграл «Аль-Хилалю» и отстал от него на 6 очков в чемпионате. Роналду без голевых действий заменили на 83-й</title>
+    <link>https://offgoal.example/news/sportsru-1a7fff7d/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/sportsru-1a7fff7d/</guid>
+    <pubDate>Fri, 01 Jan 2027 18:28:00 +0000</pubDate>
+    <category>Мир</category>
+    <description>« Аль-Наср » уступил «Аль-Хилалю» со счетом 0:1 в 17-м туре чемпионата Саудовской Аравии. Нападающий Криштиану Роналду покинул поле в результате замены на 83-й минуте. В этой игре он не отметился результативными действиями.</description>
+  </item>
+  <item>
+    <title>Мареска заявил, что доволен прогрессом «Ман Сити» в первом сезоне после ухода Гвардиолы</title>
+    <link>https://offgoal.example/news/championat-dd1bf2e4/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/championat-dd1bf2e4/</guid>
+    <pubDate>Fri, 01 Jan 2027 18:15:22 +0000</pubDate>
+    <category>АПЛ</category>
+    <description>Главный тренер «Манчестер Сити» Энцо Мареска оценил ход перестройки команды после ухода Хосепа Гвардиолы.</description>
+  </item>
+  <item>
+    <title>«Милан», начались переговоры с «Манчестер Юнайтед» по Диалло: ситуация</title>
+    <link>https://offgoal.example/news/dimarzio-703b023c/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/dimarzio-703b023c/</guid>
+    <pubDate>Fri, 01 Jan 2027 18:05:00 +0000</pubDate>
+    <category>АПЛ</category>
+    <description>Между «Миланом» и «Манчестер Юнайтед» начинаются переговоры по Амаду Диалло. Как мы уже сообщали в последние часы, трасса, ведущая к ивуарийцу, может нагреться после травмы Эндрика.</description>
+  </item>
+  <item>
+    <title>Эшли Хэтч перешел в «Юту Роялс» после восьми сезонов за «Вашингтон Спирит»</title>
+    <link>https://offgoal.example/news/espn-2bb9dd1d/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/espn-2bb9dd1d/</guid>
+    <pubDate>Fri, 01 Jan 2027 18:02:00 +0000</pubDate>
+    <category>Трансферы</category>
+    <description>В пятницу команда «Юта Роялс» объявила, что подписала контракт с нападающим Эшли Хэтчем до 2029 года из «Вашингтон Спирит» в обмен на место в международном составе.</description>
+  </item>
+  <item>
+    <title>Турин, переговоры с Осером о продаже Абухляля</title>
+    <link>https://offgoal.example/news/dimarzio-ad8c5c7a/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/dimarzio-ad8c5c7a/</guid>
+    <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+    <category>Трансферы</category>
+    <description>Закария Абухлал может покинуть Турин. «Осер» и клуб «Граната» ведут переговоры о вингере 2000 года рождения, который может вернуться во Францию ​​по формуле аренды с правом выкупа.</description>
+  </item>
   <item>
     <title>В начале подготовки: FCN отпускает четырех профессионалов</title>
     <link>https://offgoal.example/news/kicker-1dcedb7b/</link>
@@ -25,44 +217,12 @@
     <description>В 2025 году Дэви Сельке впервые осмелился выйти из Бундеслиги. Нападающий отправился в «Истанбул Башакшехир» в Турции. Теперь путь нападающего с «Унион Берлин» может вернуться в Германию.</description>
   </item>
   <item>
-    <title>Пятьдесят три секунды на часах – Айю выводит Блейдса вперед!</title>
-    <link>https://offgoal.example/news/skysports-b18cb77e/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/skysports-b18cb77e/</guid>
-    <pubDate>Fri, 01 Jan 2027 17:35:00 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>Через минуту Джордан Айю открывает счет «Шеффилд Юнайтед» над «Бернли».</description>
-  </item>
-  <item>
-    <title>Нападающий Премьер-лиги ушел в самоволку, тренер: «Я его не видел»</title>
-    <link>https://offgoal.example/news/espn-3f09e7cf/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/espn-3f09e7cf/</guid>
-    <pubDate>Fri, 01 Jan 2027 17:30:14 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>Главный тренер «Халл Сити» Сергей Якирович сказал: «Я действительно не знаю», где находится нападающий Робинио Ваз после того, как не видел его в течение 12 дней.</description>
-  </item>
-  <item>
     <title>Мамелоди оплакивает второго профессионала за несколько месяцев: Артур Сейлс погиб после несчастного случая на тренировке</title>
     <link>https://offgoal.example/news/kicker-2fe68e67/</link>
     <guid isPermaLink="true">https://offgoal.example/news/kicker-2fe68e67/</guid>
     <pubDate>Fri, 01 Jan 2027 17:26:46 +0000</pubDate>
     <category>Бундеслига</category>
     <description>Незадолго до Рождества Артур Сейлс попал в серьезную травму на тренировке и впоследствии был доставлен в больницу в критическом состоянии. Теперь бразилец умер.</description>
-  </item>
-  <item>
-    <title>24-летний бразильский нападающий Сейлс умер после травмы головы на тренировке</title>
-    <link>https://offgoal.example/news/bbcsport-a1978810/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/bbcsport-a1978810/</guid>
-    <pubDate>Fri, 01 Jan 2027 17:25:08 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>Бразильский нападающий Артур Сейлс скончался в возрасте 24 лет после серьезной травмы головы во время тренировки в прошлом месяце.</description>
-  </item>
-  <item>
-    <title>«Аякс» настаивает на Ланге, а игрок настаивает: «Наполи» не открыт для права аренды</title>
-    <link>https://offgoal.example/news/dimarzio-9fbafb06/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/dimarzio-9fbafb06/</guid>
-    <pubDate>Fri, 01 Jan 2027 17:25:00 +0000</pubDate>
-    <category>Трансферы</category>
-    <description>«Аякс» настаивает на Ноа Ланге. Голландцы дали понять «Наполи», что готовы сделать предложение по формуле аренды с правом выкупа.</description>
   </item>
   <item>
     <title>Аарон Рэмзи потерпел поражение в дебютном матче «Бристоль Сити» из-за опоздания «Вест Хэма»</title>
@@ -73,12 +233,12 @@
     <description>Аарон Рэмси в качестве тренера «Бристоль Сити» начал проигрыш, поскольку поздний удар Мохамаду Канте принес «Вест Хэму» тяжелую победу над «Эштон Гейт» в чемпионате Sky Bet Championship со счетом 2:1.</description>
   </item>
   <item>
-    <title>Симеоне: «Никогда не знаешь, лучше ли плохое подкрепление, чем отсутствие подкрепления»</title>
-    <link>https://offgoal.example/news/marca-741134c3/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/marca-741134c3/</guid>
-    <pubDate>Fri, 01 Jan 2027 17:23:20 +0000</pubDate>
-    <category>Трансферы</category>
-    <description>Чоло не скрывает необходимости подписаний, но понимает, что тот, кто приедет, должен поднять уровень нынешнего состава.</description>
+    <title>Карпин стал дедушкой. Внучку тренера сборной России назвали Николь</title>
+    <link>https://offgoal.example/news/sportsru-4b95361e/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/sportsru-4b95361e/</guid>
+    <pubDate>Fri, 01 Jan 2027 17:23:00 +0000</pubDate>
+    <category>Мир</category>
+    <description>Главный тренер сборной России Валерий Карпин стал дедушкой. Вероника Бурда, дочь Карпина от экс-партнерши Влады Беловой, сообщила о рождении дочери Николь. «Мой главный итог жизни и самый важный подарок под конец 2026 года, Моя Николь ❤️‍🔥. 30.12.</description>
   </item>
   <item>
     <title>Болтон испортил 1000-й матч Фила Паркинсона победой над Рексхэмом со счетом 2:1</title>
@@ -89,14 +249,6 @@
     <description>1000-й матч Фила Паркинсона под руководством тренера закончился разочаровывающим поражением от одного из его бывших клубов, когда «Рексхэм» проиграл «Болтону» со счетом 2–1.</description>
   </item>
   <item>
-    <title>Вероятные составы Эспаньол-Барселона на 18-й день Ла Лиги EA Sports</title>
-    <link>https://offgoal.example/news/marca-c41cc186/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/marca-c41cc186/</guid>
-    <pubDate>Fri, 01 Jan 2027 17:11:22 +0000</pubDate>
-    <category>Ла Лига</category>
-    <description>Одиннадцать Эдера Сарабии и Ханси Флика</description>
-  </item>
-  <item>
     <title>30 желаний футбола в 2027 году: прозрачность, справедливость «Манчестер Сити», «Единая нормальность»</title>
     <link>https://offgoal.example/news/espn-2c63c636/</link>
     <guid isPermaLink="true">https://offgoal.example/news/espn-2c63c636/</guid>
@@ -105,36 +257,12 @@
     <description>Чтобы отпраздновать Новый год, Габ Маркотти делится своими 30 пожеланиями мировому футболу, которые он хотел бы воплотить в жизнь в 2027 году.</description>
   </item>
   <item>
-    <title>Коломбатто может вернуться в испанский футбол вместе с Леганесом</title>
-    <link>https://offgoal.example/news/marca-463a27aa/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/marca-463a27aa/</guid>
-    <pubDate>Fri, 01 Jan 2027 17:07:04 +0000</pubDate>
-    <category>Ла Лига</category>
-    <description>Аргентинец расторгает контракт с мексиканцем Леоном и может стать первым усилением пепинеро.</description>
-  </item>
-  <item>
     <title>Фабиан Руис: «Все говорят, что футболисты много зарабатывают, но сколько всего в жизни мы упустили... Друзья уезжали на каникулы, а мне приходилось тренироваться. Никто не вернет мне это»</title>
     <link>https://offgoal.example/news/sportsru-38b8f70c/</link>
     <guid isPermaLink="true">https://offgoal.example/news/sportsru-38b8f70c/</guid>
     <pubDate>Fri, 01 Jan 2027 17:07:00 +0000</pubDate>
     <category>Ла Лига</category>
     <description>Полузащитник « ПСЖ » и сборной Испании Фабиан Руис рассказал о том, чего лишаются футболисты, посвящая себя профессии. – Как ты считаешь, что привело тебя к успеху и от чего тебе пришлось отказаться? – Я часто обсуждаю это с друзьями.</description>
-  </item>
-  <item>
-    <title>Лучший актерский состав, чем мастер Гроссаспах? Почему Зандхаузен до сих пор не кандидат на титул</title>
-    <link>https://offgoal.example/news/kicker-4ad2e1f3/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/kicker-4ad2e1f3/</guid>
-    <pubDate>Fri, 01 Jan 2027 17:06:34 +0000</pubDate>
-    <category>Бундеслига</category>
-    <description>По отдельности «СВ Зандхаузен» действительно обладает качествами топ-команды. Однако в таблице это пока не отражено. Следующий текст показывает, почему амбициозный традиционный клуб все еще отстает от своих собственных стандартов.</description>
-  </item>
-  <item>
-    <title>Солер выбывает из состава Реала</title>
-    <link>https://offgoal.example/news/mundodeportivo-c21e249e/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/mundodeportivo-c21e249e/</guid>
-    <pubDate>Fri, 01 Jan 2027 17:05:15 +0000</pubDate>
-    <category>Ла Лига</category>
-    <description>Карлос Солер не собирается играть первую игру «Реала Сосьедада» в 2027 году. У валенсийского полузащитника снова возникли проблемы, и он исключен из состава на матч с «Осасуной». Матараццо не раскрыл подробностей на пресс-конференции перед последней тренировкой. «18» начал неделю в кулуарах группы из-за дискомфорта…</description>
   </item>
   <item>
     <title>Лук Рэмзи в Бристоль Сити испорчен покойным победителем Вест Хэма</title>
@@ -153,60 +281,12 @@
     <description>Гол Каллума Стайлса на 57-й минуте принес "Вест Бромвич Альбион" победу со счетом 1:0 над "Стоуком" на "Хоторнс".</description>
   </item>
   <item>
-    <title>Мэннинг дважды обыграл «Саутгемптон» «Кардифф»</title>
-    <link>https://offgoal.example/news/skysports-d0a5a512/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/skysports-d0a5a512/</guid>
-    <pubDate>Fri, 01 Jan 2027 17:00:00 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>«Саутгемптон» начал 2027 год с возвращения на победный путь с победы со счетом 2:1 над «Кардиффом», находящимся в хорошей форме, на «Сент-Мэри».</description>
-  </item>
-  <item>
-    <title>Победа Болтона над Рексхэмом</title>
-    <link>https://offgoal.example/news/skysports-cf728baf/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/skysports-cf728baf/</guid>
-    <pubDate>Fri, 01 Jan 2027 17:00:00 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>1000-й матч Фила Паркинсона под руководством тренера закончился разочаровывающим поражением от одного из его бывших клубов, когда «Рексхэм» проиграл «Болтону» со счетом 2–1.</description>
-  </item>
-  <item>
-    <title>Самые дорогие броски в январском трансферном окне</title>
-    <link>https://offgoal.example/news/dimarzio-9548499a/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/dimarzio-9548499a/</guid>
-    <pubDate>Fri, 01 Jan 2027 17:00:00 +0000</pubDate>
-    <category>Трансферы</category>
-    <description>Не называйте это «ремонтным рынком».</description>
-  </item>
-  <item>
-    <title>Пресс-конференция Симеоне в прямом эфире</title>
-    <link>https://offgoal.example/news/marca-1022199a/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/marca-1022199a/</guid>
-    <pubDate>Fri, 01 Jan 2027 16:57:49 +0000</pubDate>
-    <category>Ла Лига</category>
-    <description>Эль Чоло появится накануне визита в Райо в эту субботу.</description>
-  </item>
-  <item>
-    <title>На Кубке чемпионов Барселоны среди женщин в Майами уже есть женщины-арбитры</title>
-    <link>https://offgoal.example/news/mundodeportivo-1b2837ab/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/mundodeportivo-1b2837ab/</guid>
-    <pubDate>Fri, 01 Jan 2027 16:56:12 +0000</pubDate>
-    <category>Ла Лига</category>
-    <description>ФИФА уже объявила судейское представительство, выбранное для второго розыгрыша женского Кубка чемпионов, который пройдет в конце января в Майами. Турнир, в котором соберутся шесть чемпионов континента, и в котором «Барселона» будет представлять европейский футбол как действующая чемпионка женской Лиги чемпионов.</description>
-  </item>
-  <item>
     <title>Присматриваться к шестерке сильнейших и одновременно столкнуться с вылетом – парадокс премьер-лиги</title>
     <link>https://offgoal.example/news/bbcsport-723d0c38/</link>
     <guid isPermaLink="true">https://offgoal.example/news/bbcsport-723d0c38/</guid>
     <pubDate>Fri, 01 Jan 2027 16:52:59 +0000</pubDate>
     <category>Трансферы</category>
     <description>Новый год, новые надежды и мечты, но та же хаотичная шотландская премьер-лига.</description>
-  </item>
-  <item>
-    <title>«Сити», Мареска: «Никто не просил покинуть клуб»</title>
-    <link>https://offgoal.example/news/dimarzio-b38477f8/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/dimarzio-b38477f8/</guid>
-    <pubDate>Fri, 01 Jan 2027 16:47:08 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>За два дня до матча Премьер-лиги между «Манчестер Сити» и «Тоттенхэмом» продолжается битва за голы между Ганлуиджи Доннаруммой и Джеронимо Рулли: «Оба готовы к игре, у нас еще две тренировки, и мы посмотрим, какая из них будет…</description>
   </item>
   <item>
     <title>Нападающий «Мамелоди Сандаунз» Артур Салес умер в возрасте 24 лет после травмы головы</title>
@@ -217,84 +297,12 @@
     <description>Бразильский нападающий «Мамелоди Сандаунз» Артур Салес умер в возрасте 24 лет.</description>
   </item>
   <item>
-    <title>Трагедия в футболе: в 24 года умирает Артур Сейлс, чья последняя игра была против «ПСЖ»</title>
-    <link>https://offgoal.example/news/mundodeportivo-f2df789c/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/mundodeportivo-f2df789c/</guid>
-    <pubDate>Fri, 01 Jan 2027 16:28:03 +0000</pubDate>
-    <category>Ла Лига</category>
-    <description>Футбол оплакивает смерть Артура Сейлса. Бразильский нападающий «Мамелоди Сандаунс» скончался в возрасте 24 лет после почти двухнедельного пребывания в больнице в Кейптауне.</description>
-  </item>
-  <item>
     <title>Мамелоди Сандаунс против Орландо Пайрэтс – время начала матча, как посмотреть поединок лидеров таблицы PSL</title>
     <link>https://offgoal.example/news/espn-fc1d4247/</link>
     <guid isPermaLink="true">https://offgoal.example/news/espn-fc1d4247/</guid>
     <pubDate>Fri, 01 Jan 2027 16:23:43 +0000</pubDate>
     <category>Мир</category>
     <description>Во вторник «Мамелоди Сандаунс» примет «Орландо Пайрэтс» в главном матче чемпионата Южной Африки на стадионе «Лофтус Версфельд».</description>
-  </item>
-  <item>
-    <title>Главный тренер «Милана» Рубен Аморим призывает игроков положить конец двухлетней засухе трофеев клуба</title>
-    <link>https://offgoal.example/news/espn-69ce9109/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/espn-69ce9109/</guid>
-    <pubDate>Fri, 01 Jan 2027 16:19:58 +0000</pubDate>
-    <category>Серия А</category>
-    <description>Главный тренер "Милана" Рубен Аморим предупредил, что его команда должна положить конец засухе трофеев, готовясь к субботней поездке Серии А в возрождающуюся Монцу.</description>
-  </item>
-  <item>
-    <title>Флик подтверждает, что Ламин Ямал подходит для матча «Барселона» – «Эспаньол»</title>
-    <link>https://offgoal.example/news/espn-e7e7d900/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/espn-e7e7d900/</guid>
-    <pubDate>Fri, 01 Jan 2027 16:19:40 +0000</pubDate>
-    <category>Ла Лига</category>
-    <description>Главный тренер «Барселоны» Ханси Флик подтвердил, что Ламин Ямал готов выйти на поле в субботнем дерби Ла Лиги против «Эспаньола».</description>
-  </item>
-  <item>
-    <title>Начало прямой видеотрансляции матча Про-Лиги «Аль-Наср» — «Аль-Хиляль»</title>
-    <link>https://offgoal.example/news/championat-266d3eba/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/championat-266d3eba/</guid>
-    <pubDate>Fri, 01 Jan 2027 16:15:05 +0000</pubDate>
-    <category>Мир</category>
-    <description>1 января в 19:30 мск на странице Okko на «Чемпионате» начнётся прямая трансляция матча 17-го тура саудовской Про-Лиги сезона-2026/2027 между клубами «Аль-Наср» и «Аль-Хиляль».</description>
-  </item>
-  <item>
-    <title>Прощай, Артур Сейлс: игроку «Мамелоди Сандаунс» было всего 24 года</title>
-    <link>https://offgoal.example/news/dimarzio-de5f1c23/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/dimarzio-de5f1c23/</guid>
-    <pubDate>Fri, 01 Jan 2027 16:14:19 +0000</pubDate>
-    <category>Серия А</category>
-    <description>Траур в мире футбола: Артур Сейлс умер всего в 24 года. Мальчик получил серьезную травму головы во время тренировки 19 декабря прошлого года, что потребовало экстренной операции.</description>
-  </item>
-  <item>
-    <title>Арбелоа после 10 дней без побед: «В футболе все может измениться»</title>
-    <link>https://offgoal.example/news/mundodeportivo-35d3bee2/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/mundodeportivo-35d3bee2/</guid>
-    <pubDate>Fri, 01 Jan 2027 16:13:37 +0000</pubDate>
-    <category>Ла Лига</category>
-    <description>Альваро Арбелоа не теряет уверенности, несмотря на деликатную ситуацию с «Фулхэмом», который уже десять дней не выигрывает и занимает позицию вылета. Испанский тренер пожелал оставить в стороне информацию, говорящую о возможном увольнении, и сосредоточился на реакции своих подопечных.</description>
-  </item>
-  <item>
-    <title>Нападающий «Мамелоди Сандаунс» Артур Сейлс умер в возрасте 24 лет после травмы головы на тренировке</title>
-    <link>https://offgoal.example/news/espn-2a50cd48/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/espn-2a50cd48/</guid>
-    <pubDate>Fri, 01 Jan 2027 16:12:32 +0000</pubDate>
-    <category>Мир</category>
-    <description>В пятницу «Мамелоди Сандаунс» объявила, что бразильский нападающий Артур Сейлс скончался в возрасте 24 лет, через 13 дней после того, как получил травму головы в результате столкновения во время тренировки.</description>
-  </item>
-  <item>
-    <title>Главный тренер «Челси» объяснил отсутствие Эстевао и Уэлбека в матче с «Ипсвичем»</title>
-    <link>https://offgoal.example/news/championat-4ec2c35a/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/championat-4ec2c35a/</guid>
-    <pubDate>Fri, 01 Jan 2027 16:06:46 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>Главный тренер «Челси» Хаби Алонсо рассказал, почему Жоао Педро, Эстевао Виллиан и Дэнни Уэлбек не попали в стартовый состав на матч 18-го тура чемпионата Англии с «Ипсвич Таун».</description>
-  </item>
-  <item>
-    <title>«Арсенал» — «Ипсвич Таун»: когда матч АПЛ, кто фаворит</title>
-    <link>https://offgoal.example/news/championat-5980abfd/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/championat-5980abfd/</guid>
-    <pubDate>Fri, 01 Jan 2027 16:00:05 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>2 января состоится матч АПЛ «Арсенал» — «Ипсвич Таун».</description>
   </item>
   <item>
     <title>Сейчас не время для переговоров по контракту Шоу и Магуайра – Почеттино</title>
@@ -313,12 +321,12 @@
     <description>Алексей Сафонов , агент Константина Тюкавина , высказался об интересе зарубежных клубов к нападающему « Динамо ». – Есть ли интерес со стороны иностранных клубов? – Из России – нет.</description>
   </item>
   <item>
-    <title>Мареска о «Сити»: «Перестраивать команду после ухода, возможно, лучшего тренера в мире – будь то Фергюсон, Венгер или Гвардиола – очень сложно»</title>
-    <link>https://offgoal.example/news/sportsru-7b079fd5/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/sportsru-7b079fd5/</guid>
-    <pubDate>Fri, 01 Jan 2027 13:28:00 +0000</pubDate>
+    <title>Прогноз FNF: Медленный процесс, но Лидсу предстоит идти дальше?</title>
+    <link>https://offgoal.example/news/skysports-b5c2e57e/</link>
+    <guid isPermaLink="true">https://offgoal.example/news/skysports-b5c2e57e/</guid>
+    <pubDate>Fri, 01 Jan 2027 15:00:00 +0000</pubDate>
     <category>АПЛ</category>
-    <description>Главный тренер « Манчестер Сити » Энцо Марека высказался о перестройке команды, сравнив ситуацию с тем, что было у «Манчестер Юнайтед» после ухода Алекса Фергюсона . «Сити» занимает 2-е место в турнирной таблице АПЛ с 35 очками после 18 туров.</description>
+    <description>Наш лучший прогнозист Льюис Джонс, также известный как Джонс Ноус, предоставляет свой анализ и информацию о ставках в Премьер-лиге.</description>
   </item>
   <item>
     <title>Чарльтон подписал бывшего нападающего Брайтона Марча</title>
@@ -327,14 +335,6 @@
     <pubDate>Fri, 01 Jan 2027 13:16:30 +0000</pubDate>
     <category>АПЛ</category>
     <description>«Чарльтон Атлетик» подписал краткосрочное соглашение с бывшим нападающим «Брайтона» Солли Марчем.</description>
-  </item>
-  <item>
-    <title>Мхитарян поздравил с Новым годом: «Мир – это не признак слабости, а величайшая сила. Пусть воцарятся прочный мир, взаимное уважение и возможность для каждого жить достойно»</title>
-    <link>https://offgoal.example/news/sportsru-570c8159/</link>
-    <guid isPermaLink="true">https://offgoal.example/news/sportsru-570c8159/</guid>
-    <pubDate>Fri, 01 Jan 2027 13:05:00 +0000</pubDate>
-    <category>Серия А</category>
-    <description>Полузащитник « Интера » Генрих Мхитарян поздравил с Новым годом. «Новый год. Обновленная надежда. Более твердая вера в завтрашний день.</description>
   </item>
   <item>
     <title>Мы обсудили следующие легенды - Мареска в чате Мойеса</title>
