@@ -179,7 +179,7 @@ class AgentSourceTests(unittest.TestCase):
     def test_dotenv_load_is_local_and_process_environment_wins(self):
         env_path = self.root / ".env"
         env_path.write_text(
-            "LLM_API_KEY=
+            "LLM_API_KEY='local-test-key'\nLLM_MODEL=gemini-test # comment\n# ignored\nBAD LINE\n",
             encoding="utf-8",
         )
         with patch.dict("os.environ", {"LLM_MODEL": "explicit-model"}, clear=True):
