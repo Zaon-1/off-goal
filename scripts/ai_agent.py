@@ -21,7 +21,8 @@ LLM вместе с редакционным промптом scripts/prompts/of
 Настройка LLM (переменные окружения, OpenAI-совместимый API):
   LLM_API_KEY   — ключ (обязателен для draft и revise)
   LLM_BASE_URL  — базовый URL, по умолчанию https://api.openai.com/v1
-  LLM_MODEL     — модель, по умолчанию gpt-4o-mini
+  LLM_MODEL     — модель, по умолчанию gpt-6-luna
+  LLM_REASONING_EFFORT — уровень reasoning (none/minimal/low/medium/high/xhigh)
   LLM_TIMEOUT   — таймаут запроса в секундах (по умолчанию 120)
   OFFGOAL_LLM=0 — полностью отключить обращения к LLM
 
@@ -692,7 +693,7 @@ def require_llm_config():
     # Keep news enrichment and long-form writing independently tunable while
     # sharing a provider endpoint/key by default.
     editor_model = os.environ.get("OFFGOAL_EDITOR_MODEL", "").strip()
-    return key, (base or "https://api.openai.com/v1").rstrip("/"), editor_model or model or "gpt-4o-mini"
+    return key, (base or "https://api.openai.com/v1").rstrip("/"), editor_model or model or "gpt-6-luna"
 
 
 def post_json(url: str, payload: dict, headers: dict, timeout: int) -> dict:
@@ -737,8 +738,11 @@ def call_llm_article(system_prompt: str, user_content: str, cfg, temperature: fl
                 {"role": "user", "content": user_content},
             ],
             "temperature": temperature,
-            "max_tokens": _llm_max_tokens(),
+            "max_completion_tokens": _llm_max_tokens(),
         }
+        reasoning_effort = os.environ.get("LLM_REASONING_EFFORT", "medium").strip().lower()
+        if reasoning_effort in {"none", "minimal", "low", "medium", "high", "xhigh"}:
+            payload["reasoning_effort"] = reasoning_effort
         if use_response_format:
             payload["response_format"] = {"type": "json_object"}
         try:
