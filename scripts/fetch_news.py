@@ -1061,7 +1061,7 @@ def call_llm(candidate: dict, api_key: str, base_url: str, model: str):
             "model": model,
             "messages": messages,
             "temperature": 0.2,
-            "max_tokens": 700,
+            "max_completion_tokens": 700,
             "response_format": {"type": "json_object"},
         }
         try:
