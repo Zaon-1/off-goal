@@ -739,7 +739,10 @@ def call_llm_article(system_prompt: str, user_content: str, cfg, temperature: fl
             "temperature": temperature,
             "max_completion_tokens": _llm_max_tokens(),
         }
-        if use_response_format:
+        is_codex = model.lower().startswith("gpt-6")
+        if not is_codex:
+            payload["temperature"] = temperature
+        if use_response_format and not is_codex:
             payload["response_format"] = {"type": "json_object"}
         try:
             data = post_json(endpoint, payload, headers, _llm_timeout())

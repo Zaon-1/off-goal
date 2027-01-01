@@ -1060,10 +1060,11 @@ def call_llm(candidate: dict, api_key: str, base_url: str, model: str):
         payload = {
             "model": model,
             "messages": messages,
-            "temperature": 0.2,
             "max_completion_tokens": 700,
-            "response_format": {"type": "json_object"},
         }
+        if not model.lower().startswith("gpt-6"):
+            payload["temperature"] = 0.2
+            payload["response_format"] = {"type": "json_object"}
         try:
             data = http_post_json(endpoint, payload, headers)
         except urllib.error.HTTPError as exc:
