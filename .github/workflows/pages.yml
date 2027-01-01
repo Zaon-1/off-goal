@@ -31,6 +31,8 @@ jobs:
           python scripts/build_site.py --site-url https://zaon-1.github.io/off-goal --no-og
           mkdir _site
           cp -R index.html about.html article.html live.html 404.html articles news assets css js robots.txt rss.xml sitemap.xml .nojekyll _site/
+          mkdir -p _site/data
+          cp data/news.json _site/data/news.json
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

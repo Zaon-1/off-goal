@@ -86,6 +86,11 @@ def resolve_site_url(args, site_raw: dict) -> str:
     return normalize_site_url(site_raw.get("url") or "https://offgoal.example")
 
 
+def rewrite_home_site_urls(html: str, site_url: str) -> str:
+    """Keep the hand-authored homepage metadata aligned with the configured host."""
+    return str(html or "").replace("https://offgoal.example", normalize_site_url(site_url))
+
+
 def default_og_spec(site: dict) -> dict:
     return {
         "variant": "cover--rpl",
@@ -205,6 +210,15 @@ def main(argv=None) -> int:
         return 2
     site = dict(site_raw)
     site["url"] = resolve_site_url(args, site_raw)
+    home_path = ROOT / "index.html"
+    try:
+        home_html = home_path.read_text(encoding="utf-8")
+    except OSError as exc:
+        log("Ошибка: не удалось прочитать главную страницу: %s" % exc)
+        return 2
+    updated_home = rewrite_home_site_urls(home_html, site["url"])
+    if updated_home != home_html:
+        write_text(home_path, updated_home)
 
     articles_payload = load_json(ARTICLES_PATH, None)
     if not isinstance(articles_payload, dict):

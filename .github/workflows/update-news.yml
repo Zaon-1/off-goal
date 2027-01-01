@@ -66,7 +66,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add -A -- \
             data/news.json js/news-fallback.js data/enrich-cache.json data/og-cache.json \
-            articles news assets/og sitemap.xml rss.xml robots.txt 404.html
+            articles news assets/og sitemap.xml rss.xml robots.txt 404.html index.html
           if git diff --cached --quiet; then
             echo "Лента и страницы не изменились — коммит не нужен."
             exit 0
