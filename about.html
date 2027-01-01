@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Как мы работаем — правила, проверка фактов и маркировка | OFF GOAL</title>
+  <meta name="description" content="Правила «OFF GOAL»: как мы проверяем футбольные новости, маркируем форматы и участие ИИ, исправляем ошибки, модерируем обсуждения и храним данные.">
+  <meta name="theme-color" content="#ffdd00">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="OFF GOAL">
+  <meta property="og:title" content="Как мы работаем — OFF GOAL">
+  <meta property="og:description" content="Правила «OFF GOAL»: проверка фактов, маркировка форматов и ИИ, открытые исправления, обсуждения и приватность.">
+  <link rel="canonical" href="https://offgoal.example/about.html">
+  <meta property="og:url" content="https://offgoal.example/about.html">
+  <meta property="og:image" content="https://offgoal.example/assets/og/default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="OFF GOAL — футбол без воды">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Как мы работаем — OFF GOAL">
+  <meta name="twitter:description" content="Правила «OFF GOAL»: проверка фактов, маркировка форматов и ИИ, открытые исправления, обсуждения и приватность.">
+  <meta name="twitter:image" content="https://offgoal.example/assets/og/default.png">
+  <link rel="alternate" type="application/rss+xml" title="OFF GOAL — RSS" href="https://offgoal.example/rss.xml">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__group">
+        <span class="topbar__date" id="today">Сегодня</span>
+        <span class="topbar__demo">Демо-прототип</span>
+      </div>
+      <div class="topbar__group">
+        <span>Футбол · РПЛ · Топ-лиги</span>
+        <a href="https://t.me/l_Off_goal" target="_blank" rel="noopener">Telegram →</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="OFF GOAL — на главную">
+        <span class="logo__mark" aria-hidden="true">OFF GOAL</span>
+        <span class="logo__tagline">футбол без воды</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html">Главное</a>
+        <a href="articles/index.html">Материалы</a>
+        <a href="index.html?cat=rpl#feed">РПЛ</a>
+        <a href="index.html?cat=top#feed">Топ-лиги</a>
+        <a href="index.html?cat=transfers#feed">Трансферы</a>
+        <a href="live.html">Счёт</a>
+        <a href="about.html" aria-current="page">О нас</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn--telegram btn--sm" href="https://t.me/l_Off_goal" target="_blank" rel="noopener">Telegram</a>
+      </div>
+      <button class="burger" id="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="container">
+        <nav class="mobile-menu__nav" aria-label="Мобильное меню">
+          <a href="index.html">Главное</a>
+          <a href="articles/index.html">Материалы</a>
+          <a href="news/index.html">Лента новостей</a>
+          <a href="index.html#news">Прямо сейчас</a>
+          <a href="index.html?cat=rpl#feed">РПЛ</a>
+          <a href="index.html?cat=top#feed">Топ-лиги</a>
+          <a href="index.html?cat=transfers#feed">Трансферы</a>
+          <a href="live.html">Матч-центр</a>
+          <a href="index.html#my-sport">Мой спорт</a>
+          <a href="about.html" aria-current="page">Как мы работаем</a>
+          <a href="index.html#subscribe">Дайджест</a>
+        </nav>
+        <div class="mobile-menu__cta">
+          <a class="btn btn--primary" href="https://t.me/l_Off_goal" target="_blank" rel="noopener">Telegram-канал</a>
+          <a class="btn btn--ghost" href="index.html#subscribe">Дайджест</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-head" aria-labelledby="about-title">
+      <div class="container">
+        <span class="page-head__kicker">Редакция · Правила · Прозрачность</span>
+        <h1 id="about-title">Как мы работаем</h1>
+        <p class="page-head__lead">«OFF GOAL» — футбольное медиа без воды. Здесь — правила, по которым мы пишем, проверяем, маркируем и исправляем. Коротко и без мелкого шрифта.</p>
+        <div class="page-head__meta">
+          <a class="tag tag--news" href="#principles">Принципы</a>
+          <a class="tag tag--top" href="#check">Как проверяем</a>
+          <a class="tag tag--transfers" href="#labels">Маркировка</a>
+          <a class="tag tag--news" href="#sources">Источники</a>
+          <a class="tag tag--opinion" href="#team">Команда</a>
+          <a class="tag tag--rumor" href="#privacy">Данные</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== МАНИФЕСТ ===== -->
+    <section class="section section--tight" aria-labelledby="manifesto-title">
+      <div class="container">
+        <div class="manifesto">
+          <div class="manifesto__text">
+            <span class="section__eyebrow">Манифест</span>
+            <h2 id="manifesto-title">Футбол — игра для эмоций. Новости о нём — для ясности</h2>
+            <p>Болельщику не нужно читать десять абзацев, чтобы узнать, кто забил и почему это важно. Ему нужно главное — быстро, честно и с объяснением, что будет дальше. Поэтому каждый материал «OFF GOAL» строится по одной формуле: что случилось, почему это важно и что дальше.</p>
+            <p>Мы не прячем автора, время публикации и первоисточник. Не выдаём слух за факт и не ставим «срочно» ради клика. Если ошиблись — исправляем открыто и говорим, что изменили.</p>
+            <p>Наш ориентир простой: читатель должен закрыть вкладку с ощущением, что потратил пять минут с пользой, а не был обманут заголовком.</p>
+          </div>
+          <div class="manifesto__stamp" aria-label="Формула доверия OFF GOAL">
+            <span class="manifesto__stamp-big">Без воды.</span>
+            <small>Без непомеченных слухов. Без кликбейта. Без рекламы под видом редакционного текста.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ПРИНЦИПЫ ===== -->
+    <section class="section" id="principles" aria-labelledby="principles-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow">Принципы</span>
+            <h2 class="section__title" id="principles-title">Шесть правил редакции</h2>
+          </div>
+          <p class="section__desc">Они действуют для каждого материала — от короткой новости до большого разбора.</p>
+        </div>
+        <ol class="principles-grid">
+          <li class="principle">
+            <span class="principle__num" aria-hidden="true">01</span>
+            <h3>Заголовок = содержание</h3>
+            <p>Заголовок честно отражает то, что внутри. Никаких «шок», «вы не поверите» и обещаний, которых нет в тексте.</p>
+          </li>
+          <li class="principle">
+            <span class="principle__num" aria-hidden="true">02</span>
+            <h3>Факт = источник</h3>
+            <p>У каждого значимого факта есть первоисточник и ссылка. Если источника нет — это не факт, а версия, и мы её так и называем.</p>
+          </li>
+          <li class="principle">
+            <span class="principle__num" aria-hidden="true">03</span>
+            <h3>Время и автор</h3>
+            <p>У материала всегда указаны автор, время публикации и время обновления. Читатель видит, кто и когда это написал.</p>
+          </li>
+          <li class="principle">
+            <span class="principle__num" aria-hidden="true">04</span>
+            <h3>Формат промаркирован</h3>
+            <p>Новость, разбор, гид, мнение, слух и реклама визуально отличаются. Мнение автора не маскируется под факт.</p>
+          </li>
+          <li class="principle">
+            <span class="principle__num" aria-hidden="true">05</span>
+            <h3>Ошибки исправляем открыто</h3>
+            <p>Заметили неточность — правим и указываем, что именно изменилось. Без тихих правок и удалённых материалов.</p>
+          </li>
+          <li class="principle">
+            <span class="principle__num" aria-hidden="true">06</span>
+            <h3>Никакого кликбейта</h3>
+            <p>Не используем «срочно» ради клика, не вырываем цитаты из контекста и не раздуваем слухи до сенсаций.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== КАК ПРОВЕРЯЕМ ===== -->
+    <section class="section" id="check" aria-labelledby="check-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow">Процесс</span>
+            <h2 class="section__title" id="check-title">Как мы проверяем новость</h2>
+          </div>
+          <p class="section__desc">Четыре шага, которые проходит история до публикации.</p>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num" aria-hidden="true">01</span>
+            <h3>Первоисточник</h3>
+            <p>Ищем официальное сообщение клуба, лиги, УЕФА или РФС, протокол матча либо прямую трансляцию. Скриншоты и пересказы источником не считаются.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">02</span>
+            <h3>Вторая сторона</h3>
+            <p>Сверяем с подтверждением от другой стороны: клуба, лиги или профильного журналиста. Если подтверждения нет — помечаем материал как слух или не подтверждённое.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">03</span>
+            <h3>Контекст и цифры</h3>
+            <p>Проверяем статистику, имена и цитаты. Объясняем, почему это важно и что будет дальше, а не просто пересказываем пресс-релиз.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">04</span>
+            <h3>Публикация и правки</h3>
+            <p>Материал проходит автоматические проверки источников, фактов и качества. Если подтверждений достаточно — он может быть опубликован автоматически; пробелы или противоречия блокируют выпуск и отправляют материал в hold. Редакция может открыть каждую версию и исправить публикацию; существенную фактическую правку отмечаем.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== ИИ В РЕДАКЦИИ ===== -->
+    <section class="section" id="ai" aria-labelledby="ai-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow">Технологии</span>
+            <h2 class="section__title" id="ai-title">ИИ в редакции</h2>
+          </div>
+          <p class="section__desc">ИИ помогает собирать и структурировать материал. Целевой автоматический выпуск разрешён только при подтверждённых фактах; при пробелах или противоречиях материал уходит в hold.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <span class="contact-card__label">Автолента</span>
+            <p><strong>Новостная лента.</strong> Публикации собираются из открытых RSS/API, пересказываются своими словами и связываются с первоисточником. Перевод может быть неточным — поэтому сохраняем атрибуцию и не выдаём пересказ за оригинал.</p>
+          </div>
+          <div class="contact-card">
+            <span class="contact-card__label">Черновики</span>
+            <p><strong>Агент материалов.</strong> Текущий CLI получает полный доступный исходник и до трёх добавленных ссылок; подключение автоматического веб-поиска ещё готовится. Дополнительный факт должен иметь источник; при нехватке подтверждений целевая система выставит hold.</p>
+          </div>
+          <div class="contact-card">
+            <span class="contact-card__label">Публикация</span>
+            <p><strong>Текущий выпуск — ручной.</strong> CLI публикует материал только после команды approve. Целевой автопубликатор будет проверять источники, даты, числа, имена, цитаты, актуальность и противоречия; уверенность модели не считается доказательством. Если проверка не проходит, выпуск останавливается, а владелец получает срочное уведомление о критической ошибке.</p>
+          </div>
+        </div>
+        <p class="privacy-note"><strong>Политика подготовки материалов.</strong> Роль ИИ, ограничения автоматической проверки и ответственность OFF GOAL описаны здесь. На каждой странице нет отдельной повторяющейся AI-плашки. Для целевого редакционного процесса будут сохраняться использованные источники, версии, модель и результаты проверок; «Проверено редакцией» ставится только после реальной проверки человеком.</p>
+      </div>
+    </section>
+
+    <!-- ===== МАРКИРОВКА ===== -->
+    <section class="section" id="labels" aria-labelledby="labels-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow">Навигация в контенте</span>
+            <h2 class="section__title" id="labels-title">Маркировка форматов</h2>
+          </div>
+          <p class="section__desc">По метке сразу понятно, что перед вами: проверенный факт, авторский взгляд, неподтверждённая информация или демонстрационный пример.</p>
+        </div>
+        <ul class="labels-grid">
+          <li class="label-card">
+            <span class="tag tag--news">Новость</span>
+            <p>Проверенный факт или официальное событие. Есть первоисточник, время и контекст «что дальше».</p>
+          </li>
+          <li class="label-card">
+            <span class="tag tag--top">Разбор</span>
+            <p>Объяснение тактики, цифр или ситуации. Автор показывает логику и аргументы, а не только вывод.</p>
+          </li>
+          <li class="label-card">
+            <span class="tag tag--opinion">Мнение</span>
+            <p>Авторская позиция с именем и ролью автора. Не выдаётся за факт и не заменяет проверку.</p>
+          </li>
+          <li class="label-card">
+            <span class="tag tag--rumor">Слух</span>
+            <p>Информация, которую не подтвердили две независимые стороны. Всегда с пометкой «не подтверждено».</p>
+          </li>
+          <li class="label-card">
+            <span class="tag tag--ad">Реклама</span>
+            <p>Партнёрский или рекламный материал. Визуально отделён от редакционного и не влияет на редакционные решения.</p>
+          </li>
+          <li class="label-card">
+            <span class="tag tag--demo">Демо-материал</span>
+            <p>Учебный пример для презентации формата. Закрыт от индексации, не попадает в sitemap и RSS, пока не станет редакционным материалом.</p>
+          </li>
+          <li class="label-card">
+            <span class="tag tag--verified">Проверено редакцией</span>
+            <p>Материал проверен конкретным человеком. Без ручной проверки этот статус не ставится, даже если автопроверки прошли.</p>
+          </li>
+        </ul>
+        <p class="privacy-note"><strong>Важно:</strong> метка формата — часть редакционного стандарта. Если метка не соответствует содержанию, сообщите редакции. Подход к подготовке материалов описан в разделе <a href="#ai">«Редакционная политика»</a>.</p>
+      </div>
+    </section>
+
+    <!-- ===== ИСТОЧНИКИ ===== -->
+    <section class="section" id="sources" aria-labelledby="sources-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow">Автолента</span>
+            <h2 class="section__title" id="sources-title">Источники и авторские права</h2>
+          </div>
+          <p class="section__desc">Лента «Прямо сейчас» — агрегатор: берём заголовок и короткий анонс из открытых RSS/API проверенных изданий, пересказываем суть своими словами, добавляем контекст и открываем собственную страницу новости.</p>
+        </div>
+        <div class="privacy-note">
+          <p><strong>Что мы показываем.</strong> Заголовок и выжимку на русском, блок «Что случилось / Почему важно / Что дальше» и ссылку на оригинал. Полные тексты статей не копируем: у каждой новости — собственная страница OFF GOAL с кратким пересказом и контекстом, а первоисточник доступен по отдельной ссылке.</p>
+          <p><strong>Атрибуция.</strong> На каждой карточке и странице новости указаны название источника и ссылка на оригинальную публикацию. Авторские права на исходные материалы принадлежат их издателям.</p>
+          <p><strong>Инсайды и слухи.</strong> Сообщения инсайдеров и трансферные слухи помечаются меткой «Инсайд · не подтверждено», пока сделку не подтвердят клуб или лига.</p>
+          <p><strong>Перевод и контекст.</strong> Переводы и пояснения могут содержать неточности; это краткий пересказ, не полный оригинал. Дополнительные факты включаются только при наличии источника, а при противоречиях материал должен быть остановлен до выяснения. Заметили ошибку — сообщите редакции.</p>
+          <p><strong>Если вы издатель.</strong> Не хотите, чтобы ваши материалы попадали в ленту? Напишите на <strong>hello@offgoal.example</strong> — отключим источник.</p>
+        </div>
+        <div class="contact-grid sources-grid">
+          <div class="contact-card">
+            <span class="contact-card__label">Испания · Ла Лига</span>
+            <p><a href="https://www.marca.com/futbol.html" target="_blank" rel="noopener noreferrer">Marca</a> · <a href="https://www.mundodeportivo.com/futbol" target="_blank" rel="noopener noreferrer">Mundo Deportivo</a> · <a href="https://www.relevo.com/futbol" target="_blank" rel="noopener noreferrer">Relevo</a></p>
+            <p class="contact-card__note">Marca и MD дают баланс мадридской и каталонской повестки, Relevo — свежие инсайды и разборы.</p>
+          </div>
+          <div class="contact-card">
+            <span class="contact-card__label">Англия и мир</span>
+            <p><a href="https://www.espn.com/soccer/" target="_blank" rel="noopener noreferrer">ESPN FC</a> · <a href="https://www.bbc.com/sport/football" target="_blank" rel="noopener noreferrer">BBC Sport</a> · <a href="https://www.skysports.com/football" target="_blank" rel="noopener noreferrer">Sky Sports</a></p>
+            <p class="contact-card__note">Глобальная повестка, АПЛ и еврокубки: ESPN — широта охвата, BBC — точность, Sky — скорость и трансферы.</p>
+          </div>
+          <div class="contact-card">
+            <span class="contact-card__label">Италия и Германия</span>
+            <p><a href="https://www.gianlucadimarzio.com/" target="_blank" rel="noopener noreferrer">Gianluca Di Marzio</a> · <a href="https://www.gazzetta.it/Calcio/" target="_blank" rel="noopener noreferrer">La Gazzetta dello Sport</a> · <a href="https://www.kicker.de/fussball" target="_blank" rel="noopener noreferrer">Kicker</a></p>
+            <p class="contact-card__note">Серия А и Бундеслига. RSS Gazzetta сейчас отдаёт старые материалы и выключен до появления актуальной ленты.</p>
+          </div>
+          <div class="contact-card">
+            <span class="contact-card__label">Россия · РПЛ</span>
+            <p><a href="https://www.sports.ru/football/" target="_blank" rel="noopener noreferrer">Sports.ru</a> · <a href="https://matchtv.ru/football" target="_blank" rel="noopener noreferrer">Матч ТВ</a> · <a href="https://www.championat.com/football/" target="_blank" rel="noopener noreferrer">Чемпионат</a> · <a href="https://www.sport-express.ru/football/" target="_blank" rel="noopener noreferrer">Спорт-Экспресс</a> · <a href="https://premierliga.ru/" target="_blank" rel="noopener noreferrer">РПЛ</a> · <a href="https://rfs.ru/" target="_blank" rel="noopener noreferrer">РФС</a></p>
+            <p class="contact-card__note">Sports.ru, Матч ТВ и Чемпионат идут в автоленте; РПЛ, РФС, Спорт-Экспресс и точечные новости добавляются вручную.</p>
+          </div>
+          <div class="contact-card">
+            <span class="contact-card__label">Трансферы и инсайды</span>
+            <p><a href="https://x.com/FabrizioRomano" target="_blank" rel="noopener noreferrer">Fabrizio Romano</a> · <a href="https://www.gianlucadimarzio.com/" target="_blank" rel="noopener noreferrer">Gianluca Di Marzio</a> · <a href="https://www.skysports.com/football" target="_blank" rel="noopener noreferrer">Sky Sports</a></p>
+            <p class="contact-card__note">Романо и Ди Марцио — эталон трансферных инсайдов; без публичного RSS их ключевые новости добавляются вручную с меткой «Инсайд».</p>
+          </div>
+          <div class="contact-card">
+            <span class="contact-card__label">Чего сознательно нет</span>
+            <p>The Sun, Daily Mail, Bild, Sport.es, Don Balón, El Nacional, анонимные инсайдер-аккаунты и блоги без редакционной проверки.</p>
+            <p class="contact-card__note">Низкая достоверность и желтизна: такие источники не подключаем, даже если они первыми дают громкие заголовки.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== КОМАНДА ===== -->
+    <section class="section" id="team" aria-labelledby="team-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow">Люди</span>
+            <h2 class="section__title" id="team-title">Редакция OFF GOAL</h2>
+          </div>
+          <p class="section__desc">Публичный список авторов появится после формирования реальной команды. Вымышленные биографии не выдаются за действующие.</p>
+        </div>
+        <div class="privacy-note">Редакционные материалы должны иметь ответственного автора/редактора, первоисточники и дату проверки. Пока проект готовит закрытый показ, в карточках не используются вымышленные авторские профили.</div>
+      </div>
+    </section>
+
+    <!-- ===== ЧЕГО НЕ ДЕЛАЕМ ===== -->
+    <section class="section" aria-labelledby="no-title">
+      <div class="container">
+        <div class="no-list">
+          <div>
+            <span class="section__eyebrow">Границы</span>
+            <h2 id="no-title">Чего мы <span>не делаем</span></h2>
+          </div>
+          <ul>
+            <li>Не ставим кликбейт-заголовки и «срочно» ради клика.</li>
+            <li>Не публикуем слухи без пометки «Слух / не подтверждено».</li>
+            <li>Не выдаём мнение автора за факт и не прячем автора за безликим «редакция».</li>
+            <li>Не маскируем рекламу и партнёрские материалы под редакционные.</li>
+            <li>Не выдумываем цитаты, цифры и источники.</li>
+            <li>Не публикуем неподтверждённые факты и не ставим статус человеческой проверки без реального редактора.</li>
+            <li>Не ставим pop-up, cookie-баннеры и авто-карусели, которые мешают читать.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ПРИВАТНОСТЬ ===== -->
+    <section class="section" id="privacy" aria-labelledby="privacy-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow">Приватность</span>
+            <h2 class="section__title" id="privacy-title">Данные и приватность</h2>
+          </div>
+          <p class="section__desc">Выбор клубов остаётся в браузере. Комментарии хранятся на локальном тестовом сервере только при его запуске; публичного сервиса обсуждений пока нет.</p>
+        </div>
+        <div class="privacy-note">
+          <p><strong>«Мой спорт» хранится только у вас.</strong> Выбранные клубы записываются в <code>localStorage</code> браузера под ключом <code>offgoal-my-clubs</code> и никуда не отправляются. Сбросить выбор можно кнопкой «Сбросить клубы» или очисткой данных сайта в настройках браузера.</p>
+          <p><strong>Лента новостей — без трекеров.</strong> Блок «Прямо сейчас» читает статический файл <code>data/news.json</code> с этого же сайта. Мы не встраиваем сторонние счётчики и рекламные пиксели; карточка ведёт на собственную страницу новости, а ссылка на первоисточник остаётся вторичной.</p>
+          <p><strong>Обсуждения.</strong> В локальном MVP имя и текст комментария сохраняются в SQLite-базе на тестовом сервере. IP-адрес используется только в виде хеша для защиты от спама. Первый комментарий автора и сообщения со ссылками могут попасть на проверку; на нарушения можно пожаловаться прямо из обсуждения. Публичный сервер, вход через Telegram/VK/e-mail и обработка запросов на удаление ещё не настроены; адреса почты на этой странице демонстрационные.</p>
+          <p><strong>Без cookie-согласий и трекеров.</strong> В прототипе нет cookie-баннеров, рекламных пикселей и сторонних систем аналитики. Мы не собираем персональные данные и не строим профили.</p>
+          <p><strong>E-mail-форма — демонстрационная.</strong> Адрес из формы дайджеста не отправляется на сервер и не сохраняется. В рабочей версии подключим сервис рассылки с подтверждением подписки (double opt-in) и отпиской в один клик.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== КОНТАКТЫ ===== -->
+    <section class="section" id="contacts" aria-labelledby="contacts-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow">Связь</span>
+            <h2 class="section__title" id="contacts-title">Контакты и исправления</h2>
+          </div>
+          <p class="section__desc">Нашли ошибку или хотите предложить тему? Напишите нам. Почта пока демонстрационная, Telegram-канал — настоящий.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <span class="contact-card__label">Редакция</span>
+            <strong>hello@offgoal.example</strong>
+            <p class="contact-card__note">Темы, новости и обратная связь. Демо-адрес.</p>
+          </div>
+          <div class="contact-card">
+            <span class="contact-card__label">Исправления</span>
+            <strong>corrections@offgoal.example</strong>
+            <p class="contact-card__note">Сообщите о неточности со ссылкой на материал — проверим и исправим открыто.</p>
+          </div>
+          <div class="contact-card">
+            <span class="contact-card__label">Telegram</span>
+            <a href="https://t.me/l_Off_goal" target="_blank" rel="noopener">t.me/l_Off_goal</a>
+            <p class="contact-card__note">Наш канал: главное за день, анонсы материалов и уведомления.</p>
+          </div>
+        </div>
+
+        <div class="article-cta about-cta">
+          <div class="article-cta__inner">
+            <div>
+              <h2>Главное — в Telegram</h2>
+              <p>5 футбольных историй вечером: что случилось, почему важно и что дальше. Без спама и кликбейта.</p>
+            </div>
+            <a class="btn btn--dark" href="https://t.me/l_Off_goal" target="_blank" rel="noopener">Подписаться на Telegram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="logo" href="index.html" aria-label="OFF GOAL — на главную">
+            <span class="logo__mark" aria-hidden="true">OFF GOAL</span>
+            <span class="logo__tagline">футбол без воды</span>
+          </a>
+          <p>Футбольное медиа без воды: главное из РПЛ и топ-лиг, контекст и живой счёт.</p>
+          <a class="footer__tg" href="https://t.me/l_Off_goal" target="_blank" rel="noopener">Telegram-канал →</a>
+        </div>
+        <div class="footer__col">
+          <h3>Разделы</h3>
+          <ul>
+            <li><a href="index.html">Главное</a></li>
+            <li><a href="articles/index.html">Материалы</a></li>
+            <li><a href="news/index.html">Лента новостей</a></li>
+            <li><a href="index.html#news">Прямо сейчас</a></li>
+            <li><a href="index.html?cat=rpl#feed">РПЛ</a></li>
+            <li><a href="index.html?cat=top#feed">Топ-лиги</a></li>
+            <li><a href="index.html?cat=transfers#feed">Трансферы</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3>Сервисы</h3>
+          <ul>
+            <li><a href="live.html">Матч-центр</a></li>
+            <li><a href="index.html#my-sport">Мой спорт</a></li>
+            <li><a href="index.html#subscribe">Дайджест</a></li>
+            <li><a href="about.html#privacy">Данные и приватность</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3>Проект</h3>
+          <ul>
+            <li><a href="articles/kak-my-rabotaem/index.html">Как OFF GOAL делает новости</a></li>
+            <li><a href="about.html">Как мы работаем</a></li>
+            <li><a href="about.html#ai">ИИ в редакции</a></li>
+            <li><a href="about.html#sources">Источники и авторские права</a></li>
+            <li><a href="about.html#team">Команда</a></li>
+            <li><a href="about.html#labels">Маркировка контента</a></li>
+            <li><a href="https://t.me/l_Off_goal" target="_blank" rel="noopener">Связаться</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__disclaimer">«OFF GOAL» — прототип футбольного медиа. Новости сопровождаются ссылками на источники; правила подготовки и публикации материалов описаны в редакционной политике. Матч-центр и e-mail-подписка пока не подключены.</p>
+        <span class="footer__copy">© <span data-year>2026</span> OFF GOAL</span>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="mobile-nav" aria-label="Быстрая навигация">
+    <ul class="mobile-nav__list">
+      <li>
+        <a class="mobile-nav__link" href="index.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></svg>
+          <span>Главное</span>
+        </a>
+      </li>
+      <li>
+        <a class="mobile-nav__link" href="live.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M12 5v14"/><circle cx="12" cy="12" r="2.5"/></svg>
+          <span>Счёт</span>
+        </a>
+      </li>
+      <li>
+        <a class="mobile-nav__link" href="index.html#my-sport">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.8 6.3.8-4.6 4.4 1.2 6.2L12 17.3 6.4 20.2l1.2-6.2L3 9.6l6.3-.8z"/></svg>
+          <span>Мой спорт</span>
+        </a>
+      </li>
+      <li>
+        <a class="mobile-nav__link mobile-nav__link--tg" href="https://t.me/l_Off_goal" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.4 3.7c.3-.1.6.2.5.5l-3 14.2c-.1.4-.5.5-.8.3l-4.4-3.2-2.3 2.2c-.3.3-.8.1-.8-.3v-3.2l8.2-6.1c.4-.3-.1-.5-.5-.2l-9.7 5.1-3.4-1.1c-.5-.2-.5-.9.1-1.1L21.4 3.7Z"/></svg>
+          <span>Telegram</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>

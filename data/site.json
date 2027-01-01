@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "name": "OFF GOAL",
+  "tagline": "Футбол без воды",
+  "url": "https://offgoal.example",
+  "locale": "ru_RU",
+  "lang": "ru",
+  "description": "Футбольное медиа без воды: новости РПЛ и топ-лиг с контекстом, собственные разборы, обсуждения и матч-центр.",
+  "telegram": "https://t.me/l_Off_goal",
+  "telegramHandle": "@l_Off_goal",
+  "emails": {
+    "hello": "hello@offgoal.example",
+    "corrections": "corrections@offgoal.example"
+  },
+  "comments": {
+    "apiBase": "",
+    "maxLength": 1500,
+    "nameMaxLength": 40
+  },
+  "labels": {
+    "demo": "Демо-материал",
+    "editorial": "Редакционный материал",
+    "autoPublished": "Опубликовано OFF GOAL",
+    "published": "Проверено редакцией"
+  }
+}

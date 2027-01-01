@@ -1,0 +1,76 @@
+name: Update news feed and build site
+
+on:
+  schedule:
+    # Каждые 15 минут по UTC. GitHub может задерживать запуск под нагрузкой.
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      max_enrich:
+        description: "Сколько новых материалов отдавать LLM за запуск"
+        required: false
+        default: "24"
+      no_llm:
+        description: "Запустить без LLM (только кэш и автоперевод)"
+        required: false
+        type: boolean
+        default: false
+  push:
+    # Пересобираем страницы и SEO, когда меняются редакционные данные или генератор.
+    paths:
+      - "data/articles.json"
+      - "data/site.json"
+      - "scripts/fetch_news.py"
+      - "scripts/build_site.py"
+      - "scripts/site_*.py"
+      - "scripts/prompts/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch and enrich news
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_MAX_PER_RUN: ${{ inputs.max_enrich || '24' }}
+          OFFGOAL_LLM: ${{ inputs.no_llm && '0' || '1' }}
+        run: python scripts/fetch_news.py
+
+      - name: Build site pages and SEO
+        env:
+          # Если переменная репозитория OFFGOAL_SITE_URL не задана, берётся data/site.json.
+          OFFGOAL_SITE_URL: ${{ vars.OFFGOAL_SITE_URL }}
+        run: python scripts/build_site.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "offgoal-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A -- \
+            data/news.json js/news-fallback.js data/enrich-cache.json data/og-cache.json \
+            articles news assets/og sitemap.xml rss.xml robots.txt 404.html
+          if git diff --cached --quiet; then
+            echo "Лента и страницы не изменились — коммит не нужен."
+            exit 0
+          fi
+          git commit -m "chore(site): news and pages auto-update $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+          git push

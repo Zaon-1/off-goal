@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Материал переехал на новый адрес — OFF GOAL</title>
+  <meta name="theme-color" content="#ffdd00">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Legacy-ссылки ведут только на публичные редакционные материалы. */
+    (function () {
+      var map = {"kak-my-rabotaem":"kak-my-rabotaem"};
+      var id = "";
+      try { id = new URLSearchParams(window.location.search).get("id") || ""; } catch (err) { id = ""; }
+      var target;
+      if (map[id]) {
+        target = "articles/" + map[id] + "/index.html";
+      } else {
+        target = "articles/index.html";
+      }
+      window.location.replace(target + (window.location.hash || ""));
+    })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=articles/index.html"></noscript>
+</head>
+<body>
+  <main class="container" style="padding: 40px 0;">
+    <h1>Материал переехал</h1>
+    <p>У каждого материала OFF GOAL теперь собственный адрес. Откройте <a href="articles/index.html">архив материалов</a> или <a href="index.html">главную страницу</a>.</p>
+  </main>
+</body>
+</html>

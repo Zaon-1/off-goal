@@ -1,0 +1,18 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local secrets and runtime data
+.env
+.env.*
+!.env.example
+data/comments.sqlite3
+data/comments.sqlite3-shm
+data/comments.sqlite3-wal
+data/drafts/
+
+# Local browser/test artifacts
+playwright-report/
+test-results/
