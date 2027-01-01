@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T20:34:21Z",
+  "generated_at": "2027-01-01T20:56:32Z",
   "mode": "auto",
-  "count": 48,
+  "count": 50,
   "sources": [
     {
       "id": "marca",
@@ -17,7 +17,7 @@
       "name": "Mundo Deportivo",
       "ok": true,
       "fetched": 100,
-      "used": 3,
+      "used": 4,
       "error": null
     },
     {
@@ -49,7 +49,7 @@
       "name": "Sky Sports",
       "ok": true,
       "fetched": 20,
-      "used": 4,
+      "used": 5,
       "error": null
     },
     {
@@ -95,6 +95,90 @@
   ],
   "items": [
     {
+      "id": "dimarzio-da288281",
+      "source": {
+        "id": "dimarzio",
+        "name": "Gianluca Di Marzio",
+        "country": "Италия",
+        "lang": "it",
+        "homepage": "https://www.gianlucadimarzio.com/"
+      },
+      "category": "transfers",
+      "category_label": "Трансферы",
+      "title_ru": "Фенербахче вступил в борьбу за Ррахмани и связался с «Наполи»",
+      "summary_ru": "После предложения «Бешикташа» интерес к защитнику «Наполи» Амиру Ррахмани проявил «Фенербахче». Два стамбульских клуба претендуют на игрока.",
+      "title_original": "Il Fenerbahce si inserisce per Rrahmani: contatti con il Napoli",
+      "summary_original": "Dopo l’offerta del Besiktas, anche il Fenerbahce si muove per il Amir Rrahmani. Un vero e proprio derby di mercato tra i due club di Istanbul, entrambi interessati al centrale classe 1994.",
+      "context": {
+        "what": "«Фенербахче» связался с «Наполи» по поводу Амира Ррахмани.",
+        "why": "Интерес двух клубов из Стамбула создаёт конкуренцию за центрального защитника.",
+        "next": "Следим за официальными заявлениями и развитием переговоров."
+      },
+      "is_rumor": true,
+      "url": "https://www.gianlucadimarzio.com/?action=read&idnotizia=501394",
+      "image": "https://net-storage-auto.tcccdn.com/storage/gianlucadimarzio.com/img_notizie/thumb3/ee/ee5cae571a39392fbceedd7bbf1b3e00-64198-oooz0000.jpeg",
+      "published_at": "2027-01-01T20:35:19Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "skysports-1f1d54f1",
+      "source": {
+        "id": "skysports",
+        "name": "Sky Sports",
+        "country": "Великобритания",
+        "lang": "en",
+        "homepage": "https://www.skysports.com/football"
+      },
+      "category": "epl",
+      "category_label": "АПЛ",
+      "title_ru": "Лонгстафф удвоил преимущество «Лидса» в матче с «Эвертоном»",
+      "summary_ru": "Шон Лонгстафф забил второй гол «Лидса» в матче АПЛ против «Эвертона».",
+      "title_original": "Longstaff STUNNER doubles Leeds' lead over Everton",
+      "summary_original": "Sean Longstaff's beauty doubles Leeds' advantage over Everton in the Premier League.",
+      "context": {
+        "what": "Гол Шона Лонгстаффа увеличил преимущество «Лидса» до двух мячей.",
+        "why": "Команда получила более комфортный отрыв в матче Премьер-лиги.",
+        "next": "Следим за итоговым результатом встречи."
+      },
+      "is_rumor": false,
+      "url": "https://www.skysports.com/watch/video/13629221/goal-s-longstaff-24-leeds-2-0-everton",
+      "image": "https://e2.365dm.com/27/01/1920x1080/skysports-premier-league-leeds_7445926.jpg?20270101203809",
+      "published_at": "2027-01-01T20:33:00Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "marca-bff6fed1",
+      "source": {
+        "id": "marca",
+        "name": "Marca",
+        "country": "Испания",
+        "lang": "es",
+        "homepage": "https://www.marca.com/futbol.html"
+      },
+      "category": "laliga",
+      "category_label": "Ла Лига",
+      "title_ru": "Эспаньол выпустил провокационный ролик перед дерби с Барселоной",
+      "summary_ru": "Эспаньол опубликовал видео перед дерби с «Барселоной», напомнив об истории с Негрейрой, игре рукой Месси и «Тамудасо».",
+      "title_original": "Vídeo perico para encender el derbi: Negreira, la mano de Messi, el Tamudazo...",
+      "summary_original": "El Espanyol publica un vídeo de reafirmación ante el derbi... con dardos al Barça",
+      "context": {
+        "what": "Эспаньол выпустил перед дерби ролик с отсылками к спорным и памятным эпизодам против «Барселоны».",
+        "why": "Видео подчёркивает принципиальность соперничества перед матчем.",
+        "next": "Дальше внимание — к самому дерби и официальным реакциям клубов."
+      },
+      "is_rumor": false,
+      "url": "https://www.marca.com/futbol/espanyol/2027/01/01/video-perico-encender-derbi-negreira-mano-messi-tamudazo.html",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2027/01/01/1hE0XWq5t3K_.jpeg",
+      "published_at": "2027-01-01T20:32:15Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
       "id": "bbcsport-76065f8a",
       "source": {
         "id": "bbcsport",
@@ -118,6 +202,34 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/608c/live/5814fcf0-061f-11f2-857b-116d6e26972c.png",
       "published_at": "2027-01-01T20:17:58Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "mundodeportivo-639a5dee",
+      "source": {
+        "id": "mundodeportivo",
+        "name": "Mundo Deportivo",
+        "country": "Испания",
+        "lang": "es",
+        "homepage": "https://www.mundodeportivo.com/futbol"
+      },
+      "category": "transfers",
+      "category_label": "Трансферы",
+      "title_ru": "«Барселона» изучает рынок свободных агентов 2027 года",
+      "summary_ru": "Клуб следит за футболистами, чьи контракты истекают в 2027 году. Такие игроки могут вести переговоры с другими командами и покинуть свои клубы бесплатно.",
+      "title_original": "El Barça, con un ojo puesto en los agentes libres de 2027",
+      "summary_original": "Es cada vez más común que los futbolistas profesionales apuren sus contratos en sus respectivos equipos para poder irse gratis a los destinos que prefieran, negociar directamente con los clubs y sacar tajada con comisiones que van directamente para los jugadores y para los representantes. En este contexto, hay varios futbolistas interesantes que ya pueden empezar a negociar con equipos de cara a…",
+      "context": {
+        "what": "По данным Mundo Deportivo, «Барселона» присматривается к потенциальным свободным агентам 2027 года.",
+        "why": "Игроки, уходящие по окончании контрактов, могут выбирать новый клуб и вести переговоры напрямую.",
+        "next": "Следим за именами футболистов и официальными заявлениями клубов."
+      },
+      "is_rumor": true,
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268951/barca-ojo-puesto-agentes-libres-2027.html",
+      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/04/19/69e4f0849f0d8.jpeg",
+      "published_at": "2027-01-01T20:15:00Z",
       "translated": true,
       "enriched": true,
       "manual": false
@@ -219,30 +331,6 @@
       "manual": false
     },
     {
-      "id": "marca-4e344760",
-      "source": {
-        "id": "marca",
-        "name": "Marca",
-        "country": "Испания",
-        "lang": "es",
-        "homepage": "https://www.marca.com/futbol.html"
-      },
-      "category": "laliga",
-      "category_label": "Ла Лига",
-      "title_ru": "Марио Эрнандо: «Восемнадцать месяцев строим будущее футзала. Давайте продолжим!»",
-      "summary_ru": "Благодаря Густаво Муньяне мы получаем доступ к балансу его управления, созданному генеральным директором RFEF.",
-      "title_original": "Mario Hernando: \"Dieciocho meses construyendo el futuro del Fútbol Sala. ¡Seguimos!\"",
-      "summary_original": "Gracias a Gustavo Muñana accedemos al balance de su gestión que hace el General Manager de la RFEF",
-      "context": null,
-      "is_rumor": false,
-      "url": "https://www.marca.com/futbol/futbol-sala/primera-division/2027/01/01/mario-hernando-dieciocho-meses-construyendo-futuro-futbol-sala-seguimos.html",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2027/01/01/6b38032b2585f.jpeg",
-      "published_at": "2027-01-01T19:56:33Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
       "id": "mundodeportivo-c26dc1ef",
       "source": {
         "id": "mundodeportivo",
@@ -267,6 +355,34 @@
       "manual": false
     },
     {
+      "id": "sportsru-83658a26",
+      "source": {
+        "id": "sportsru",
+        "name": "Sports.ru",
+        "country": "Россия",
+        "lang": "ru",
+        "homepage": "https://www.sports.ru/football/"
+      },
+      "category": "transfers",
+      "category_label": "Трансферы",
+      "title_ru": "Йылдыз предпочитает «ПСЖ» и не рассматривает переход в «Арсенал»",
+      "summary_ru": "По данным Sports.ru, вингер «Ювентуса» Кенан Йылдыз не рассматривает переход в «Арсенал» и предпочитает «ПСЖ». Парижане могут предложить за игрока 70–75 млн евро и бонусы.",
+      "title_original": "Йылдыз не рассматривает «Арсенал» и предпочитает трансфер в «ПСЖ». Парижане могут предложить «Ювентусу» 70–75 млн и бонусы",
+      "summary_original": "Вингер « Ювентуса » Кенан Йылдыз не намерен переходить в « Арсенал ». Ранее сообщалось , что лондонский клуб готов включиться в борьбу за футболиста с « ПСЖ ».",
+      "context": {
+        "what": "Йылдыз, как сообщается, предпочитает вариант с «ПСЖ» и не намерен переходить в «Арсенал».",
+        "why": "Интерес парижан может повлиять на борьбу за вингера «Ювентуса».",
+        "next": "Следим за официальными заявлениями клубов и дальнейшей информацией о возможном предложении «ПСЖ»."
+      },
+      "is_rumor": true,
+      "url": "https://www.sports.ru/football/1117534701-jyldyz-ne-rassmatrivaet-arsenal-i-predpochitaet-transfer-v-pszh-parizh.html",
+      "image": "https://www.sports.ru/dynamic_images/news/111/753/470/1/share/50164b_no_logo_no_text_300x300.jpg",
+      "published_at": "2027-01-01T19:48:00Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
       "id": "championat-8f5723f2",
       "source": {
         "id": "championat",
@@ -277,17 +393,21 @@
       },
       "category": "epl",
       "category_label": "АПЛ",
-      "title_ru": "Макс Доумен рассказал о целях после подписания контракта с «Арсеналом»",
-      "summary_ru": "17-летний атакующий полузащитник Макс Доумен намерен закрепиться в основном составе «Арсенала» и продолжить выигрывать трофеи вместе с командой.",
+      "title_ru": "Доумен рассказал о целях после подписания контракта с «Арсеналом»",
+      "summary_ru": "17-летний атакующий полузащитник Макс Доумен хочет закрепиться в основном составе «Арсенала» и продолжать выигрывать трофеи с командой.",
       "title_original": "Макс Доумен рассказал о целях после подписания контракта с «Арсеналом»",
       "summary_original": "17-летний атакующий полузащитник Макс Доумен намерен закрепиться в основном составе «Арсенала» и продолжить выигрывать трофеи вместе с командой.",
-      "context": null,
+      "context": {
+        "what": "Доумен рассказал о своих целях после подписания контракта с «Арсеналом».",
+        "why": "Игрок намерен закрепиться в основной команде лондонского клуба.",
+        "next": "Следим за тем, как Доумен будет получать возможности в основном составе."
+      },
       "is_rumor": false,
       "url": "https://www.championat.com/football/news-6762332-maks-doumen-rasskazal-o-celyah-posle-podpisaniya-kontrakta-s-arsenalom.html",
       "image": "https://img.championat.com/news/big/x/e/maks-doumen-rasskazal-o-celyah-posle-podpisaniya-kontrakta-s-arsenalom_17988328751247742316.jpg",
       "published_at": "2027-01-01T19:47:56Z",
       "translated": true,
-      "enriched": false,
+      "enriched": true,
       "manual": false
     },
     {
@@ -541,17 +661,21 @@
       },
       "category": "world",
       "category_label": "Мир",
-      "title_ru": "«Аль-Хиляль» обыграл «Аль-Наср» в матче 17-го тура чемпионата Саудовской Аравии",
-      "summary_ru": "Завершился матч 17-го тура саудовской Про-Лиги сезона-2026/2027 между клубами «Аль-Наср» и «Аль-Хиляль».",
+      "title_ru": "«Аль-Хиляль» победил «Аль-Наср» в чемпионате Саудовской Аравии",
+      "summary_ru": "«Аль-Хиляль» обыграл «Аль-Наср» в матче 17-го тура саудовской Про-Лиги сезона-2026/2027.",
       "title_original": "«Аль-Хиляль» обыграл «Аль-Наср» в матче 17-го тура чемпионата Саудовской Аравии",
       "summary_original": "Завершился матч 17-го тура саудовской Про-Лиги сезона-2026/2027 между клубами «Аль-Наср» и «Аль-Хиляль».",
-      "context": null,
+      "context": {
+        "what": "«Аль-Хиляль» победил «Аль-Наср» в матче 17-го тура Про-Лиги.",
+        "why": "Встреча двух саудовских клубов прошла в рамках чемпионата страны.",
+        "next": "Следим за дальнейшими результатами команд в Про-Лиге."
+      },
       "is_rumor": false,
       "url": "https://www.championat.com/football/news-6762312-al-nasr-al-hilyal-rezultat-matcha-1-yanvarya-2027-schet-0-1-17-j-tur-pro-ligi-2026-2027.html",
       "image": "https://img.championat.com/news/big/z/z/al-hilyal-obygral-al-nasr-v-matche-17-go-tura-chempionata-saudovskoj-aravii_1798828243211233368.jpg",
       "published_at": "2027-01-01T18:30:44Z",
       "translated": true,
-      "enriched": false,
+      "enriched": true,
       "manual": false
     },
     {
@@ -565,17 +689,21 @@
       },
       "category": "world",
       "category_label": "Мир",
-      "title_ru": "«Аль-Наср» проиграл «Аль-Хилалю» и отстал от него на 6 очков в чемпионате. Роналду без голевых действий заменили на 83-й",
-      "summary_ru": "« Аль-Наср » уступил «Аль-Хилалю» со счетом 0:1 в 17-м туре чемпионата Саудовской Аравии. Нападающий Криштиану Роналду покинул поле в результате замены на 83-й минуте. В этой игре он не отметился результативными действиями.",
+      "title_ru": "«Аль-Наср» уступил «Аль-Хилалю» и отстал на шесть очков",
+      "summary_ru": "«Аль-Наср» проиграл «Аль-Хилалю» со счётом 0:1 в 17-м туре чемпионата Саудовской Аравии. Криштиану Роналду заменили на 83-й минуте; голевыми действиями он не отметился.",
       "title_original": "«Аль-Наср» проиграл «Аль-Хилалю» и отстал от него на 6 очков в чемпионате. Роналду без голевых действий заменили на 83-й",
       "summary_original": "« Аль-Наср » уступил «Аль-Хилалю» со счетом 0:1 в 17-м туре чемпионата Саудовской Аравии. Нападающий Криштиану Роналду покинул поле в результате замены на 83-й минуте. В этой игре он не отметился результативными действиями.",
-      "context": null,
+      "context": {
+        "what": "«Аль-Наср» проиграл «Аль-Хилалю» 0:1 и отстал от соперника на шесть очков.",
+        "why": "Результат увеличил отрыв «Аль-Хилаля» от «Аль-Насра» в чемпионате.",
+        "next": "Следим за дальнейшими результатами команд в чемпионате Саудовской Аравии."
+      },
       "is_rumor": false,
       "url": "https://www.sports.ru/football/1117534594-al-nasr-proigral-al-xilalyu-i-otstal-ot-nego-na-6-ochkov-v-chempionate.html",
       "image": "https://www.sports.ru/dynamic_images/news/111/753/459/4/share/f09169_no_logo_no_text_300x300.jpg",
       "published_at": "2027-01-01T18:28:00Z",
       "translated": true,
-      "enriched": false,
+      "enriched": true,
       "manual": false
     },
     {
@@ -589,17 +717,21 @@
       },
       "category": "epl",
       "category_label": "АПЛ",
-      "title_ru": "Мареска заявил, что доволен прогрессом «Ман Сити» в первом сезоне после ухода Гвардиолы",
-      "summary_ru": "Главный тренер «Манчестер Сити» Энцо Мареска оценил ход перестройки команды после ухода Хосепа Гвардиолы.",
+      "title_ru": "Мареска доволен прогрессом «Манчестер Сити» после ухода Гвардиолы",
+      "summary_ru": "Энцо Мареска оценил перестройку «Манчестер Сити» после ухода Хосепа Гвардиолы и заявил, что доволен прогрессом команды в первом сезоне.",
       "title_original": "Мареска заявил, что доволен прогрессом «Ман Сити» в первом сезоне после ухода Гвардиолы",
       "summary_original": "Главный тренер «Манчестер Сити» Энцо Мареска оценил ход перестройки команды после ухода Хосепа Гвардиолы.",
-      "context": null,
+      "context": {
+        "what": "Мареска высказался о ходе перестройки «Манчестер Сити» после ухода Гвардиолы.",
+        "why": "Оценка тренера отражает его взгляд на развитие команды в первый сезон после ухода Гвардиолы.",
+        "next": "Следим за дальнейшими заявлениями Марески и результатами команды."
+      },
       "is_rumor": false,
       "url": "https://www.championat.com/football/news-6762306-mareska-zayavil-chto-dovolen-progressom-man-siti-v-pervom-sezone-posle-uhoda-gvardioly.html",
       "image": "https://img.championat.com/news/big/d/w/mareska-zayavil-chto-dovolen-progressom-man-siti-v-pervom-sezone-posle-uhoda-gvardioly_1798827320353530927.jpg",
       "published_at": "2027-01-01T18:15:22Z",
       "translated": true,
-      "enriched": false,
+      "enriched": true,
       "manual": false
     },
     {
@@ -646,30 +778,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50939148/ashley-hatch-joins-utah-royals-8-seasons-washington-spirit",
       "image": "https://a.espncdn.com/photo/2027/0101/r1766262_1296x729_16-9.jpg",
       "published_at": "2027-01-01T18:02:00Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "dimarzio-ad8c5c7a",
-      "source": {
-        "id": "dimarzio",
-        "name": "Gianluca Di Marzio",
-        "country": "Италия",
-        "lang": "it",
-        "homepage": "https://www.gianlucadimarzio.com/"
-      },
-      "category": "transfers",
-      "category_label": "Трансферы",
-      "title_ru": "Турин, переговоры с Осером о продаже Абухляля",
-      "summary_ru": "Закария Абухлал может покинуть Турин. «Осер» и клуб «Граната» ведут переговоры о вингере 2000 года рождения, который может вернуться во Францию ​​по формуле аренды с правом выкупа.",
-      "title_original": "Torino, trattativa con l'Auxerre per la cessione di Aboukhlal",
-      "summary_original": "Zakaria Aboukhlal può lasciare il Torino. L'Auxerre e il club granata stanno trattando per l'esterno classe 2000, che può tornare in Francia con la formula del prestito con diritto di riscatto.",
-      "context": null,
-      "is_rumor": false,
-      "url": "https://www.gianlucadimarzio.com/?action=read&idnotizia=501389",
-      "image": "https://net-storage-auto.tcccdn.com/storage/gianlucadimarzio.com/img_notizie/thumb3/b4/b471bd38545ab949c9237bcf04334e05-09587-oooz0000.jpeg",
-      "published_at": "2027-01-01T18:00:00Z",
       "translated": true,
       "enriched": true,
       "manual": false
@@ -781,17 +889,21 @@
       },
       "category": "world",
       "category_label": "Мир",
-      "title_ru": "Карпин стал дедушкой. Внучку тренера сборной России назвали Николь",
-      "summary_ru": "Главный тренер сборной России Валерий Карпин стал дедушкой. Вероника Бурда, дочь Карпина от экс-партнерши Влады Беловой, сообщила о рождении дочери Николь. «Мой главный итог жизни и самый важный подарок под конец 2026 года, Моя Николь ❤️‍🔥. 30.12.",
+      "title_ru": "Валерий Карпин стал дедушкой: внучку назвали Николь",
+      "summary_ru": "Дочь Валерия Карпина Вероника Бурда сообщила о рождении дочери Николь. Главный тренер сборной России стал дедушкой.",
       "title_original": "Карпин стал дедушкой. Внучку тренера сборной России назвали Николь",
       "summary_original": "Главный тренер сборной России Валерий Карпин стал дедушкой. Вероника Бурда, дочь Карпина от экс-партнерши Влады Беловой, сообщила о рождении дочери Николь. «Мой главный итог жизни и самый важный подарок под конец 2026 года, Моя Николь ❤️‍🔥. 30.12.",
-      "context": null,
+      "context": {
+        "what": "Вероника Бурда сообщила о рождении дочери Николь.",
+        "why": "У главного тренера сборной России Валерия Карпина родилась внучка.",
+        "next": "В сообщении других подробностей не приводится."
+      },
       "is_rumor": false,
       "url": "https://www.sports.ru/football/1117534514-karpin-stal-dedushkoj-vnuchku-trenera-sbornoj-rossii-nazvali-nikol.html",
       "image": "https://www.sports.ru/dynamic_images/news/111/753/451/4/share/ae3eaa_no_logo_no_text_300x300.jpg",
       "published_at": "2027-01-01T17:23:00Z",
       "translated": true,
-      "enriched": false,
+      "enriched": true,
       "manual": false
     },
     {
@@ -851,19 +963,23 @@
         "lang": "ru",
         "homepage": "https://www.sports.ru/football/"
       },
-      "category": "laliga",
-      "category_label": "Ла Лига",
-      "title_ru": "Фабиан Руис: «Все говорят, что футболисты много зарабатывают, но сколько всего в жизни мы упустили... Друзья уезжали на каникулы, а мне приходилось тренироваться. Никто не вернет мне это»",
-      "summary_ru": "Полузащитник « ПСЖ » и сборной Испании Фабиан Руис рассказал о том, чего лишаются футболисты, посвящая себя профессии. – Как ты считаешь, что привело тебя к успеху и от чего тебе пришлось отказаться? – Я часто обсуждаю это с друзьями.",
+      "category": "world",
+      "category_label": "Мир",
+      "title_ru": "Фабиан Руис рассказал о жертвах ради футбольной карьеры",
+      "summary_ru": "Полузащитник ПСЖ и сборной Испании отметил, что ради футбола пропускал отдых с друзьями и другие моменты, которые уже не вернуть.",
       "title_original": "Фабиан Руис: «Все говорят, что футболисты много зарабатывают, но сколько всего в жизни мы упустили... Друзья уезжали на каникулы, а мне приходилось тренироваться. Никто не вернет мне это»",
       "summary_original": "Полузащитник « ПСЖ » и сборной Испании Фабиан Руис рассказал о том, чего лишаются футболисты, посвящая себя профессии. – Как ты считаешь, что привело тебя к успеху и от чего тебе пришлось отказаться? – Я часто обсуждаю это с друзьями.",
-      "context": null,
+      "context": {
+        "what": "Фабиан Руис рассказал, от чего ему пришлось отказаться ради профессионального футбола.",
+        "why": "Его слова показывают, что за высокими заработками футболистов стоят и личные жертвы.",
+        "next": "Следим за дальнейшими комментариями игрока."
+      },
       "is_rumor": false,
       "url": "https://www.sports.ru/football/1117534504-fabian-ruis-vse-govoryat-chto-futbolisty-mnogo-zarabatyvayut-no-skolko.html",
       "image": "https://www.sports.ru/dynamic_images/news/111/753/450/4/share/d6ffdc_no_logo_no_text_300x300.jpg",
       "published_at": "2027-01-01T17:07:00Z",
       "translated": true,
-      "enriched": false,
+      "enriched": true,
       "manual": false
     },
     {
@@ -885,6 +1001,30 @@
       "is_rumor": false,
       "url": "https://www.skysports.com/football/bristol-city-vs-west-ham-united/report/560787",
       "image": "https://e1.365dm.com/27/01/1920x1080/skysports-taty-castellanos_7445670.jpg?20270101152139",
+      "published_at": "2027-01-01T17:00:00Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "skysports-a5a864e9",
+      "source": {
+        "id": "skysports",
+        "name": "Sky Sports",
+        "country": "Великобритания",
+        "lang": "en",
+        "homepage": "https://www.skysports.com/football"
+      },
+      "category": "epl",
+      "category_label": "АПЛ",
+      "title_ru": "«Вест Бромвич» обыграл «Сток» и поднялся на второе место",
+      "summary_ru": "Гол Каллума Стайлса на 57-й минуте принес \"Вест Бромвич Альбион\" победу со счетом 1:0 над \"Стоуком\" на \"Хоторнс\".",
+      "title_original": "West Brom edge Stoke to climb into second",
+      "summary_original": "Callum Styles' 57th-minute tap-in gave West Bromwich Albion a 1-0 win against Stoke at The Hawthorns.",
+      "context": null,
+      "is_rumor": false,
+      "url": "https://www.skysports.com/football/west-bromwich-albion-vs-stoke-city/report/560796",
+      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-stoke-west-brom_7445693.jpg?20270101160233",
       "published_at": "2027-01-01T17:00:00Z",
       "translated": true,
       "enriched": true,
@@ -925,17 +1065,21 @@
       },
       "category": "world",
       "category_label": "Мир",
-      "title_ru": "Нападающий «Мамелоди Сандаунз» Артур Салес умер в возрасте 24 лет после травмы головы",
-      "summary_ru": "Бразильский нападающий «Мамелоди Сандаунз» Артур Салес умер в возрасте 24 лет.",
+      "title_ru": "Нападающий «Мамелоди Сандаунз» Артур Салес умер в 24 года",
+      "summary_ru": "Бразильский нападающий «Мамелоди Сандаунз» Артур Салес умер в возрасте 24 лет после травмы головы.",
       "title_original": "Нападающий «Мамелоди Сандаунз» Артур Салес умер в возрасте 24 лет после травмы головы",
       "summary_original": "Бразильский нападающий «Мамелоди Сандаунз» Артур Салес умер в возрасте 24 лет.",
-      "context": null,
+      "context": {
+        "what": "Артур Салес, выступавший за «Мамелоди Сандаунз», умер после травмы головы.",
+        "why": "Салесу было 24 года.",
+        "next": "Следим за официальными заявлениями клуба."
+      },
       "is_rumor": false,
       "url": "https://www.championat.com/football/news-6762290-napadayuschij-mamelodi-sandaunz-artur-sales-umer-v-vozraste-24-let-posle-travmy-golovy.html",
       "image": "https://img.championat.com/news/big/f/p/napadayuschij-mamelodi-sandaunz-artur-sales-umer-v-vozraste-24-let-posle-travmy-golovy_1798821842964043096.jpg",
       "published_at": "2027-01-01T16:44:03Z",
       "translated": true,
-      "enriched": false,
+      "enriched": true,
       "manual": false
     },
     {
@@ -982,54 +1126,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
       "published_at": "2027-01-01T15:44:39Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "sportsru-81d6bcd4",
-      "source": {
-        "id": "sportsru",
-        "name": "Sports.ru",
-        "country": "Россия",
-        "lang": "ru",
-        "homepage": "https://www.sports.ru/football/"
-      },
-      "category": "transfers",
-      "category_label": "Трансферы",
-      "title_ru": "Агент Тюкавина: «Постоянно пишут сумасшедшие турки, говорят, что сделают переход в «Галатасарай». Костя становился лучшим футболистом страны, порешать вопросы можно и без них»",
-      "summary_ru": "Алексей Сафонов , агент Константина Тюкавина , высказался об интересе зарубежных клубов к нападающему « Динамо ». – Есть ли интерес со стороны иностранных клубов? – Из России – нет.",
-      "title_original": "Агент Тюкавина: «Постоянно пишут сумасшедшие турки, говорят, что сделают переход в «Галатасарай». Костя становился лучшим футболистом страны, порешать вопросы можно и без них»",
-      "summary_original": "Алексей Сафонов , агент Константина Тюкавина , высказался об интересе зарубежных клубов к нападающему « Динамо ». – Есть ли интерес со стороны иностранных клубов? – Из России – нет.",
-      "context": null,
-      "is_rumor": false,
-      "url": "https://www.sports.ru/football/1117534371-agent-tyukavina-postoyanno-pishut-sumasshedshie-turki-govoryat-chto-sd.html",
-      "image": "https://www.sports.ru/dynamic_images/news/111/753/437/1/share/1c281a_no_logo_no_text_300x300.jpg",
-      "published_at": "2027-01-01T15:42:00Z",
-      "translated": true,
-      "enriched": false,
-      "manual": false
-    },
-    {
-      "id": "skysports-b5c2e57e",
-      "source": {
-        "id": "skysports",
-        "name": "Sky Sports",
-        "country": "Великобритания",
-        "lang": "en",
-        "homepage": "https://www.skysports.com/football"
-      },
-      "category": "epl",
-      "category_label": "АПЛ",
-      "title_ru": "Прогноз FNF: Медленный процесс, но Лидсу предстоит идти дальше?",
-      "summary_ru": "Наш лучший прогнозист Льюис Джонс, также известный как Джонс Ноус, предоставляет свой анализ и информацию о ставках в Премьер-лиге.",
-      "title_original": "FNF Prediction: A slow burner but Leeds to go marching on?",
-      "summary_original": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
-      "context": null,
-      "is_rumor": false,
-      "url": "https://www.skysports.com/football/news/11095/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-leeds_7439152.jpg?20261221100508",
-      "published_at": "2027-01-01T15:00:00Z",
       "translated": true,
       "enriched": true,
       "manual": false
@@ -1165,17 +1261,21 @@
       },
       "category": "rpl",
       "category_label": "РПЛ",
-      "title_ru": "«Уверен, в Россию едут не только ради денег». Интервью тренера Радомира Джаловича",
-      "summary_ru": "Экс-форвард «Амкара» — о России, тренерстве и Андрее Аршавине.",
+      "title_ru": "Радомир Джалович рассказал о России, тренерстве и Аршавине",
+      "summary_ru": "Экс-форвард «Амкара» Радомир Джалович в интервью «Матч ТВ» высказался о России, тренерской работе и Андрее Аршавине.",
       "title_original": "«Уверен, в Россию едут не только ради денег». Интервью тренера Радомира Джаловича",
       "summary_original": "Экс-форвард «Амкара» — о России, тренерстве и Андрее Аршавине.",
-      "context": null,
+      "context": {
+        "what": "«Матч ТВ» опубликовал интервью с Радомиром Джаловичем.",
+        "why": "Джалович играл за «Амкар» и поделился взглядом на российский футбол.",
+        "next": "Следим за новыми заявлениями Джаловича о России и тренерстве."
+      },
       "is_rumor": false,
       "url": "https://matchtv.ru/football/matchtvnews_NI2398750_Uveren_v_Rossiju_jedut_ne_tolko_radi_deneg_Intervju_trenera_Radomira_Dzhalovicha",
       "image": "https://s-cdn.sportbox.ru/images/styles/800_800_auto/fp_fotos/9e/e7/744182a594dffcbc64ee616558aaed636b2a312318e6c649478170.jpg",
       "published_at": "2027-01-01T09:00:16Z",
       "translated": true,
-      "enriched": false,
+      "enriched": true,
       "manual": false
     },
     {
@@ -1189,17 +1289,21 @@
       },
       "category": "rpl",
       "category_label": "РПЛ",
-      "title_ru": "«Постоянно пишут сумасшедшие турки. Они думают, что в России все бараны?» Откровенное интервью агента Сафонова",
-      "summary_ru": "Футбольный агент Алексей Сафонов — об особенностях своей работы, ночном звонке Артема Дзюбы, Константине Тюкавине и Сандро Шварце.",
+      "title_ru": "Алексей Сафонов рассказал о работе агента и звонке Дзюбы",
+      "summary_ru": "В интервью «Матч ТВ» агент Алексей Сафонов рассказал об особенностях своей работы, ночном звонке Артема Дзюбы, Константине Тюкавине и Сандро Шварце.",
       "title_original": "«Постоянно пишут сумасшедшие турки. Они думают, что в России все бараны?» Откровенное интервью агента Сафонова",
       "summary_original": "Футбольный агент Алексей Сафонов — об особенностях своей работы, ночном звонке Артема Дзюбы, Константине Тюкавине и Сандро Шварце.",
-      "context": null,
+      "context": {
+        "what": "Алексей Сафонов дал интервью о своей работе и общении с футболистами.",
+        "why": "Разговор затрагивает известных игроков и особенности работы футбольного агента.",
+        "next": "Следим за новыми подробностями из интервью."
+      },
       "is_rumor": false,
       "url": "https://matchtv.ru/football/matchtvnews_NI2397271_Postojanno_pishut_sumasshedshije_turki_Oni_dumajut_chto_v_Rossii_vse_barany_Otkrovennoje_intervju_agenta_Safonova",
       "image": "https://s-cdn.sportbox.ru/images/styles/800_800_auto/fp_fotos/1c/db/c64fdb8bae047904b83d8fd2cf09ec766b2388b0759c1835634572.jpg",
       "published_at": "2027-01-01T07:00:12Z",
       "translated": true,
-      "enriched": false,
+      "enriched": true,
       "manual": false
     },
     {
@@ -1213,17 +1317,21 @@
       },
       "category": "rpl",
       "category_label": "РПЛ",
-      "title_ru": "«Я очень хотел снова играть за «Спартак», было желание вернуться в клуб». Интервью Алекса Мескини",
-      "summary_ru": "Новогодний подарок для фанатов «красно-белых».",
+      "title_ru": "Алекс Мескини рассказал о желании снова играть за «Спартак»",
+      "summary_ru": "В интервью Матч ТВ Алекс Мескини заявил, что хотел снова играть за «Спартак» и стремился вернуться в клуб.",
       "title_original": "«Я очень хотел снова играть за «Спартак», было желание вернуться в клуб». Интервью Алекса Мескини",
       "summary_original": "Новогодний подарок для фанатов «красно-белых».",
-      "context": null,
+      "context": {
+        "what": "Алекс Мескини рассказал о желании вернуться в «Спартак».",
+        "why": "Его слова показывают, что он хотел вновь выступать за «красно-белых».",
+        "next": "Следим за официальными заявлениями клуба и игрока."
+      },
       "is_rumor": false,
       "url": "https://matchtv.ru/football/matchtvnews_NI2398804_Ja_ochen_khotel_snova_igrat_za_Spartak_bylo_zhelanije_vernutsa_v_klub_Intervju_Aleksa_Meskini",
       "image": "https://s-cdn.sportbox.ru/images/styles/800_800_auto/fp_fotos/4e/2b/3864a06d488277b3f9393fc9ac5420ea5fcbdd16b6c45119053498.jpg",
       "published_at": "2026-12-31T06:00:04Z",
       "translated": true,
-      "enriched": false,
+      "enriched": true,
       "manual": false
     },
     {
@@ -1237,17 +1345,21 @@
       },
       "category": "rpl",
       "category_label": "РПЛ",
-      "title_ru": "«ЦСКА или рай? Это одно и то же». Большое интервью Валерия Газзаева",
-      "summary_ru": "Советский и российский тренер Валерий Газзаев — о повседневной жизни, молодых футболистах и армейском клубе.",
+      "title_ru": "Газзаев рассказал о жизни, молодых футболистах и ЦСКА",
+      "summary_ru": "В большом интервью Валерий Газзаев рассказал о повседневной жизни, молодых футболистах и армейском клубе.",
       "title_original": "«ЦСКА или рай? Это одно и то же». Большое интервью Валерия Газзаева",
       "summary_original": "Советский и российский тренер Валерий Газзаев — о повседневной жизни, молодых футболистах и армейском клубе.",
-      "context": null,
+      "context": {
+        "what": "Валерий Газзаев дал интервью о повседневной жизни, молодых футболистах и ЦСКА.",
+        "why": "Газзаев поделился взглядом на армейский клуб и развитие молодых игроков.",
+        "next": "Следим за новыми заявлениями Газзаева о футболе и ЦСКА."
+      },
       "is_rumor": false,
       "url": "https://matchtv.ru/football/matchtvnews_NI2395543_CSKA_ili_raj_Eto_odno_i_to_zhe_Bolshoje_intervju_Valerija_Gazzajeva",
       "image": "https://s-cdn.sportbox.ru/images/styles/800_800_auto/fp_fotos/33/91/9c6ba7ab7c9d71d3651c5b361f52b4d56b1bddc44f9ab716654296.jpg",
       "published_at": "2026-12-29T06:00:05Z",
       "translated": true,
-      "enriched": false,
+      "enriched": true,
       "manual": false
     }
   ]
