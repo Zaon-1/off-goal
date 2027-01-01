@@ -736,7 +736,6 @@ def call_llm_article(system_prompt: str, user_content: str, cfg, temperature: fl
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_content},
             ],
-            "temperature": temperature,
             "max_completion_tokens": _llm_max_tokens(),
         }
         is_codex = model.lower().startswith("gpt-6")
