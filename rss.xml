@@ -6,47 +6,215 @@
   <description>Футбольное медиа без воды: новости РПЛ и топ-лиг с контекстом, собственные разборы, обсуждения и матч-центр.</description>
   <language>ru</language>
   <atom:link href="https://zaon-1.github.io/off-goal/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 02 Jan 2027 03:40:01 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 10:59:02 +0000</lastBuildDate>
   <image><url>https://zaon-1.github.io/off-goal/assets/og/default.png</url><title>OFF GOAL</title><link>https://zaon-1.github.io/off-goal/</link></image>
   <item>
-    <title>Модрич пока не решил, продолжит ли играть за «Милан»</title>
-    <link>https://zaon-1.github.io/off-goal/news/championat-9f8fa493/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/championat-9f8fa493/</guid>
-    <pubDate>Sat, 02 Jan 2027 03:21:20 +0000</pubDate>
-    <category>Серия А</category>
-    <description>Хорватский полузащитник не определился, останется ли в клубе после окончания нынешнего сезона. Об этом он ответил на вопрос о возможном завершении карьеры.</description>
-  </item>
-  <item>
-    <title>Фабиан Руис рассказал, чем футболисты жертвуют ради карьеры</title>
-    <link>https://zaon-1.github.io/off-goal/news/championat-f7e0f9fb/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/championat-f7e0f9fb/</guid>
-    <pubDate>Sat, 02 Jan 2027 03:09:47 +0000</pubDate>
+    <title>Альберт Санчес взял ответственность перед первым дерби</title>
+    <link>https://zaon-1.github.io/off-goal/news/marca-f13ea486/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/marca-f13ea486/</guid>
+    <pubDate>Sat, 02 Jan 2027 10:51:24 +0000</pubDate>
     <category>Ла Лига</category>
-    <description>Полузащитник «ПСЖ» и сборной Испании Фабиан Руис высказался о том, от чего футболисты отказываются, посвящая себя профессии. При этом он отметил, что его устраивает зарплата.</description>
+    <description>Тренер «Лас-Пальмаса» назвал предстоящее дерби одним из важнейших в Испании. Он отстоял свою игровую идею, поддержал Хесе и не стал раскрывать, кто сыграет в воротах.</description>
   </item>
   <item>
-    <title>Ван Дейк может пропустить ещё три матча «Ливерпуля»</title>
-    <link>https://zaon-1.github.io/off-goal/news/championat-5e187480/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/championat-5e187480/</guid>
-    <pubDate>Sat, 02 Jan 2027 03:03:51 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>Защитник и капитан «Ливерпуля» Вирджил ван Дейк рискует пропустить ещё три матча из-за проблем с коленом. Сроки его возвращения в состав в исходном сообщении не уточняются.</description>
+    <title>Йонатан Венсинг вернулся в «Меппен» на правах аренды</title>
+    <link>https://zaon-1.github.io/off-goal/news/kicker-d3ad6d43/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/kicker-d3ad6d43/</guid>
+    <pubDate>Sat, 02 Jan 2027 10:34:16 +0000</pubDate>
+    <category>Трансферы</category>
+    <description>Летом полузащитник перешёл из «Меппена» в «Оснабрюк», а спустя полгода вернулся в прежний клуб на правах аренды. Цели игрока в «Меппене» обозначены, но в сообщении не уточняются.</description>
   </item>
   <item>
-    <title>Рашфорд признан лучшим игроком «Манчестер Юнайтед» в декабре</title>
-    <link>https://zaon-1.github.io/off-goal/news/championat-f45bc95d/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/championat-f45bc95d/</guid>
-    <pubDate>Sat, 02 Jan 2027 02:58:45 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>Маркус Рашфорд получил награду лучшему футболисту «Манчестер Юнайтед» по итогам декабря 2026 года.</description>
+    <title>Давид Хуммель вернулся в «Гроссаспах» на правах аренды</title>
+    <link>https://zaon-1.github.io/off-goal/news/kicker-f8e2d0f7/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/kicker-f8e2d0f7/</guid>
+    <pubDate>Sat, 02 Jan 2027 10:34:05 +0000</pubDate>
+    <category>Бундеслига</category>
+    <description>«Гроссаспах» арендовал нападающего Давида Хуммеля у «Ганзы» до конца сезона. Футболист возвращается в клуб, где уже играл ранее.</description>
   </item>
   <item>
-    <title>Мойес знает ДНК «Эвертона», но сможет ли остановить спад?</title>
-    <link>https://zaon-1.github.io/off-goal/news/bbcsport-ebb9ed0b/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/bbcsport-ebb9ed0b/</guid>
-    <pubDate>Fri, 01 Jan 2027 23:51:39 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>Поражение от «Лидс Юнайтед» в пятницу продлило безвыигрышную серию «Эвертона» до девяти матчей. Болельщики выражают недовольство, а главный вопрос — сможет ли Дэвид Мойес изменить ситуацию.</description>
+    <title>Коломбатто стал первым зимним усилением «Леганеса»</title>
+    <link>https://zaon-1.github.io/off-goal/news/marca-96692c2c/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/marca-96692c2c/</guid>
+    <pubDate>Sat, 02 Jan 2027 10:31:38 +0000</pubDate>
+    <category>Трансферы</category>
+    <description>Marca называет Коломбатто первым зимним усилением «Леганеса». Других подробностей в предоставленном фрагменте нет.</description>
+  </item>
+  <item>
+    <title>Уход Тьяго открывает Сестеро путь в первую команду «Реала»</title>
+    <link>https://zaon-1.github.io/off-goal/news/marca-154f833c/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/marca-154f833c/</guid>
+    <pubDate>Sat, 02 Jan 2027 10:31:34 +0000</pubDate>
+    <category>Ла Лига</category>
+    <description>По данным Marca, после ухода Тьяго Сестеро получит персональный шкафчик в первой команде. Этот шаг должен стать сигналом для воспитанников академии. Моуринью назвал Сестеро хорошим и зрелым игроком.</description>
+  </item>
+  <item>
+    <title>«Кальяри» и «Дженоа» сыграют в 17-м туре Серии А</title>
+    <link>https://zaon-1.github.io/off-goal/news/mundodeportivo-86934f69/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/mundodeportivo-86934f69/</guid>
+    <pubDate>Sat, 02 Jan 2027 10:30:00 +0000</pubDate>
+    <category>Серия А</category>
+    <description>Mundo Deportivo ведёт текстовую трансляцию матча «Кальяри» — «Дженоа» в 17-м туре Серии А. Издание обещает публиковать предматчевую информацию, составы, ключевые моменты, голы и итог встречи.</description>
+  </item>
+  <item>
+    <title>«Кальяри» и «Дженоа» открывают 17-й тур Серии А</title>
+    <link>https://zaon-1.github.io/off-goal/news/dimarzio-e66d63dc/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/dimarzio-e66d63dc/</guid>
+    <pubDate>Sat, 02 Jan 2027 10:30:00 +0000</pubDate>
+    <category>Серия А</category>
+    <description>Матч пройдет на стадионе «Унипол Домус» в субботу, 2 января, и станет первым в 17-м туре. В заголовке источника также поставлен вопрос о возможном выходе Лукки с первых минут, но подтверждения в предоставленном анонсе нет.</description>
+  </item>
+  <item>
+    <title>Джулия Гвинн оказалась в поле зрения «Барселоны»</title>
+    <link>https://zaon-1.github.io/off-goal/news/mundodeportivo-50bf4ca0/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/mundodeportivo-50bf4ca0/</guid>
+    <pubDate>Sat, 02 Jan 2027 10:27:50 +0000</pubDate>
+    <category>Трансферы</category>
+    <description>Mundo Deportivo сообщает, что защитница сборной Германии Джулия Гвинн попала в сферу интересов «Барселоны». Издание также отмечает, что клуб следит за рынком и рассматривает возможные трансферы, а Клара Бюль входит в число летних целей.</description>
+  </item>
+  <item>
+    <title>Marca ведёт прямую трансляцию матча «Райо Вальекано» — «Атлетико»</title>
+    <link>https://zaon-1.github.io/off-goal/news/marca-23b58b75/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/marca-23b58b75/</guid>
+    <pubDate>Sat, 02 Jan 2027 10:26:00 +0000</pubDate>
+    <category>Ла Лига</category>
+    <description>Испанское издание Marca публикует live-обновления матча «Райо Вальекано» — «Атлетико» в Ла Лиге. В трансляции доступны информация о голах и статистика встречи.</description>
+  </item>
+  <item>
+    <title>Доннарумма договорился с «Интером» о переходе летом</title>
+    <link>https://zaon-1.github.io/off-goal/news/sportsru-79743abe/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/sportsru-79743abe/</guid>
+    <pubDate>Sat, 02 Jan 2027 10:25:00 +0000</pubDate>
+    <category>Трансферы</category>
+    <description>По данным журналиста Гийома Пачини со ссылкой на La Gazzetta dello Sport, голкипер «Манчестер Сити» достиг принципиальной договорённости с «Интером». Переход может состояться уже зимой, если Энцо Мареска отдаст предпочтение Жереми Рульи.</description>
+  </item>
+  <item>
+    <title>Лука Кербер перешёл из «Хайденхайма» в «Хольштайн Киль»</title>
+    <link>https://zaon-1.github.io/off-goal/news/kicker-be5c4672/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/kicker-be5c4672/</guid>
+    <pubDate>Sat, 02 Jan 2027 10:20:34 +0000</pubDate>
+    <category>Трансферы</category>
+    <description>Полузащитник «Хайденхайма» Лука Кербер сменил клуб и присоединился к «Хольштайн Киль». Как сообщил спортивный директор кильцев Олаф Реббе, переход изначально планировался на лето, но состоялся раньше.</description>
+  </item>
+  <item>
+    <title>Ло Чельсо вернулся к тренировкам с «Бетисом», Руибаль ушёл с занятия</title>
+    <link>https://zaon-1.github.io/off-goal/news/mundodeportivo-2206792a/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/mundodeportivo-2206792a/</guid>
+    <pubDate>Sat, 02 Jan 2027 10:08:39 +0000</pubDate>
+    <category>Ла Лига</category>
+    <description>Ло Чельсо занимался в общей группе на предпоследней тренировке «Бетиса» перед матчем с «Алавесом». Он, Пабло Форнальс и Валентин Гомес могут попасть в заявку. Айтор Руибаль покинул тренировку.</description>
+  </item>
+  <item>
+    <title>Опыт работы в «Барселоне» помог мне стать креативнее</title>
+    <link>https://zaon-1.github.io/off-goal/news/mundodeportivo-755c0b90/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/mundodeportivo-755c0b90/</guid>
+    <pubDate>Sat, 02 Jan 2027 10:03:14 +0000</pubDate>
+    <category>Ла Лига</category>
+    <description>Йорди Кройф положительно оценил свою работу спортивным директором «Барселоны». По его словам, строгие правила финансового фэйр-плей Ла Лиги помогают ему теперь находить более творческие решения на трансферном рынке «Аякса».</description>
+  </item>
+  <item>
+    <title>Деян Станкович официально назначен главным тренером «Пизы»</title>
+    <link>https://zaon-1.github.io/off-goal/news/dimarzio-cd956edd/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/dimarzio-cd956edd/</guid>
+    <pubDate>Sat, 02 Jan 2027 10:00:00 +0000</pubDate>
+    <category>Серия А</category>
+    <description>«Пиза» официально объявила о назначении Деяна Станковича. Сербский специалист принял предложение клуба.</description>
+  </item>
+  <item>
+    <title>Флик потребовал от «Барселоны» прежней энергии в дерби с «Эспаньолом»</title>
+    <link>https://zaon-1.github.io/off-goal/news/kicker-8e22d661/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/kicker-8e22d661/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:51:22 +0000</pubDate>
+    <category>Ла Лига</category>
+    <description>В 2026 году «Барселона» уверенно превосходила конкурентов в чемпионате. На новый год Ханс-Дитер Флик ждёт от команды той же энергии и настроя, отметив, что матчи с «Эспаньолом» никогда не бывают лёгкими.</description>
+  </item>
+  <item>
+    <title>Довбик должен прибыть в «Валенсию», медосмотр запланирован на понедельник</title>
+    <link>https://zaon-1.github.io/off-goal/news/dimarzio-e5f0f553/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/dimarzio-e5f0f553/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:43:05 +0000</pubDate>
+    <category>Трансферы</category>
+    <description>«Валенсия» договорилась с «Ромой» о переходе украинского нападающего Артёма Довбика. Клуб готов завершить последние этапы сделки: прибытие игрока ожидается сегодня, медицинский осмотр — в понедельник.</description>
+  </item>
+  <item>
+    <title>Моуринью уточнил слова о судействе в матчах «Реала»</title>
+    <link>https://zaon-1.github.io/off-goal/news/sportsru-584e63b9/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/sportsru-584e63b9/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:43:00 +0000</pubDate>
+    <category>Ла Лига</category>
+    <description>После победы над «Депортиво» со счётом 3:0 Жозе Моуринью заявил, что хотел бы перефразировать прежнее высказывание. По его новой формулировке, поражения «Реала» были следствием ошибок судьи или ВАР.</description>
+  </item>
+  <item>
+    <title>Пулис объяснил, как интерес к лидеру клуба нарушает спокойствие</title>
+    <link>https://zaon-1.github.io/off-goal/news/bbcsport-8633d252/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/bbcsport-8633d252/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:26:07 +0000</pubDate>
+    <category>Трансферы</category>
+    <description>Тони Пулис рассказал, что происходит в клубе, когда в январе другие команды нацеливаются на его ключевых игроков. По его словам, обстановка становится напряжённой, даже если клуб не хочет продавать футболиста, а того могут подталкивать попросить об уходе.</description>
+  </item>
+  <item>
+    <title>Самедов рассказал, как стал поклонником кошек после подарка жене</title>
+    <link>https://zaon-1.github.io/off-goal/news/sportsru-6d444828/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/sportsru-6d444828/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:18:00 +0000</pubDate>
+    <category>РПЛ</category>
+    <description>Бывший полузащитник «Спартака», «Локомотива» и «Динамо» Александр Самедов признался, что раньше был противником кошек. После того как жене подарили котёнка, он изменил отношение к ним; сейчас у Самедова живёт пятилетняя кошка породы мейн-кун.</description>
+  </item>
+  <item>
+    <title>Эрай Кёмерт пропустит матч «Торино» с «Венецием»</title>
+    <link>https://zaon-1.github.io/off-goal/news/dimarzio-5c569bbd/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/dimarzio-5c569bbd/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:16:54 +0000</pubDate>
+    <category>Серия А</category>
+    <description>Защитник не сыграет в сегодняшней встрече, начало которой запланировано на 15:00. Причина его отсутствия и позиция клуба в сообщении не уточняются.</description>
+  </item>
+  <item>
+    <title>Слуцкий назвал переход России в АФК нереализуемой идеей</title>
+    <link>https://zaon-1.github.io/off-goal/news/sportsru-c152e445/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/sportsru-c152e445/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:06:00 +0000</pubDate>
+    <category>Мир</category>
+    <description>Бывший главный тренер сборной России и «Шанхай Шэньхуа» считает переход российского футбола в Азиатскую футбольную конфедерацию нереализуемым. По мнению Слуцкого, от матчей с Россией могли бы отказаться и азиатские сборные, в том числе Австралия и Япония.</description>
+  </item>
+  <item>
+    <title>Перенесён матч лидеров чемпионата ЮАР «Мамелоди Сандаунз» и «Орландо Пайретс»</title>
+    <link>https://zaon-1.github.io/off-goal/news/espn-28bd1417/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/espn-28bd1417/</guid>
+    <pubDate>Sat, 02 Jan 2027 08:36:06 +0000</pubDate>
+    <category>Мир</category>
+    <description>Встреча южноафриканской Премьер-лиги должна была пройти во вторник на стадионе «Лофтус Версфельд». Матч отложен; причина переноса не указана.</description>
+  </item>
+  <item>
+    <title>Нападающий «Мамелоди Сандаунс» Артур Сейлс умер в возрасте 24 лет после травмы головы на тренировке</title>
+    <link>https://zaon-1.github.io/off-goal/news/espn-2a50cd48/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/espn-2a50cd48/</guid>
+    <pubDate>Sat, 02 Jan 2027 08:28:26 +0000</pubDate>
+    <category>Мир</category>
+    <description>В пятницу «Мамелоди Сандаунс» объявила, что бразильский нападающий Артур Сейлс скончался в возрасте 24 лет, через 13 дней после того, как получил травму головы в результате столкновения во время тренировки.</description>
+  </item>
+  <item>
+    <title>BBC Sport предлагает пройти три футбольные викторины</title>
+    <link>https://zaon-1.github.io/off-goal/news/bbcsport-5365aedc/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/bbcsport-5365aedc/</guid>
+    <pubDate>Sat, 02 Jan 2027 06:37:08 +0000</pubDate>
+    <category>Мир</category>
+    <description>BBC Sport опубликовал очередной выпуск викторин Who Am I?, Five in Five и Brainteaser. Читателям предлагают проверить свои знания о футболе.</description>
+  </item>
+  <item>
+    <title>Сеск Фабрегас прошёл путь от юниора «Арсенала» до тренера</title>
+    <link>https://zaon-1.github.io/off-goal/news/bbcsport-87f1bab0/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/bbcsport-87f1bab0/</guid>
+    <pubDate>Sat, 02 Jan 2027 06:33:31 +0000</pubDate>
+    <category>Мир</category>
+    <description>Фабрегасу было 16 лет, когда он присоединился к «Арсеналу» и начал яркую игровую карьеру. Теперь его называют одним из самых перспективных молодых тренеров Европы.</description>
+  </item>
+  <item>
+    <title>«После того, как жене подарили котенка, стал фанатом пушистых». Интервью Александра Самедова</title>
+    <link>https://zaon-1.github.io/off-goal/news/matchtv-775263e7/</link>
+    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/matchtv-775263e7/</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:14 +0000</pubDate>
+    <category>РПЛ</category>
+    <description>Чемпион России — о Новом годе, семье и «Спартаке».</description>
   </item>
   <item>
     <title>Артета назвал Райса «термостатом» «Арсенала»</title>
@@ -55,22 +223,6 @@
     <pubDate>Fri, 01 Jan 2027 23:31:33 +0000</pubDate>
     <category>АПЛ</category>
     <description>Микель Артета назвал Деклана Райса «термостатом» команды. Тренер считает роль английского полузащитника ключевой в борьбе «Арсенала» за второй подряд титул чемпиона Англии.</description>
-  </item>
-  <item>
-    <title>Тяжёлое начало года «Атлетика» и травма Беренгера попали на обложку</title>
-    <link>https://zaon-1.github.io/off-goal/news/mundodeportivo-35029773/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/mundodeportivo-35029773/</guid>
-    <pubDate>Fri, 01 Jan 2027 23:30:00 +0000</pubDate>
-    <category>Ла Лига</category>
-    <description>Mundo Deportivo вынес на обложку регионального выпуска Bizkaia-Araba тяжёлое начало года для «Атлетика» и травму Алекса Беренгера. Выпуск опубликован в субботу, 2 января 2027 года.</description>
-  </item>
-  <item>
-    <title>Marca показала первые полосы футбольной прессы на 2 января</title>
-    <link>https://zaon-1.github.io/off-goal/news/marca-6cf21225/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/marca-6cf21225/</guid>
-    <pubDate>Fri, 01 Jan 2027 23:21:46 +0000</pubDate>
-    <category>Ла Лига</category>
-    <description>Испанское издание представило первые полосы газет за субботу, 2 января 2027 года. В анонсе не уточняется, какие темы вынесены на обложки.</description>
   </item>
   <item>
     <title>Льюис Джонс представил прогнозы на матчи Премьер-лиги</title>
@@ -89,52 +241,12 @@
     <description>Доминик Кэлверт-Льюин сообщил, что после его ухода из «Эвертона» его семья получала угрозы убийством. Нападающий посвятил семье гол в матче против бывшего клуба, который «Лидс» выиграл со счётом 3:1.</description>
   </item>
   <item>
-    <title>Артета назвал Райса «термостатом» в игре «Арсенала»</title>
-    <link>https://zaon-1.github.io/off-goal/news/bbcsport-541c40b5/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/bbcsport-541c40b5/</guid>
-    <pubDate>Fri, 01 Jan 2027 23:17:56 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>Главный тренер «Арсенала» Микель Артета назвал полузащитника Деклана Райса «термостатом» команды. Так он подчеркнул роль игрока в игре лондонского клуба.</description>
-  </item>
-  <item>
-    <title>Калверт-Льюин рассказал об угрозах убийством его семье</title>
-    <link>https://zaon-1.github.io/off-goal/news/bbcsport-6937bb41/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/bbcsport-6937bb41/</guid>
-    <pubDate>Fri, 01 Jan 2027 23:00:55 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>Нападающий «Лидса» сообщил, что его семья получала угрозы после его ухода из «Эвертона» в 2025 году.</description>
-  </item>
-  <item>
-    <title>Мойес считает, что «Эвертон» способен сохранить место в АПЛ</title>
-    <link>https://zaon-1.github.io/off-goal/news/bbcsport-f7c35dfd/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/bbcsport-f7c35dfd/</guid>
-    <pubDate>Fri, 01 Jan 2027 22:55:23 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>Дэвид Мойес считает, что у «Эвертона» есть шанс остаться в Премьер-лиге. Тренер заявил, что и он сам, и клуб прежде преодолевали более сложные ситуации.</description>
-  </item>
-  <item>
-    <title>Фарке доволен игрой Кэлверта-Льюина в матче с «Эвертоном»</title>
-    <link>https://zaon-1.github.io/off-goal/news/bbcsport-bd308748/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/bbcsport-bd308748/</guid>
-    <pubDate>Fri, 01 Jan 2027 22:46:49 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>Главный тренер «Лидса» Даниэль Фарке похвалил Доминика Кэлверта-Льюина. Нападающий забил гол и отдал результативную передачу в победном матче против своего бывшего клуба «Эвертона».</description>
-  </item>
-  <item>
     <title>Манчестер Юнайтед отозвал Чидо Оби из аренды в «Виллем II»</title>
     <link>https://zaon-1.github.io/off-goal/news/espn-6fd60f00/</link>
     <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/espn-6fd60f00/</guid>
     <pubDate>Fri, 01 Jan 2027 22:39:04 +0000</pubDate>
     <category>Трансферы</category>
     <description>Нападающий провёл за нидерландский клуб семь матчей. Решение последовало на фоне критики со стороны тренера.</description>
-  </item>
-  <item>
-    <title>Алексис Гарсия покинет «Сант-Андреу» после выплаты отступных «Эльденсе»</title>
-    <link>https://zaon-1.github.io/off-goal/news/mundodeportivo-568f271b/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/mundodeportivo-568f271b/</guid>
-    <pubDate>Fri, 01 Jan 2027 22:35:58 +0000</pubDate>
-    <category>Трансферы</category>
-    <description>«Сант-Андреу» сообщил, что «Эльденсе» выплатит отступные за нападающего Алексиса Гарсию. Футболист и его представитель отказались от предложения продлить контракт, которое президент клуба Тайто Судзуки сделал во время визита в ноябре. Гарсия уйдёт из команды в зимнее трансферное окно.</description>
   </item>
   <item>
     <title>Артета допустил возвращение Сака в матче с «Ипсвичем»</title>
@@ -153,30 +265,6 @@
     <description>По данным ESPN FC, «Манчестер Юнайтед» наблюдает за ситуацией Майлза Льюиса-Скелли в «Арсенале». Сообщается, что интерес к игроку проявляют и другие клубы.</description>
   </item>
   <item>
-    <title>Рома считает Гарначо самым доступным вариантом для атаки</title>
-    <link>https://zaon-1.github.io/off-goal/news/dimarzio-36d2e492/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/dimarzio-36d2e492/</guid>
-    <pubDate>Fri, 01 Jan 2027 22:25:58 +0000</pubDate>
-    <category>Трансферы</category>
-    <description>Римский клуб продолжает искать усиление для нападения. Из трёх рассматриваемых вингеров Алехандро Гарначо сейчас считается наиболее доступным вариантом; Рома контактирует с «Челси».</description>
-  </item>
-  <item>
-    <title>Родриго готовится вернуться в изменившийся «Реал»</title>
-    <link>https://zaon-1.github.io/off-goal/news/marca-5c50f3c8/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/marca-5c50f3c8/</guid>
-    <pubDate>Fri, 01 Jan 2027 22:20:32 +0000</pubDate>
-    <category>Ла Лига</category>
-    <description>Спустя десять месяцев после травмы бразилец приближается к возвращению в мадридский клуб. За это время в «Реале» изменились иерархия и обстановка, что может дать Родриго новый шанс.</description>
-  </item>
-  <item>
-    <title>Калверт-Льюин рассказал о значении гола в ворота «Эвертона»</title>
-    <link>https://zaon-1.github.io/off-goal/news/skysports-ff0a4b51/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/skysports-ff0a4b51/</guid>
-    <pubDate>Fri, 01 Jan 2027 22:17:00 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>Нападающий «Лидса» Доминик Калверт-Льюин заявил, что его гол бывшему клубу значил для него «больше, чем футбол». Он рассказал об эмоциональных последствиях угроз убийством, которые получил после ухода из «Эвертона».</description>
-  </item>
-  <item>
     <title>«Манчестер Юнайтед» начал переговоры о защитнике на фоне интереса ПСЖ</title>
     <link>https://zaon-1.github.io/off-goal/news/skysports-23ddcfe9/</link>
     <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/skysports-23ddcfe9/</guid>
@@ -193,14 +281,6 @@
     <description>«Лидс» победил «Эвертон» со счётом 3:1 в матче Премьер-лиги на «Элланд Роуд». Доминик Калверт-Льюин забил бывшему клубу, а команда одержала пятую подряд победу в чемпионате.</description>
   </item>
   <item>
-    <title>«Лидс» разгромил «Эвертон» и поднялся в зону Лиги чемпионов</title>
-    <link>https://zaon-1.github.io/off-goal/news/mundodeportivo-17e0bce9/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/mundodeportivo-17e0bce9/</guid>
-    <pubDate>Fri, 01 Jan 2027 22:05:31 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>«Лидс Юнайтед» дома обыграл «Эвертон» со счётом 3:1 в матче, исход которого во многом определился до перерыва. Победа позволила команде Даниэля Фарке оказаться в зоне Лиги чемпионов.</description>
-  </item>
-  <item>
     <title>«Лидс» уверенно обыграл «Эвертон» в матче АПЛ</title>
     <link>https://zaon-1.github.io/off-goal/news/skysports-92ace461/</link>
     <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/skysports-92ace461/</guid>
@@ -209,140 +289,12 @@
     <description>«Лидс» победил «Эвертон» со счётом 3:1. Доминик Калверт-Льюин огорчил бывшую команду.</description>
   </item>
   <item>
-    <title>«Лидс» обыграл «Эвертон» и поднялся на четвёртое место</title>
-    <link>https://zaon-1.github.io/off-goal/news/kicker-0029ae2e/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/kicker-0029ae2e/</guid>
-    <pubDate>Fri, 01 Jan 2027 22:00:46 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>«Лидс» начал календарный год с победы над «Эвертоном» со счётом 3:1. Команда забила трижды до перерыва и временно вышла на четвёртое место.</description>
-  </item>
-  <item>
-    <title>Ван де Вен попал в сферу интересов «Барселоны»</title>
-    <link>https://zaon-1.github.io/off-goal/news/mundodeportivo-6b9e248d/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/mundodeportivo-6b9e248d/</guid>
-    <pubDate>Fri, 01 Jan 2027 22:00:00 +0000</pubDate>
-    <category>Трансферы</category>
-    <description>По информации TEAMtalk, защитник Ван де Вен рассматривается «Барселоной» как вариант усиления обороны в ближайшие месяцы. Mundo Deportivo отмечает, что в январе клуб не ждёт большого числа трансферов.</description>
-  </item>
-  <item>
-    <title>«Лидс» разгромил «Эвертон» и поднялся в зону Лиги чемпионов</title>
-    <link>https://zaon-1.github.io/off-goal/news/marca-f020d15b/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/marca-f020d15b/</guid>
-    <pubDate>Fri, 01 Jan 2027 21:55:35 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>Команда одержала крупную победу над «Эвертоном». Благодаря этому результату «Лидс» поднялся на места, дающие право сыграть в Лиге чемпионов.</description>
-  </item>
-  <item>
-    <title>Касильяс признался, что завидует потоку талантов из Ла Масии</title>
-    <link>https://zaon-1.github.io/off-goal/news/sportsru-06b5ab41/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/sportsru-06b5ab41/</guid>
-    <pubDate>Fri, 01 Jan 2027 21:27:00 +0000</pubDate>
-    <category>Ла Лига</category>
-    <description>Бывший вратарь «Реала» Икер Касильяс выразил восхищение академией «Барселоны». По его словам, Хави говорил ему, что в системе есть футболист даже лучше Ламина Ямаля.</description>
-  </item>
-  <item>
-    <title>ESPN назвал переход Энцо Фернандеса в «Сити» худшим трансфером АПЛ</title>
-    <link>https://zaon-1.github.io/off-goal/news/sportsru-1c9229a8/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/sportsru-1c9229a8/</guid>
-    <pubDate>Fri, 01 Jan 2027 20:55:00 +0000</pubDate>
-    <category>АПЛ</category>
-    <description>По версии ESPN, переход Энцо Фернандеса из «Челси» в «Манчестер Сити» за 145 млн евро стал худшим трансфером первой половины сезона АПЛ. В список также попали Барколя, Балеба, Сантос и Палестра.</description>
-  </item>
-  <item>
-    <title>Фенербахче вступил в борьбу за Ррахмани и связался с «Наполи»</title>
-    <link>https://zaon-1.github.io/off-goal/news/dimarzio-da288281/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/dimarzio-da288281/</guid>
-    <pubDate>Fri, 01 Jan 2027 20:35:19 +0000</pubDate>
-    <category>Трансферы</category>
-    <description>После предложения «Бешикташа» интерес к защитнику «Наполи» Амиру Ррахмани проявил «Фенербахче». Два стамбульских клуба претендуют на игрока.</description>
-  </item>
-  <item>
-    <title>Эспаньол выпустил провокационный ролик перед дерби с Барселоной</title>
-    <link>https://zaon-1.github.io/off-goal/news/marca-bff6fed1/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/marca-bff6fed1/</guid>
-    <pubDate>Fri, 01 Jan 2027 20:32:15 +0000</pubDate>
-    <category>Ла Лига</category>
-    <description>Эспаньол опубликовал видео перед дерби с «Барселоной», напомнив об истории с Негрейрой, игре рукой Месси и «Тамудасо».</description>
-  </item>
-  <item>
-    <title>Перес считает Олисе одной из главных целей «Реала»</title>
-    <link>https://zaon-1.github.io/off-goal/news/sportsru-284f8001/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/sportsru-284f8001/</guid>
-    <pubDate>Fri, 01 Jan 2027 20:19:00 +0000</pubDate>
-    <category>Трансферы</category>
-    <description>По словам журналиста Маттео Моретто, президент «Реала» Флорентино Перес хочет подписать вингера «Баварии» Майкла Олисе. Для трансфера, как сообщается, мадридцам потребуется расстаться со звездой атаки.</description>
-  </item>
-  <item>
     <title>Монреаль расторгает контракт с Алексисом Санчесом на фоне сообщений Университета Чили</title>
     <link>https://zaon-1.github.io/off-goal/news/espn-ef5a999a/</link>
     <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/espn-ef5a999a/</guid>
     <pubDate>Fri, 01 Jan 2027 20:01:01 +0000</pubDate>
     <category>Мир</category>
     <description>В пятницу футбольный клуб "Монреаль" заявил, что по обоюдному согласию расторгнул контракт с Алексисом Санчесом на фоне сообщений о том, что он подпишет контракт с Универсидадом Чили.</description>
-  </item>
-  <item>
-    <title>Йылдыз предпочитает «ПСЖ» и не рассматривает переход в «Арсенал»</title>
-    <link>https://zaon-1.github.io/off-goal/news/sportsru-83658a26/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/sportsru-83658a26/</guid>
-    <pubDate>Fri, 01 Jan 2027 19:48:00 +0000</pubDate>
-    <category>Трансферы</category>
-    <description>По данным Sports.ru, вингер «Ювентуса» Кенан Йылдыз не рассматривает переход в «Арсенал» и предпочитает «ПСЖ». Парижане могут предложить за игрока 70–75 млн евро и бонусы.</description>
-  </item>
-  <item>
-    <title>Криштиану Роналду был заменен, поскольку надежды Аль-Насра на титул были подорваны поражением Аль-Хилаля.</title>
-    <link>https://zaon-1.github.io/off-goal/news/espn-7269b199/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/espn-7269b199/</guid>
-    <pubDate>Fri, 01 Jan 2027 19:16:37 +0000</pubDate>
-    <category>Мир</category>
-    <description>Криштиану Роналду пережил разочаровывающее начало 2027 года, поскольку в пятницу его заменили в поражении «Аль-Насра» со счетом 1:0 от соперника за титул в профессиональной лиге Саудовской Аравии «Аль-Хилала».</description>
-  </item>
-  <item>
-    <title>Трансфер исправлен: Юнион возвращает Сельке в Германию</title>
-    <link>https://zaon-1.github.io/off-goal/news/kicker-5ae330b4/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/kicker-5ae330b4/</guid>
-    <pubDate>Fri, 01 Jan 2027 19:07:17 +0000</pubDate>
-    <category>Трансферы</category>
-    <description>Возвращение Дэви Селке в Бундеслигу официально. Нападающий присоединяется к «Унион Берлин» и, как предполагается, снова возобновит неудачное наступление.</description>
-  </item>
-  <item>
-    <title>Мандаш решил матч Аль-Насра и Аль-Хилаля после промахов Роналду</title>
-    <link>https://zaon-1.github.io/off-goal/news/kicker-9ecfc4de/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/kicker-9ecfc4de/</guid>
-    <pubDate>Fri, 01 Jan 2027 19:04:38 +0000</pubDate>
-    <category>Мир</category>
-    <description>В принципиальном матче Аль-Насра и Аль-Хилаля Криштиану Роналду не реализовал несколько моментов. Неожиданно вышедший на замену Мандаш стал героем встречи.</description>
-  </item>
-  <item>
-    <title>Алексис Санчес покидает Монреаль: заметка</title>
-    <link>https://zaon-1.github.io/off-goal/news/dimarzio-abe979e4/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/dimarzio-abe979e4/</guid>
-    <pubDate>Fri, 01 Jan 2027 18:40:00 +0000</pubDate>
-    <category>Серия А</category>
-    <description>Опыт Алексиса Санчеса в Монреале длится всего шесть месяцев.</description>
-  </item>
-  <item>
-    <title>Нападающий «Мамелоди Сандаунс» Артур Сейлс умер в возрасте 24 лет после травмы головы на тренировке</title>
-    <link>https://zaon-1.github.io/off-goal/news/espn-2a50cd48/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/espn-2a50cd48/</guid>
-    <pubDate>Fri, 01 Jan 2027 18:36:14 +0000</pubDate>
-    <category>Мир</category>
-    <description>В пятницу «Мамелоди Сандаунс» объявила, что бразильский нападающий Артур Сейлс скончался в возрасте 24 лет, через 13 дней после того, как получил травму головы в результате столкновения во время тренировки.</description>
-  </item>
-  <item>
-    <title>Парма, Занотти прибыл в город | ФОТО И ВИДЕО</title>
-    <link>https://zaon-1.github.io/off-goal/news/dimarzio-920a4098/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/dimarzio-920a4098/</guid>
-    <pubDate>Fri, 01 Jan 2027 18:35:00 +0000</pubDate>
-    <category>Серия А</category>
-    <description>Новогодний фурор на трансферном рынке Серии А пришел из Пармы. Джаллоблу, как мы и предполагали, определило возвращение в Италию Маттиа Занотти, выросшего в молодежном секторе «Интера».</description>
-  </item>
-  <item>
-    <title>В начале подготовки: FCN отпускает четырех профессионалов</title>
-    <link>https://zaon-1.github.io/off-goal/news/kicker-1dcedb7b/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/kicker-1dcedb7b/</guid>
-    <pubDate>Fri, 01 Jan 2027 17:44:18 +0000</pubDate>
-    <category>Трансферы</category>
-    <description>1. В начале года «Нюрнберг» останется без четырех профессионалов и будет вносить изменения, особенно в обороне. Тем временем лучший игрок Мохамед Али Зома, как и ожидалось, отправляется на сборы.</description>
   </item>
   <item>
     <title>Новый год, старые соседи: Примера и Сегунда возвращаются с десятью дерби</title>
@@ -385,12 +337,12 @@
     <description>Экс-форвард «Амкара» Радомир Джалович в интервью «Матч ТВ» высказался о России, тренерской работе и Андрее Аршавине.</description>
   </item>
   <item>
-    <title>Алексей Сафонов рассказал о работе агента и звонке Дзюбы</title>
+    <title>«Постоянно пишут сумасшедшие турецкие агенты. Они думают, что в России все бараны?» Откровенное интервью агента Сафонова</title>
     <link>https://zaon-1.github.io/off-goal/news/matchtv-fbb7c278/</link>
     <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/matchtv-fbb7c278/</guid>
     <pubDate>Fri, 01 Jan 2027 07:00:12 +0000</pubDate>
     <category>РПЛ</category>
-    <description>В интервью «Матч ТВ» агент Алексей Сафонов рассказал об особенностях своей работы, ночном звонке Артема Дзюбы, Константине Тюкавине и Сандро Шварце.</description>
+    <description>Футбольный агент Алексей Сафонов — об особенностях своей работы, ночном звонке Артема Дзюбы, Константине Тюкавине и Сандро Шварце.</description>
   </item>
   <item>
     <title>Алекс Мескини рассказал о желании снова играть за «Спартак»</title>
@@ -399,14 +351,6 @@
     <pubDate>Thu, 31 Dec 2026 06:00:04 +0000</pubDate>
     <category>РПЛ</category>
     <description>В интервью Матч ТВ Алекс Мескини заявил, что хотел снова играть за «Спартак» и стремился вернуться в клуб.</description>
-  </item>
-  <item>
-    <title>Газзаев рассказал о жизни, молодых футболистах и ЦСКА</title>
-    <link>https://zaon-1.github.io/off-goal/news/matchtv-1d1b0426/</link>
-    <guid isPermaLink="true">https://zaon-1.github.io/off-goal/news/matchtv-1d1b0426/</guid>
-    <pubDate>Tue, 29 Dec 2026 06:00:05 +0000</pubDate>
-    <category>РПЛ</category>
-    <description>В большом интервью Валерий Газзаев рассказал о повседневной жизни, молодых футболистах и армейском клубе.</description>
   </item>
   <item>
     <title>Как OFF GOAL готовит новости и проверяет факты</title>
