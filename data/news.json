@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T23:28:27Z",
+  "generated_at": "2027-01-02T03:40:01Z",
   "mode": "auto",
   "count": 50,
   "sources": [
@@ -32,7 +32,7 @@
       "id": "espn",
       "name": "ESPN FC",
       "ok": true,
-      "fetched": 19,
+      "fetched": 18,
       "used": 8,
       "error": null
     },
@@ -40,7 +40,7 @@
       "id": "bbcsport",
       "name": "BBC Sport",
       "ok": true,
-      "fetched": 68,
+      "fetched": 67,
       "used": 5,
       "error": null
     },
@@ -95,6 +95,202 @@
   ],
   "items": [
     {
+      "id": "championat-9f8fa493",
+      "source": {
+        "id": "championat",
+        "name": "Чемпионат",
+        "country": "Россия",
+        "lang": "ru",
+        "homepage": "https://www.championat.com/football/"
+      },
+      "category": "seriea",
+      "category_label": "Серия А",
+      "title_ru": "Модрич пока не решил, продолжит ли играть за «Милан»",
+      "summary_ru": "Хорватский полузащитник не определился, останется ли в клубе после окончания нынешнего сезона. Об этом он ответил на вопрос о возможном завершении карьеры.",
+      "title_original": "Лука Модрич ответил на вопрос о возможном завершении карьеры",
+      "summary_original": "Лука Модрич пока не определился, продолжит ли выступления за «Милан» после завершения нынешнего сезона.",
+      "context": {
+        "what": "Модрич пока не решил, будет ли выступать за «Милан» после завершения сезона.",
+        "why": "От этого решения зависит будущее полузащитника в итальянском клубе.",
+        "next": "Следим за официальными заявлениями Модрича и «Милана»."
+      },
+      "is_rumor": false,
+      "url": "https://www.championat.com/football/news-6762460-luka-modrich-otvetil-na-vopros-o-vozmozhnom-zavershenii-karery.html",
+      "image": "https://img.championat.com/news/big/s/e/luka-modrich-otvetil-na-vopr.jpg",
+      "published_at": "2027-01-02T03:21:20Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "championat-f7e0f9fb",
+      "source": {
+        "id": "championat",
+        "name": "Чемпионат",
+        "country": "Россия",
+        "lang": "ru",
+        "homepage": "https://www.championat.com/football/"
+      },
+      "category": "laliga",
+      "category_label": "Ла Лига",
+      "title_ru": "Фабиан Руис рассказал, чем футболисты жертвуют ради карьеры",
+      "summary_ru": "Полузащитник «ПСЖ» и сборной Испании Фабиан Руис высказался о том, от чего футболисты отказываются, посвящая себя профессии. При этом он отметил, что его устраивает зарплата.",
+      "title_original": "Руис заявил, что футболисты много всего упустили в жизни, однако зарплата его устраивает",
+      "summary_original": "Полузащитник «ПСЖ» и сборной Испании Фабиан Руис рассказал о том, чего лишаются футболисты, посвящая себя профессии.",
+      "context": {
+        "what": "Руис рассказал о личных потерях, связанных с футбольной карьерой, и отметил, что доволен зарплатой.",
+        "why": "Игрок обратил внимание на то, что высокая оплата не отменяет жертв, связанных с профессией.",
+        "next": "Следим за дальнейшими комментариями Руиса."
+      },
+      "is_rumor": false,
+      "url": "https://www.championat.com/football/news-6762446-ruis-govoryat-chto-futbolisty-mnogo-zarabatyvayut-no-skolko-vsego-my-upustili.html",
+      "image": "https://img.championat.com/news/big/n/k/ruis-zayavil-chto-futbolisty-mnogo-vsego-upustili-v-zhizni-odnako-zarplata-ego-ustraivaet_1798859975860411144.jpg",
+      "published_at": "2027-01-02T03:09:47Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "championat-5e187480",
+      "source": {
+        "id": "championat",
+        "name": "Чемпионат",
+        "country": "Россия",
+        "lang": "ru",
+        "homepage": "https://www.championat.com/football/"
+      },
+      "category": "epl",
+      "category_label": "АПЛ",
+      "title_ru": "Ван Дейк может пропустить ещё три матча «Ливерпуля»",
+      "summary_ru": "Защитник и капитан «Ливерпуля» Вирджил ван Дейк рискует пропустить ещё три матча из-за проблем с коленом. Сроки его возвращения в состав в исходном сообщении не уточняются.",
+      "title_original": "Стало известно, когда в состав «Ливерпуля» вернётся травмированный Вирджил ван Дейк",
+      "summary_original": "Защитник и капитан «Ливерпуля» Вирджил ван Дейк рискует остаться вне игры ещё на три матча из-за проблем с коленом.",
+      "context": {
+        "what": "Ван Дейк может остаться вне игры ещё на три матча.",
+        "why": "Отсутствие капитана может повлиять на игру «Ливерпуля» в обороне.",
+        "next": "Следим за новостями о состоянии защитника и сроках его возвращения."
+      },
+      "is_rumor": false,
+      "url": "https://www.championat.com/football/news-6762444-stalo-izvestno-kogda-v-sostav-liverpulya-vernyotsya-travmirovannyj-virdzhil-van-dejk.html",
+      "image": "https://img.championat.com/news/big/o/a/stalo-izvestno-kogda-v-sostav-liverpulya-vernyotsya-travmirovannyj-virdzhil-van-dejk_17988590681242220748.jpg",
+      "published_at": "2027-01-02T03:03:51Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "championat-f45bc95d",
+      "source": {
+        "id": "championat",
+        "name": "Чемпионат",
+        "country": "Россия",
+        "lang": "ru",
+        "homepage": "https://www.championat.com/football/"
+      },
+      "category": "epl",
+      "category_label": "АПЛ",
+      "title_ru": "Рашфорд признан лучшим игроком «Манчестер Юнайтед» в декабре",
+      "summary_ru": "Маркус Рашфорд получил награду лучшему футболисту «Манчестер Юнайтед» по итогам декабря 2026 года.",
+      "title_original": "«Манчестер Юнайтед» назвал имя лучшего футболиста декабря",
+      "summary_original": "Маркус Рашфорд стал обладателем награды лучшему игроку «Манчестер Юнайтед» по итогам декабря 2026 года.",
+      "context": {
+        "what": "«Манчестер Юнайтед» назвал Маркуса Рашфорда лучшим игроком клуба за декабрь 2026 года.",
+        "why": "Награда отмечает выступления футболиста за клуб в течение месяца.",
+        "next": "Следим за дальнейшими выступлениями Рашфорда и новостями клуба."
+      },
+      "is_rumor": false,
+      "url": "https://www.championat.com/football/news-6762440-manchester-yunajted-nazval-imya-luchshego-futbolista-dekabrya.html",
+      "image": null,
+      "published_at": "2027-01-02T02:58:45Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "bbcsport-ebb9ed0b",
+      "source": {
+        "id": "bbcsport",
+        "name": "BBC Sport",
+        "country": "Великобритания",
+        "lang": "en",
+        "homepage": "https://www.bbc.com/sport/football"
+      },
+      "category": "epl",
+      "category_label": "АПЛ",
+      "title_ru": "Мойес знает ДНК «Эвертона», но сможет ли остановить спад?",
+      "summary_ru": "Поражение от «Лидс Юнайтед» в пятницу продлило безвыигрышную серию «Эвертона» до девяти матчей. Болельщики выражают недовольство, а главный вопрос — сможет ли Дэвид Мойес изменить ситуацию.",
+      "title_original": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+      "summary_original": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+      "context": {
+        "what": "«Эвертон» проиграл «Лидс Юнайтед» и не побеждает в девяти матчах.",
+        "why": "Серия без побед усиливает давление на команду и Дэвида Мойеса.",
+        "next": "Следим за тем, удастся ли Мойесу прервать спад команды."
+      },
+      "is_rumor": false,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg",
+      "published_at": "2027-01-01T23:51:39Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "espn-ae39de24",
+      "source": {
+        "id": "espn",
+        "name": "ESPN FC",
+        "country": "США",
+        "lang": "en",
+        "homepage": "https://www.espn.com/soccer/"
+      },
+      "category": "epl",
+      "category_label": "АПЛ",
+      "title_ru": "Артета назвал Райса «термостатом» «Арсенала»",
+      "summary_ru": "Микель Артета назвал Деклана Райса «термостатом» команды. Тренер считает роль английского полузащитника ключевой в борьбе «Арсенала» за второй подряд титул чемпиона Англии.",
+      "title_original": "Mikel Arteta: Declan Rice is Arsenal's 'thermostat' in title charge",
+      "summary_original": "Mikel Arteta said Declan Rice is Arsenal's \"thermostat\" as he outlined the England international's \"crucial\" role in his side's bid to land back-to-back Premier League titles.",
+      "context": {
+        "what": "Артета подчеркнул важную роль Райса в «Арсенале».",
+        "why": "Лондонский клуб стремится выиграть АПЛ второй сезон подряд.",
+        "next": "Следим за выступлениями Райса и «Арсенала» в борьбе за титул."
+      },
+      "is_rumor": false,
+      "url": "https://www.espn.com/soccer/story/_/id/50941252/mikel-arteta-declan-rice-arsenal",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766354_1296x729_16-9.jpg",
+      "published_at": "2027-01-01T23:31:33Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
+      "id": "mundodeportivo-35029773",
+      "source": {
+        "id": "mundodeportivo",
+        "name": "Mundo Deportivo",
+        "country": "Испания",
+        "lang": "es",
+        "homepage": "https://www.mundodeportivo.com/futbol"
+      },
+      "category": "laliga",
+      "category_label": "Ла Лига",
+      "title_ru": "Тяжёлое начало года «Атлетика» и травма Беренгера попали на обложку",
+      "summary_ru": "Mundo Deportivo вынес на обложку регионального выпуска Bizkaia-Araba тяжёлое начало года для «Атлетика» и травму Алекса Беренгера. Выпуск опубликован в субботу, 2 января 2027 года.",
+      "title_original": "Portada de hoy de la Edición Bizkaia-Araba de Mundo Deportivo",
+      "summary_original": "La dura entrada de año del Athletic y la lesión de Berenguer centran la portada de la Edición Bizkaia-Araba de Mundo Deportivo del sábado 2 de enero de 2027.",
+      "context": {
+        "what": "Региональная обложка Mundo Deportivo посвящена проблемам «Атлетика» в начале года и травме Беренгера.",
+        "why": "Состояние Беренгера может иметь значение для команды, однако подробностей о травме в анонсе нет.",
+        "next": "Следим за новыми сообщениями клуба о состоянии игрока."
+      },
+      "is_rumor": false,
+      "url": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20270102/1004268739/portada-hoy-edicion-bizkaia-araba-mundo-deportivo.html",
+      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2027/01/01/6b38005b58e6d.jpeg",
+      "published_at": "2027-01-01T23:30:00Z",
+      "translated": true,
+      "enriched": true,
+      "manual": false
+    },
+    {
       "id": "marca-6cf21225",
       "source": {
         "id": "marca",
@@ -123,29 +319,29 @@
       "manual": false
     },
     {
-      "id": "championat-94a5530e",
+      "id": "skysports-b5c2e57e",
       "source": {
-        "id": "championat",
-        "name": "Чемпионат",
-        "country": "Россия",
-        "lang": "ru",
-        "homepage": "https://www.championat.com/football/"
+        "id": "skysports",
+        "name": "Sky Sports",
+        "country": "Великобритания",
+        "lang": "en",
+        "homepage": "https://www.skysports.com/football"
       },
-      "category": "transfers",
-      "category_label": "Трансферы",
-      "title_ru": "Перес считает Олисе одной из главных целей «Реала»",
-      "summary_ru": "Флорентино Перес очарован вингером «Баварии» Майклом Олисе и считает его одной из главных трансферных целей «Реала». Об этом сообщил журналист Маттео Моретто в эфире DAZN.",
-      "title_original": "Перес очарован Олисе. «Реал» хочет вингера «Баварии» — Моретто",
-      "summary_original": "Президент «Реала» Флорентино Перес очарован вингером «Баварии» Майклом Олисе и считает его одной из главных трансферных целей, сообщает журналист Маттео Моретто в эфире DAZN.",
+      "category": "epl",
+      "category_label": "АПЛ",
+      "title_ru": "Льюис Джонс представил прогнозы на матчи Премьер-лиги",
+      "summary_ru": "Эксперт Sky Sports Льюис Джонс, известный как Jones Knows, разобрал предстоящие матчи Премьер-лиги и поделился прогнозами и ставками.",
+      "title_original": "PL Predictions: How will your team fare this weekend?",
+      "summary_original": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
       "context": {
-        "what": "По информации Моретто, «Реал» заинтересован в Майкле Олисе.",
-        "why": "Олисе выступает за «Баварию», поэтому возможный интерес мадридского клуба связан с перспективой трансфера.",
-        "next": "Следим за официальными заявлениями клубов и дальнейшими сообщениями о возможном переходе."
+        "what": "Sky Sports опубликовал анализ Льюиса Джонса перед матчами Премьер-лиги.",
+        "why": "Материал предлагает экспертный взгляд на предстоящие игры и варианты ставок.",
+        "next": "Следим за результатами матчей и тем, насколько прогнозы совпадут с их исходами."
       },
-      "is_rumor": true,
-      "url": "https://www.championat.com/football/news-6762376-peres-ocharovan-olise-real-hochet-vingera-bavarii-moretto.html",
-      "image": "https://img.championat.com/news/big/o/p/peres-ocharovan-olise-real-hochet-vingera-bavarii-moretto_1798845616479741194.jpg",
-      "published_at": "2027-01-01T23:20:18Z",
+      "is_rumor": false,
+      "url": "https://www.skysports.com/football/news/11095/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
+      "image": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906",
+      "published_at": "2027-01-01T23:20:00Z",
       "translated": true,
       "enriched": true,
       "manual": false
@@ -207,34 +403,6 @@
       "manual": false
     },
     {
-      "id": "championat-77540d27",
-      "source": {
-        "id": "championat",
-        "name": "Чемпионат",
-        "country": "Россия",
-        "lang": "ru",
-        "homepage": "https://www.championat.com/football/"
-      },
-      "category": "transfers",
-      "category_label": "Трансферы",
-      "title_ru": "Сабунджуоглу сообщил о желании Осимхена покинуть «Галатасарай»",
-      "summary_ru": "По сообщению Сабунджуоглу, нападающий «Галатасарая» Виктор Осимхен хочет уйти из клуба. Он выступает за одну команду с российским полузащитником Алексеем Батраковым.",
-      "title_original": "Звёздный одноклубник Батракова захотел покинуть «Галатасарай» — Сабунджуоглу",
-      "summary_original": "Нападающий стамбульского «Галатасарая» Виктор Осимхен, одноклубник российского полузащитника Алексея Батракова, хочет покинуть команду.",
-      "context": {
-        "what": "Сабунджуоглу сообщил, что Осимхен хочет покинуть «Галатасарай».",
-        "why": "Осимхен — нападающий стамбульского клуба и одноклубник Алексея Батракова.",
-        "next": "Следим за официальными заявлениями клуба и игрока."
-      },
-      "is_rumor": true,
-      "url": "https://www.championat.com/football/news-6762374-zvyozdnyj-odnoklubnik-batrakova-zahotel-pokinut-galatasaraj-sabundzhuoglu.html",
-      "image": "https://img.championat.com/news/big/z/k/zvyozdnyj-odnoklubnik-batrakova-zahotel-pokinut-galatasaraj-sabundzhuoglu_17988449711634244279.jpg",
-      "published_at": "2027-01-01T23:09:34Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
       "id": "bbcsport-6937bb41",
       "source": {
         "id": "bbcsport",
@@ -291,34 +459,6 @@
       "manual": false
     },
     {
-      "id": "championat-4d306756",
-      "source": {
-        "id": "championat",
-        "name": "Чемпионат",
-        "country": "Россия",
-        "lang": "ru",
-        "homepage": "https://www.championat.com/football/"
-      },
-      "category": "world",
-      "category_label": "Мир",
-      "title_ru": "«Аль-Наср» впервые почти за три года остался без гола",
-      "summary_ru": "В матче 17-го тура чемпионата Саудовской Аравии «Аль-Наср» дома проиграл «Аль-Хилялю» со счётом 0:1. Команда Криштиану Роналду впервые почти за три года завершила матч национального первенства без забитых мячей.",
-      "title_original": "Прервалась рекордная серия «Аль-Насра» Роналду в мировом футболе, длившаяся более трёх лет",
-      "summary_original": "В центральном матче 17-го тура чемпионата Саудовской Аравии «Аль-Наср» на своём поле проиграл «Аль-Хилялю» со счётом 0:1 и, тем самым, прервалась историческая серия команды звёздного форварда Криштиану Роналду: впервые почти за три года «Аль-Наср» завершил матч национального первенства без забитых мячей.",
-      "context": {
-        "what": "«Аль-Наср» уступил «Аль-Хилялю» и прервал серию матчей чемпионата с забитыми голами.",
-        "why": "Команда впервые почти за три года не смогла отличиться в матче национального первенства.",
-        "next": "Следим за результатами следующих матчей «Аль-Насра»."
-      },
-      "is_rumor": false,
-      "url": "https://www.championat.com/football/news-6762368-prervalas-rekordnaya-seriya-al-nasra-ronaldu-v-mirovom-futbole-dlivshayasya-bolee-tryoh-let.html",
-      "image": "https://img.championat.com/news/big/v/e/prervalas-rekordnaya-seriya-al-nasra-ronaldu-v-mirovom-futbole-dlivshayasya-bolee-tryoh-le_1798843867934685679.jpg",
-      "published_at": "2027-01-01T22:51:09Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
       "id": "bbcsport-bd308748",
       "source": {
         "id": "bbcsport",
@@ -342,34 +482,6 @@
       "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bbc/live/1a5702d0-0635-11f2-83aa-1be806eb3ef7.jpg",
       "published_at": "2027-01-01T22:46:49Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "bbcsport-ca7cba7b",
-      "source": {
-        "id": "bbcsport",
-        "name": "BBC Sport",
-        "country": "Великобритания",
-        "lang": "en",
-        "homepage": "https://www.bbc.com/sport/football"
-      },
-      "category": "epl",
-      "category_label": "АПЛ",
-      "title_ru": "«Лидс» обыграл «Эвертон» и поднялся в топ-4 АПЛ",
-      "summary_ru": "Доминик Калверт-Льюин забил в ворота бывшего клуба, а «Лидс» уверенно победил испытывающий трудности «Эвертон». Команда поднялась на четвёртое место в Премьер-лиге, давление на Дэвида Мойеса усилилось.",
-      "title_original": "Leeds beat struggling Everton to jump into top four",
-      "summary_original": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
-      "context": {
-        "what": "«Лидс» победил «Эвертон» и вышел на четвёртое место в АПЛ.",
-        "why": "Результат укрепил позиции «Лидса» в верхней части таблицы и усилил давление на Мойеса.",
-        "next": "Следим за дальнейшими результатами команд и реакцией на положение «Эвертона»."
-      },
-      "is_rumor": false,
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg",
-      "published_at": "2027-01-01T22:39:12Z",
       "translated": true,
       "enriched": true,
       "manual": false
@@ -426,34 +538,6 @@
       "url": "https://www.mundodeportivo.com/futbol/futbol-catala/20270101/1004269001/alexis-garcia-marcha-sant-andreu-mercado-invernal.html",
       "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b3829e757dd7.r_d.722-587-0.png",
       "published_at": "2027-01-01T22:35:58Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "championat-46f098ee",
-      "source": {
-        "id": "championat",
-        "name": "Чемпионат",
-        "country": "Россия",
-        "lang": "ru",
-        "homepage": "https://www.championat.com/football/"
-      },
-      "category": "epl",
-      "category_label": "АПЛ",
-      "title_ru": "ESPN назвал переход Фернандеса в «Манчестер Сити» худшим в АПЛ",
-      "summary_ru": "По версии ESPN, трансфер аргентинского полузащитника Энцо Фернандеса из «Челси» в «Манчестер Сити» стал худшим в первой половине сезона АПЛ.",
-      "title_original": "ESPN назвал трансфер Фернандеса в «Манчестер Сити» худшим в первой половине сезона АПЛ",
-      "summary_original": "Переход аргентинского полузащитника Энцо Фернандеса из «Челси» в «Манчестер Сити» признан худшим трансфером первой половины сезона АПЛ по версии ESPN.",
-      "context": {
-        "what": "ESPN оценил переход Фернандеса как худший трансфер первой половины сезона АПЛ.",
-        "why": "Оценка касается заметного перехода между клубами английской Премьер-лиги.",
-        "next": "Следим за дальнейшими оценками игры Фернандеса и официальными заявлениями клубов."
-      },
-      "is_rumor": false,
-      "url": "https://www.championat.com/football/news-6762362-espn-nazval-transfer-fernandesa-v-manchester-siti-hudshim-v-pervoj-polovine-sezona-apl.html",
-      "image": "https://img.championat.com/news/big/k/t/espn-nazval-transfer-fernandesa-v-manchester-siti-hudshim-v-pervoj-polovine-sezona-apl_17988429261188473211.jpg",
-      "published_at": "2027-01-01T22:35:30Z",
       "translated": true,
       "enriched": true,
       "manual": false
@@ -767,34 +851,6 @@
       "manual": false
     },
     {
-      "id": "skysports-7a5f1614",
-      "source": {
-        "id": "skysports",
-        "name": "Sky Sports",
-        "country": "Великобритания",
-        "lang": "en",
-        "homepage": "https://www.skysports.com/football"
-      },
-      "category": "epl",
-      "category_label": "АПЛ",
-      "title_ru": "Калверт-Льюин помог «Лидсу» уверенно обыграть «Эвертон»",
-      "summary_ru": "Доминик Калверт-Льюин отличился в матче против бывшего клуба, а «Лидс» победил «Эвертон» со счётом 3:1. Вратарь «Эвертона» Джордан Пикфорд провёл неудачный вечер.",
-      "title_original": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
-      "summary_original": "Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order.",
-      "context": {
-        "what": "«Лидс» обыграл «Эвертон» со счётом 3:1.",
-        "why": "Калверт-Льюин сыграл против бывшего клуба, а выступление Пикфорда стало отдельной темой матча.",
-        "next": "Следим за дальнейшими результатами команд в чемпионате."
-      },
-      "is_rumor": false,
-      "url": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-leeds-everton_7445961.jpg?20270101214811",
-      "published_at": "2027-01-01T22:00:00Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
       "id": "marca-f020d15b",
       "source": {
         "id": "marca",
@@ -846,34 +902,6 @@
       "url": "https://www.sports.ru/football/1117534851-kasilyas-o-la-masii-xavi-skazal-mne-chto-est-futbolist-dazhe-luchshe-y.html",
       "image": "https://www.sports.ru/dynamic_images/news/111/753/485/1/share/0ba2f2_no_logo_no_text_300x300.jpg",
       "published_at": "2027-01-01T21:27:00Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "mundodeportivo-18f90b24",
-      "source": {
-        "id": "mundodeportivo",
-        "name": "Mundo Deportivo",
-        "country": "Испания",
-        "lang": "es",
-        "homepage": "https://www.mundodeportivo.com/futbol"
-      },
-      "category": "laliga",
-      "category_label": "Ла Лига",
-      "title_ru": "Рафинья хочет впервые сыграть на «Корнелья-Эль Прат»",
-      "summary_ru": "У Рафиньи остаётся несколько целей на 2027 год. Бразилец хочет начать год так же, как завершил 2026-й: продолжать забивать и вести «Барселону» к победам во всех турнирах.",
-      "title_original": "El bicentenario Raphinha quiere estrenarse en Cornellà-El Prat",
-      "summary_original": "Muchos retos pendientes tiene Raphinha en este 2027, como confesó en el reportaje navideño que compartió con Mundo Deportivo . El brasileño quiere empezar el Nuevo Año como acabó 2026, es decir, goleando sin parar y liderando al Barça a ganarlo todo.",
-      "context": {
-        "what": "Рафинья назвал свои цели на 2027 год в праздничном материале Mundo Deportivo.",
-        "why": "Игрок рассчитывает продолжить результативную игру и помочь «Барселоне» бороться за трофеи.",
-        "next": "Следим за выступлениями Рафиньи и официальными новостями «Барселоны»."
-      },
-      "is_rumor": false,
-      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268582/bicentenario-raphinha-quiere-estrenarse-cornella-prat.html",
-      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/31/6b3646970f07e.jpeg",
-      "published_at": "2027-01-01T21:22:09Z",
       "translated": true,
       "enriched": true,
       "manual": false
@@ -1186,30 +1214,6 @@
       "url": "https://www.gianlucadimarzio.com/?action=read&idnotizia=501383",
       "image": "https://net-storage-auto.tcccdn.com/storage/gianlucadimarzio.com/img_notizie/thumb3/e4/e43f7f69efd16b9029372848ad4442f4-41384-oooz0000.jpeg",
       "published_at": "2027-01-01T18:35:00Z",
-      "translated": true,
-      "enriched": true,
-      "manual": false
-    },
-    {
-      "id": "espn-2bb9dd1d",
-      "source": {
-        "id": "espn",
-        "name": "ESPN FC",
-        "country": "США",
-        "lang": "en",
-        "homepage": "https://www.espn.com/soccer/"
-      },
-      "category": "transfers",
-      "category_label": "Трансферы",
-      "title_ru": "Эшли Хэтч перешел в «Юту Роялс» после восьми сезонов за «Вашингтон Спирит»",
-      "summary_ru": "В пятницу команда «Юта Роялс» объявила, что подписала контракт с нападающим Эшли Хэтчем до 2029 года из «Вашингтон Спирит» в обмен на место в международном составе.",
-      "title_original": "Ashley Hatch joins Utah Royals after eight seasons with Washington Spirit",
-      "summary_original": "The Utah Royals on Friday announced they have signed forward Ashley Hatch through 2029 from the Washington Spirit in exchange for an international roster spot.",
-      "context": null,
-      "is_rumor": false,
-      "url": "https://www.espn.com/soccer/story/_/id/50939148/ashley-hatch-joins-utah-royals-8-seasons-washington-spirit",
-      "image": "https://a.espncdn.com/photo/2027/0101/r1766262_1296x729_16-9.jpg",
-      "published_at": "2027-01-01T18:02:00Z",
       "translated": true,
       "enriched": true,
       "manual": false
